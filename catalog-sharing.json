@@ -1,6 +1,6 @@
 {
   "status": "PUBLIC_RELEASE",
-  "sourceCommit": "87c4ffbdd3ed9d91774eea34d1bcdcf0cd3db9aa",
+  "sourceCommit": "812f5796910bffedbd3d71c576cbbc05d15c74ae",
   "books": [
     {
       "id": "taiyi-jinhua-zongzhi",
@@ -2062,6 +2062,591 @@
           "path": "s/31.html",
           "sha256": "88d832311c3f5d34da9e3b658eaa72266d93c9231249707c8975e6d9cd8f8ac7",
           "bytes": 1336
+        }
+      ]
+    },
+    {
+      "id": "xunzi",
+      "title": "荀子",
+      "edition": "維基文庫二十卷三十二篇，附楊倞序，原頁有注處分排夾注",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "荀況，唐楊倞注；中文維基文庫貢獻者錄校。",
+      "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "維基文庫二十卷三十二篇，附楊倞序，原頁有注處分排夾注",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=12971595"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "荀況，唐楊倞注；中文維基文庫貢獻者錄校。",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=12971595"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/xunzi/content.json",
+          "sha256": "7d592cd79fa10c269a81d33d648fd58f96397136e9c3cefdd6385d0f0223880a",
+          "bytes": 555874
+        },
+        {
+          "path": "books/xunzi/edition.epub",
+          "sha256": "26d3290859c083f79d54353a0dfa02e8aa503976b7352de4c4481e26931405cb",
+          "bytes": 212555
+        },
+        {
+          "path": "books/xunzi/edition.txt",
+          "sha256": "ee00c23b183e8f47fbe358eeaeeffc9e528e4421d3552c23625ec058e1b1894e",
+          "bytes": 440374
+        },
+        {
+          "path": "books/xunzi/meta.json",
+          "sha256": "c1bbab5a077128fb9fa9d21ebe77df675e321ec27fe2f2f726e70e9155c73f26",
+          "bytes": 3125
+        },
+        {
+          "path": "s/51.html",
+          "sha256": "d055a03635e9bc3a9dea4ecded6d246fda914e30d9b4f5d3068dd5c5eb1005f0",
+          "bytes": 8120
+        }
+      ]
+    },
+    {
+      "id": "shenmie-lun",
+      "title": "神滅論",
+      "edition": "維基文庫問答體全篇",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "范縝；中文維基文庫貢獻者錄校。",
+      "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "維基文庫問答體全篇",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=877306"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "范縝；中文維基文庫貢獻者錄校。",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=877306"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/shenmie-lun/content.json",
+          "sha256": "c293fc93101df3bae1363d7d01eeedf8c580f501e8bd6e0d3b1f6df6a92cde2b",
+          "bytes": 8885
+        },
+        {
+          "path": "books/shenmie-lun/edition.epub",
+          "sha256": "cb99bae311c81a87c74ab49d8939d905bd5243f033998b760c0d17006a50cce8",
+          "bytes": 6409
+        },
+        {
+          "path": "books/shenmie-lun/edition.txt",
+          "sha256": "1af96c131505f8a6bcc74491ee8c6d3fc1f64a934acbb083abbff4b45d152b9b",
+          "bytes": 8573
+        },
+        {
+          "path": "books/shenmie-lun/meta.json",
+          "sha256": "d629e1928439c648277b43f6f3895ea9167d49263797394050f412fb20380ac6",
+          "bytes": 2748
+        },
+        {
+          "path": "s/52.html",
+          "sha256": "aa1e0fc9c6842fe3836a189691cc4f999964aaa384b55c3dd033d98b2556a9ff",
+          "bytes": 1358
+        }
+      ]
+    },
+    {
+      "id": "jiezi-shu",
+      "title": "誡子書",
+      "edition": "維基文庫諸葛亮《誡子書》附傳本異文",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "諸葛亮；中文維基文庫貢獻者錄校。",
+      "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "維基文庫諸葛亮《誡子書》附傳本異文",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2077554"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "諸葛亮；中文維基文庫貢獻者錄校。",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2077554"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/jiezi-shu/content.json",
+          "sha256": "7be330044258fdf9d3380d4096c3b15d731df0bb387931faf9786646841b9a6b",
+          "bytes": 1002
+        },
+        {
+          "path": "books/jiezi-shu/edition.epub",
+          "sha256": "1f26ebe7c88cddbd3f61b412de62d24d7c97b684b45882b05b1126eaf8fb5d0f",
+          "bytes": 3455
+        },
+        {
+          "path": "books/jiezi-shu/edition.txt",
+          "sha256": "75a210ff50c6e8ec45c09d5cd2371e9a462c33635dafeb4e711c7edd005af244",
+          "bytes": 1650
+        },
+        {
+          "path": "books/jiezi-shu/meta.json",
+          "sha256": "a63df2cbf0fd970f438cdfa1ad99e0ffaca6e7937cd62820323af6e3a5e42c1e",
+          "bytes": 2927
+        },
+        {
+          "path": "s/53.html",
+          "sha256": "7e115c8e681370917ce7043a6a5cf3674c1b7579b28cd8508dee254ffd27f3f2",
+          "bytes": 1392
+        }
+      ]
+    },
+    {
+      "id": "jiaotiao-longchang",
+      "title": "教條示龍場諸生",
+      "edition": "維基文庫王守仁單篇，立志、勤學、改過、責善四條",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "王守仁；中文維基文庫貢獻者錄校。",
+      "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "維基文庫王守仁單篇，立志、勤學、改過、責善四條",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=421066"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "王守仁；中文維基文庫貢獻者錄校。",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=421066"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/jiaotiao-longchang/content.json",
+          "sha256": "c9b5501fa28a9de105832b572667df346ef03034449f79b46991e0576e13960a",
+          "bytes": 3951
+        },
+        {
+          "path": "books/jiaotiao-longchang/edition.epub",
+          "sha256": "523a106430a4016537a0422e5884e9a14ef2046e5130ef6c83231b2b4604a4b7",
+          "bytes": 4972
+        },
+        {
+          "path": "books/jiaotiao-longchang/edition.txt",
+          "sha256": "eed39c3728ac68d966bed4cb8d6ed6e252c53547b15592733ab67a94a47ecef5",
+          "bytes": 4648
+        },
+        {
+          "path": "books/jiaotiao-longchang/meta.json",
+          "sha256": "95a442cd0aa76938d705b18c1d7e57774602e2ba74324b23edc5cbdd07fe0e7c",
+          "bytes": 2990
+        },
+        {
+          "path": "s/54.html",
+          "sha256": "d0ebd4adbfdd379558c937a95ba8b57aa734d79568f7dccb7b7dfad6e64b79c8",
+          "bytes": 1441
+        }
+      ]
+    },
+    {
+      "id": "taishang-ganying-pian",
+      "title": "太上感應篇",
+      "edition": "維基文庫單篇傳本",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "佚名，託名太上老君；中文維基文庫貢獻者錄校。",
+      "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "維基文庫單篇傳本",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2569348"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "佚名，託名太上老君；中文維基文庫貢獻者錄校。",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2569348"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/taishang-ganying-pian/content.json",
+          "sha256": "ad5eb09eb81abf8dae8efbecb9842432ff1fcfa9c1a91448d1d56121090f342d",
+          "bytes": 5493
+        },
+        {
+          "path": "books/taishang-ganying-pian/edition.epub",
+          "sha256": "9e215b20202b8e8309b28045aabc221df1e53e907dc35c8bb7bcde4a6b7e54b8",
+          "bytes": 6021
+        },
+        {
+          "path": "books/taishang-ganying-pian/edition.txt",
+          "sha256": "5aa1baef88ac5e4ef0977621a183214863fc4ba2442ab9e84072958625c84e39",
+          "bytes": 5976
+        },
+        {
+          "path": "books/taishang-ganying-pian/meta.json",
+          "sha256": "9c039a5c64b162f2658b944ef79d0b5743f138e404b5c845edf04d6971207b58",
+          "bytes": 2856
+        },
+        {
+          "path": "s/55.html",
+          "sha256": "2837a1b20d2e1e853cb25ecb8daa8c1a08a6b8199c4e9e43e8833eba54e13fcd",
+          "bytes": 1437
+        }
+      ]
+    },
+    {
+      "id": "qingjing-jing",
+      "title": "太上老君說常清靜經",
+      "edition": "維基文庫《正統道藏》系統傳本，含葛翁、左玄真人、正一真人語",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "佚名，舊題太上老君說；中文維基文庫貢獻者錄校。",
+      "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "維基文庫《正統道藏》系統傳本，含葛翁、左玄真人、正一真人語",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=12757155"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "佚名，舊題太上老君說；中文維基文庫貢獻者錄校。",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=12757155"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/qingjing-jing/content.json",
+          "sha256": "85a7c41df00568a4ffc2344bd0b18e5fbbdaac899e5970ad352a2755a5deb860",
+          "bytes": 2581
+        },
+        {
+          "path": "books/qingjing-jing/edition.epub",
+          "sha256": "3f27984394ecb79b0bdb71493e7261601bc55fe903a2fa3d116f04569c0c57a3",
+          "bytes": 4430
+        },
+        {
+          "path": "books/qingjing-jing/edition.txt",
+          "sha256": "ec33df39692e8d1e6328065f293f3f4e1068e3a0bc1242010db54f6dc5525067",
+          "bytes": 3568
+        },
+        {
+          "path": "books/qingjing-jing/meta.json",
+          "sha256": "c3ce367e40bc6f91b7744b6614e4f09b3ef0b730a1e9cb6301165b8f23224b94",
+          "bytes": 3254
+        },
+        {
+          "path": "s/56.html",
+          "sha256": "2d8f1f4fb9115f12ffe279577dcd51bc2c43d493e486589c1e29b832b7eb33e9",
+          "bytes": 1516
+        }
+      ]
+    },
+    {
+      "id": "hanyao-fu",
+      "title": "寒窯賦（破窯賦）",
+      "edition": "依維基文庫《破窯賦》傳本；俗傳異本措辭、篇幅不同，此錄僅此本",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "傳呂蒙正，歸屬待考；中文維基文庫貢獻者錄校。",
+      "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "依維基文庫《破窯賦》傳本；俗傳異本措辭、篇幅不同，此錄僅此本",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2646145"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "傳呂蒙正，歸屬待考；中文維基文庫貢獻者錄校。",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2646145"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/hanyao-fu/content.json",
+          "sha256": "bb53684567671a75421dfbb1044c0d7b64cf68f29de942c9fb9c65cc95a0059e",
+          "bytes": 2583
+        },
+        {
+          "path": "books/hanyao-fu/edition.epub",
+          "sha256": "89d071f5915a13eaafc2633e80a9cfba08d6845be71b3c260970d70bfea4cad0",
+          "bytes": 4675
+        },
+        {
+          "path": "books/hanyao-fu/edition.txt",
+          "sha256": "c124c3a9a104ad0cbd5bc3b624413c6b69a903bb8ce4bf994a62387720ce65ce",
+          "bytes": 3582
+        },
+        {
+          "path": "books/hanyao-fu/meta.json",
+          "sha256": "e851fa0d50917b3a0b21617b8da39f1a14273c389c7d932efd458f28c063432a",
+          "bytes": 3300
+        },
+        {
+          "path": "s/57.html",
+          "sha256": "25941654bc3fbeaf2093057698515e2bcdcffac5bda41e36f48a62cd0d42bf13",
+          "bytes": 1497
+        }
+      ]
+    },
+    {
+      "id": "huangdi-yinfu-jing",
+      "title": "黃帝陰符經",
+      "edition": "《正統道藏》洞真部本文類影頁錄文，三章",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "佚名，舊題黃帝；中文維基文庫貢獻者錄校。",
+      "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "《正統道藏》洞真部本文類影頁錄文，三章",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=11120544"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "佚名，舊題黃帝；中文維基文庫貢獻者錄校。",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=11120544"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/huangdi-yinfu-jing/content.json",
+          "sha256": "06874f4e88da71b3a2c3980cb685cae80082a2c5381d6ae58293d433274e3231",
+          "bytes": 2173
+        },
+        {
+          "path": "books/huangdi-yinfu-jing/edition.epub",
+          "sha256": "25fc929e3e208bc792c56b3fa252618acb683598edb0ec09b24e03da71c9cd99",
+          "bytes": 5293
+        },
+        {
+          "path": "books/huangdi-yinfu-jing/edition.txt",
+          "sha256": "ce608945c8450149c5e2f1b4e1f8dcc47551a1951f484c6b0cc262701a0bd9f3",
+          "bytes": 4078
+        },
+        {
+          "path": "books/huangdi-yinfu-jing/meta.json",
+          "sha256": "67f6375101a2dd963b148761f52ffe11702fefcd6aa9f0eb798a217f79d08105",
+          "bytes": 3101
+        },
+        {
+          "path": "s/58.html",
+          "sha256": "783fe210216fd755b246354e21fd40803afb602010ec3d55e3a01418cbc666f1",
+          "bytes": 2277
+        }
+      ]
+    },
+    {
+      "id": "beiji-qianjin-yaofang",
+      "title": "備急千金要方",
+      "edition": "維基文庫三十卷本，卷五分上下，附序；保留底本缺字標記",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "孫思邈；中文維基文庫貢獻者錄校。",
+      "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "維基文庫三十卷本，卷五分上下，附序；保留底本缺字標記",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2246415"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "孫思邈；中文維基文庫貢獻者錄校。",
+          "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2246415"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/beiji-qianjin-yaofang/content.json",
+          "sha256": "5bc7273c0b2284346728ec626f99476ef6bd00bb8b3e84d7bf83907c169dbbdf",
+          "bytes": 2114113
+        },
+        {
+          "path": "books/beiji-qianjin-yaofang/edition.epub",
+          "sha256": "59ae7c0fa3975cd87a394e35d2a8b717b585bfadf28a1a4cbb4824fa354cfc16",
+          "bytes": 822422
+        },
+        {
+          "path": "books/beiji-qianjin-yaofang/edition.txt",
+          "sha256": "433d1f9b1a59fe633c1ee4a982970a45fd555da1f93da5a28ee9f15d896b1c43",
+          "bytes": 1547601
+        },
+        {
+          "path": "books/beiji-qianjin-yaofang/meta.json",
+          "sha256": "35646d15646d9eaab7e3b490af8b1e137ee610df4c0f862257e778da4730ac83",
+          "bytes": 3082
+        },
+        {
+          "path": "s/59.html",
+          "sha256": "3c91d7685e61bb356c522fb140ff97aeb193abb30c7d88eddbf00e5c24fd46b7",
+          "bytes": 7967
         }
       ]
     }

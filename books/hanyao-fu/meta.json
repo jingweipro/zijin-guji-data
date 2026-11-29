@@ -1,0 +1,81 @@
+{
+  "id": "hanyao-fu",
+  "legacyIndex": null,
+  "title": "寒窯賦（破窯賦）",
+  "aliases": [
+    "寒窑赋",
+    "破窑赋",
+    "寒窯賦",
+    "破窯賦"
+  ],
+  "author": "傳呂蒙正，歸屬待考",
+  "dynasty": "傳為北宋",
+  "byline": "傳為北宋 · 傳呂蒙正，歸屬待考",
+  "coverAuthor": "傳為北宋 · 傳呂蒙正，歸屬待考",
+  "section": "集",
+  "category": "别集类",
+  "genre": "集 · 别集类",
+  "layout": "classic",
+  "description": "依維基文庫《破窯賦》傳本；俗傳異本措辭、篇幅不同，此錄僅此本",
+  "excerpt": "天有不測風雲，人有旦夕禍福。蜈蚣百足，行不及蛇；雄雞兩翼，飛不過鴉；馬有千里之程，無騎不能自往；人有沖天之志，非運不能自通。蓋聞：人生在世，富貴",
+  "edition": "依維基文庫《破窯賦》傳本；俗傳異本措辭、篇幅不同，此錄僅此本",
+  "verifiedEdition": "依維基文庫《破窯賦》傳本；俗傳異本措辭、篇幅不同，此錄僅此本",
+  "workId": "work-hanyao-fu",
+  "editionId": "edition-hanyao-fu-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "傳呂蒙正，歸屬待考；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "sourceUrl": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2646145"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "依維基文庫《破窯賦》傳本；俗傳異本措辭、篇幅不同，此錄僅此本",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2646145"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "傳呂蒙正，歸屬待考；中文維基文庫貢獻者錄校。",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2646145"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 620,
+  "contentSha256": "bb53684567671a75421dfbb1044c0d7b64cf68f29de942c9fb9c65cc95a0059e",
+  "exports": {
+    "contentSha256": "bb53684567671a75421dfbb1044c0d7b64cf68f29de942c9fb9c65cc95a0059e",
+    "licence": "CC BY-SA 4.0",
+    "credit": "傳呂蒙正，歸屬待考；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "c124c3a9a104ad0cbd5bc3b624413c6b69a903bb8ce4bf994a62387720ce65ce",
+    "epubSha256": "89d071f5915a13eaafc2633e80a9cfba08d6845be71b3c260970d70bfea4cad0"
+  },
+  "creditPage": "s/57.html",
+  "creditSha256": "25941654bc3fbeaf2093057698515e2bcdcffac5bda41e36f48a62cd0d42bf13"
+}

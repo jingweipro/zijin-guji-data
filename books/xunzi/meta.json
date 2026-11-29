@@ -1,0 +1,76 @@
+{
+  "id": "xunzi",
+  "legacyIndex": null,
+  "title": "荀子",
+  "aliases": [],
+  "author": "荀況，唐楊倞注",
+  "dynasty": "戰國",
+  "byline": "戰國 · 荀況，唐楊倞注",
+  "coverAuthor": "戰國 · 荀況，唐楊倞注",
+  "section": "子",
+  "category": "儒家类",
+  "genre": "子 · 儒家类",
+  "layout": "classic",
+  "description": "維基文庫二十卷三十二篇，附楊倞序，原頁有注處分排夾注",
+  "excerpt": "昔周公稽古三五之道，損益夏、殷之典，制禮作樂，以仁義理天下，其德化刑政存乎《詩》。至于幽、厲失道，始變《風》變《雅》作矣。平王東遷，諸侯力政，逮",
+  "edition": "維基文庫二十卷三十二篇，附楊倞序，原頁有注處分排夾注",
+  "verifiedEdition": "維基文庫二十卷三十二篇，附楊倞序，原頁有注處分排夾注",
+  "workId": "work-ref-080",
+  "editionId": "edition-xunzi-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "荀況，唐楊倞注；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "sourceUrl": "https://zh.wikisource.org/w/index.php?action=raw&oldid=12971595"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "維基文庫二十卷三十二篇，附楊倞序，原頁有注處分排夾注",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=12971595"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "荀況，唐楊倞注；中文維基文庫貢獻者錄校。",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=12971595"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 33,
+  "characters": 110056,
+  "contentSha256": "7d592cd79fa10c269a81d33d648fd58f96397136e9c3cefdd6385d0f0223880a",
+  "exports": {
+    "contentSha256": "7d592cd79fa10c269a81d33d648fd58f96397136e9c3cefdd6385d0f0223880a",
+    "licence": "CC BY-SA 4.0",
+    "credit": "荀況，唐楊倞注；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "ee00c23b183e8f47fbe358eeaeeffc9e528e4421d3552c23625ec058e1b1894e",
+    "epubSha256": "26d3290859c083f79d54353a0dfa02e8aa503976b7352de4c4481e26931405cb"
+  },
+  "creditPage": "s/51.html",
+  "creditSha256": "d055a03635e9bc3a9dea4ecded6d246fda914e30d9b4f5d3068dd5c5eb1005f0"
+}

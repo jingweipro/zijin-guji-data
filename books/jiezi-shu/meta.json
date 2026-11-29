@@ -1,0 +1,76 @@
+{
+  "id": "jiezi-shu",
+  "legacyIndex": null,
+  "title": "誡子書",
+  "aliases": [],
+  "author": "諸葛亮",
+  "dynasty": "三國蜀漢",
+  "byline": "三國蜀漢 · 諸葛亮",
+  "coverAuthor": "三國蜀漢 · 諸葛亮",
+  "section": "集",
+  "category": "别集类",
+  "genre": "集 · 别集类",
+  "layout": "classic",
+  "description": "維基文庫諸葛亮《誡子書》附傳本異文",
+  "excerpt": "夫君子之行，靜以修身，儉以養德。非澹泊無以明志，非寧靜無以致遠。夫學須靜也，才須學也。非學無以廣才，非志無以成學。慆",
+  "edition": "維基文庫諸葛亮《誡子書》附傳本異文",
+  "verifiedEdition": "維基文庫諸葛亮《誡子書》附傳本異文",
+  "workId": "work-jiezi-shu",
+  "editionId": "edition-jiezi-shu-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "諸葛亮；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "sourceUrl": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2077554"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "維基文庫諸葛亮《誡子書》附傳本異文",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2077554"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "諸葛亮；中文維基文庫貢獻者錄校。",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2077554"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 104,
+  "contentSha256": "7be330044258fdf9d3380d4096c3b15d731df0bb387931faf9786646841b9a6b",
+  "exports": {
+    "contentSha256": "7be330044258fdf9d3380d4096c3b15d731df0bb387931faf9786646841b9a6b",
+    "licence": "CC BY-SA 4.0",
+    "credit": "諸葛亮；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "75a210ff50c6e8ec45c09d5cd2371e9a462c33635dafeb4e711c7edd005af244",
+    "epubSha256": "1f26ebe7c88cddbd3f61b412de62d24d7c97b684b45882b05b1126eaf8fb5d0f"
+  },
+  "creditPage": "s/53.html",
+  "creditSha256": "7e115c8e681370917ce7043a6a5cf3674c1b7579b28cd8508dee254ffd27f3f2"
+}

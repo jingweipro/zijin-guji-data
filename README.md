@@ -18,7 +18,7 @@ Each book includes JSON, TXT, EPUB, metadata and attribution. Preserve per-book 
 ## 授权 / Licensing
 本仓库不对公有领域的古籍原文主张专有权利；电子整理、校注等依法受保护的贡献按各自许可使用。子衿古籍拥有权利的整理贡献沿用相应书籍许可。权利人继续保有其权利。各书的详细许可、修改说明与上游链接见出处页及目录清单。
 
-本组31部：28部中文维基文库与1部Kanripo为CC BY-SA 4.0，1部故宫为CC BY 4.0，1部Chinese Poetry为MIT。MIT原文另附 licenses/MIT-chinese-poetry.txt。
+本组共 40 部。1 部采用 CC BY 4.0，38 部采用 CC BY-SA 4.0，1 部采用 MIT。MIT 原文见 licenses/MIT-chinese-poetry.txt。
 
 ## 书目 / Catalogue
 
@@ -55,6 +55,15 @@ Each book includes JSON, TXT, EPUB, metadata and attribution. Preserve per-book 
 | 古文觀止 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/guwen-guanzhi/edition.txt) · [EPUB](books/guwen-guanzhi/edition.epub) · [JSON](books/guwen-guanzhi/content.json) | [版本及署名](s/29.html) |
 | 孝經 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/xiaojing-jing/edition.txt) · [EPUB](books/xiaojing-jing/edition.epub) · [JSON](books/xiaojing-jing/content.json) | [版本及署名](s/30.html) |
 | 爾雅 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/erya-jing/edition.txt) · [EPUB](books/erya-jing/edition.epub) · [JSON](books/erya-jing/content.json) | [版本及署名](s/31.html) |
+| 荀子 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/xunzi/edition.txt) · [EPUB](books/xunzi/edition.epub) · [JSON](books/xunzi/content.json) | [版本及署名](s/51.html) |
+| 神滅論 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/shenmie-lun/edition.txt) · [EPUB](books/shenmie-lun/edition.epub) · [JSON](books/shenmie-lun/content.json) | [版本及署名](s/52.html) |
+| 誡子書 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/jiezi-shu/edition.txt) · [EPUB](books/jiezi-shu/edition.epub) · [JSON](books/jiezi-shu/content.json) | [版本及署名](s/53.html) |
+| 教條示龍場諸生 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/jiaotiao-longchang/edition.txt) · [EPUB](books/jiaotiao-longchang/edition.epub) · [JSON](books/jiaotiao-longchang/content.json) | [版本及署名](s/54.html) |
+| 太上感應篇 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/taishang-ganying-pian/edition.txt) · [EPUB](books/taishang-ganying-pian/edition.epub) · [JSON](books/taishang-ganying-pian/content.json) | [版本及署名](s/55.html) |
+| 太上老君說常清靜經 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/qingjing-jing/edition.txt) · [EPUB](books/qingjing-jing/edition.epub) · [JSON](books/qingjing-jing/content.json) | [版本及署名](s/56.html) |
+| 寒窯賦（破窯賦） | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/hanyao-fu/edition.txt) · [EPUB](books/hanyao-fu/edition.epub) · [JSON](books/hanyao-fu/content.json) | [版本及署名](s/57.html) |
+| 黃帝陰符經 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/huangdi-yinfu-jing/edition.txt) · [EPUB](books/huangdi-yinfu-jing/edition.epub) · [JSON](books/huangdi-yinfu-jing/content.json) | [版本及署名](s/58.html) |
+| 備急千金要方 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/beiji-qianjin-yaofang/edition.txt) · [EPUB](books/beiji-qianjin-yaofang/edition.epub) · [JSON](books/beiji-qianjin-yaofang/content.json) | [版本及署名](s/59.html) |
 
 ## 纠错 / Corrections
 欢迎使用 Issues 提交书名、版本、章句、原始出处及修改理由。不要上传未授权资料或个人信息。
