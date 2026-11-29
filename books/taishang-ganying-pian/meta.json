@@ -1,0 +1,76 @@
+{
+  "id": "taishang-ganying-pian",
+  "legacyIndex": null,
+  "title": "太上感應篇",
+  "aliases": [],
+  "author": "佚名，託名太上老君",
+  "dynasty": "宋代流傳",
+  "byline": "宋代流傳 · 佚名，託名太上老君",
+  "coverAuthor": "宋代流傳 · 佚名，託名太上老君",
+  "section": "道",
+  "category": "太清部",
+  "genre": "道 · 太清部",
+  "layout": "classic",
+  "description": "維基文庫單篇傳本",
+  "excerpt": "太上曰：「禍福無門，惟人自召；善惡之報，如影隨形。」",
+  "edition": "維基文庫單篇傳本",
+  "verifiedEdition": "維基文庫單篇傳本",
+  "workId": "work-taishang-ganying-pian",
+  "editionId": "edition-taishang-ganying-pian-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "佚名，託名太上老君；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "sourceUrl": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2569348"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "維基文庫單篇傳本",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2569348"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "佚名，託名太上老君；中文維基文庫貢獻者錄校。",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2569348"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 1282,
+  "contentSha256": "ad5eb09eb81abf8dae8efbecb9842432ff1fcfa9c1a91448d1d56121090f342d",
+  "exports": {
+    "contentSha256": "ad5eb09eb81abf8dae8efbecb9842432ff1fcfa9c1a91448d1d56121090f342d",
+    "licence": "CC BY-SA 4.0",
+    "credit": "佚名，託名太上老君；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "5aa1baef88ac5e4ef0977621a183214863fc4ba2442ab9e84072958625c84e39",
+    "epubSha256": "9e215b20202b8e8309b28045aabc221df1e53e907dc35c8bb7bcde4a6b7e54b8"
+  },
+  "creditPage": "s/55.html",
+  "creditSha256": "2837a1b20d2e1e853cb25ecb8daa8c1a08a6b8199c4e9e43e8833eba54e13fcd"
+}

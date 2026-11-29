@@ -1,0 +1,76 @@
+{
+  "id": "huangdi-yinfu-jing",
+  "legacyIndex": null,
+  "title": "黃帝陰符經",
+  "aliases": [],
+  "author": "佚名，舊題黃帝",
+  "dynasty": "成書時代待考",
+  "byline": "成書時代待考 · 佚名，舊題黃帝",
+  "coverAuthor": "成書時代待考 · 佚名，舊題黃帝",
+  "section": "道",
+  "category": "洞真部",
+  "genre": "道 · 洞真部",
+  "layout": "classic",
+  "description": "《正統道藏》洞真部本文類影頁錄文，三章",
+  "excerpt": "觀天之道，執天之行，盡矣。天有五賊，見之者昌。五賊在心，施行於天。宇宙在乎手，萬化生乎身。天性，人也；人心，機也。立天之道，以定人也。天發殺機，",
+  "edition": "《正統道藏》洞真部本文類影頁錄文，三章",
+  "verifiedEdition": "《正統道藏》洞真部本文類影頁錄文，三章",
+  "workId": "work-huangdi-yinfu-jing",
+  "editionId": "edition-huangdi-yinfu-jing-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "佚名，舊題黃帝；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "sourceUrl": "https://zh.wikisource.org/w/index.php?action=raw&oldid=11120544"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "《正統道藏》洞真部本文類影頁錄文，三章",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=11120544"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "佚名，舊題黃帝；中文維基文庫貢獻者錄校。",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=11120544"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 3,
+  "characters": 471,
+  "contentSha256": "06874f4e88da71b3a2c3980cb685cae80082a2c5381d6ae58293d433274e3231",
+  "exports": {
+    "contentSha256": "06874f4e88da71b3a2c3980cb685cae80082a2c5381d6ae58293d433274e3231",
+    "licence": "CC BY-SA 4.0",
+    "credit": "佚名，舊題黃帝；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "ce608945c8450149c5e2f1b4e1f8dcc47551a1951f484c6b0cc262701a0bd9f3",
+    "epubSha256": "25fc929e3e208bc792c56b3fa252618acb683598edb0ec09b24e03da71c9cd99"
+  },
+  "creditPage": "s/58.html",
+  "creditSha256": "783fe210216fd755b246354e21fd40803afb602010ec3d55e3a01418cbc666f1"
+}

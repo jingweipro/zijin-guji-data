@@ -1,0 +1,76 @@
+{
+  "id": "shenmie-lun",
+  "legacyIndex": null,
+  "title": "神滅論",
+  "aliases": [],
+  "author": "范縝",
+  "dynasty": "南朝",
+  "byline": "南朝 · 范縝",
+  "coverAuthor": "南朝 · 范縝",
+  "section": "子",
+  "category": "杂家类",
+  "genre": "子 · 杂家类",
+  "layout": "classic",
+  "description": "維基文庫問答體全篇",
+  "excerpt": "或問予云：「神滅，何以知其滅也？」答曰：「神卽形也，形卽神也；是以形存則神存，形謝則神滅也。」",
+  "edition": "維基文庫問答體全篇",
+  "verifiedEdition": "維基文庫問答體全篇",
+  "workId": "work-shenmie-lun",
+  "editionId": "edition-shenmie-lun-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "范縝；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "sourceUrl": "https://zh.wikisource.org/w/index.php?action=raw&oldid=877306"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "維基文庫問答體全篇",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=877306"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "范縝；中文維基文庫貢獻者錄校。",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=877306"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 1928,
+  "contentSha256": "c293fc93101df3bae1363d7d01eeedf8c580f501e8bd6e0d3b1f6df6a92cde2b",
+  "exports": {
+    "contentSha256": "c293fc93101df3bae1363d7d01eeedf8c580f501e8bd6e0d3b1f6df6a92cde2b",
+    "licence": "CC BY-SA 4.0",
+    "credit": "范縝；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "1af96c131505f8a6bcc74491ee8c6d3fc1f64a934acbb083abbff4b45d152b9b",
+    "epubSha256": "cb99bae311c81a87c74ab49d8939d905bd5243f033998b760c0d17006a50cce8"
+  },
+  "creditPage": "s/52.html",
+  "creditSha256": "aa1e0fc9c6842fe3836a189691cc4f999964aaa384b55c3dd033d98b2556a9ff"
+}

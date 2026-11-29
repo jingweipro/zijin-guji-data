@@ -1,0 +1,76 @@
+{
+  "id": "qingjing-jing",
+  "legacyIndex": null,
+  "title": "太上老君說常清靜經",
+  "aliases": [],
+  "author": "佚名，舊題太上老君說",
+  "dynasty": "唐代流傳",
+  "byline": "唐代流傳 · 佚名，舊題太上老君說",
+  "coverAuthor": "唐代流傳 · 佚名，舊題太上老君說",
+  "section": "道",
+  "category": "洞神部",
+  "genre": "道 · 洞神部",
+  "layout": "classic",
+  "description": "維基文庫《正統道藏》系統傳本，含葛翁、左玄真人、正一真人語",
+  "excerpt": "老君曰：大道無形，生育天地；大道無情，運行日月；大道無名，長養萬物；吾不知其名，強名曰道。夫道者：有清有濁，有動有靜；天清地濁，天動地靜；男清女",
+  "edition": "維基文庫《正統道藏》系統傳本，含葛翁、左玄真人、正一真人語",
+  "verifiedEdition": "維基文庫《正統道藏》系統傳本，含葛翁、左玄真人、正一真人語",
+  "workId": "work-qingjing-jing",
+  "editionId": "edition-qingjing-jing-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "佚名，舊題太上老君說；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "sourceUrl": "https://zh.wikisource.org/w/index.php?action=raw&oldid=12757155"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "維基文庫《正統道藏》系統傳本，含葛翁、左玄真人、正一真人語",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=12757155"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "佚名，舊題太上老君說；中文維基文庫貢獻者錄校。",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=12757155"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 595,
+  "contentSha256": "85a7c41df00568a4ffc2344bd0b18e5fbbdaac899e5970ad352a2755a5deb860",
+  "exports": {
+    "contentSha256": "85a7c41df00568a4ffc2344bd0b18e5fbbdaac899e5970ad352a2755a5deb860",
+    "licence": "CC BY-SA 4.0",
+    "credit": "佚名，舊題太上老君說；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "ec33df39692e8d1e6328065f293f3f4e1068e3a0bc1242010db54f6dc5525067",
+    "epubSha256": "3f27984394ecb79b0bdb71493e7261601bc55fe903a2fa3d116f04569c0c57a3"
+  },
+  "creditPage": "s/56.html",
+  "creditSha256": "2d8f1f4fb9115f12ffe279577dcd51bc2c43d493e486589c1e29b832b7eb33e9"
+}

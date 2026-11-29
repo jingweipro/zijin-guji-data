@@ -1,0 +1,76 @@
+{
+  "id": "jiaotiao-longchang",
+  "legacyIndex": null,
+  "title": "教條示龍場諸生",
+  "aliases": [],
+  "author": "王守仁",
+  "dynasty": "明",
+  "byline": "明 · 王守仁",
+  "coverAuthor": "明 · 王守仁",
+  "section": "集",
+  "category": "别集类",
+  "genre": "集 · 别集类",
+  "layout": "classic",
+  "description": "維基文庫王守仁單篇，立志、勤學、改過、責善四條",
+  "excerpt": "諸生相從於此，甚盛。恐無能為助也，以四事相規，聊以答諸生之意。一曰立志，二曰勤學，三曰改過，四曰責善。其慎聽，毋忽！",
+  "edition": "維基文庫王守仁單篇，立志、勤學、改過、責善四條",
+  "verifiedEdition": "維基文庫王守仁單篇，立志、勤學、改過、責善四條",
+  "workId": "work-jiaotiao-longchang",
+  "editionId": "edition-jiaotiao-longchang-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "王守仁；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "sourceUrl": "https://zh.wikisource.org/w/index.php?action=raw&oldid=421066"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "維基文庫王守仁單篇，立志、勤學、改過、責善四條",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=421066"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "王守仁；中文維基文庫貢獻者錄校。",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=421066"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 963,
+  "contentSha256": "c9b5501fa28a9de105832b572667df346ef03034449f79b46991e0576e13960a",
+  "exports": {
+    "contentSha256": "c9b5501fa28a9de105832b572667df346ef03034449f79b46991e0576e13960a",
+    "licence": "CC BY-SA 4.0",
+    "credit": "王守仁；中文維基文庫貢獻者錄校。",
+    "method": "據所列固定原頁重排，保留底本文字與標記注文，移除介面導覽。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "eed39c3728ac68d966bed4cb8d6ed6e252c53547b15592733ab67a94a47ecef5",
+    "epubSha256": "523a106430a4016537a0422e5884e9a14ef2046e5130ef6c83231b2b4604a4b7"
+  },
+  "creditPage": "s/54.html",
+  "creditSha256": "d0ebd4adbfdd379558c937a95ba8b57aa734d79568f7dccb7b7dfad6e64b79c8"
+}
