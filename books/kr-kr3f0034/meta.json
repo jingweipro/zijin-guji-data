@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr3f0034",
+  "legacyIndex": null,
+  "title": "數術記遺",
+  "aliases": [],
+  "author": "徐岳",
+  "dynasty": "漢",
+  "byline": "漢 · 徐岳",
+  "coverAuthor": "漢 · 徐岳",
+  "section": "子",
+  "category": "天文算法类",
+  "genre": "子 · 天文算法类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR3f0034 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書　子部六",
+  "edition": "漢籍リポジトリ KR3f0034 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR3f0034 · 文淵閣四庫全書",
+  "workId": "work-kr3f0034",
+  "editionId": "edition-kr-kr3f0034-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR3f0034/tree/48898c46ab32eabc6cac93ea98c17ee13ad1354c"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR3f0034 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR3f0034/tree/48898c46ab32eabc6cac93ea98c17ee13ad1354c"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR3f0034/tree/48898c46ab32eabc6cac93ea98c17ee13ad1354c"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 2,
+  "characters": 5525,
+  "contentSha256": "9954e207a9642718d6be24503dd81c2e4e066a7d07c6381b01765da5978f4032",
+  "exports": {
+    "contentSha256": "9954e207a9642718d6be24503dd81c2e4e066a7d07c6381b01765da5978f4032",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "408168df4c6cd4cf82284e689d75d34d47b176abbbcfdc2683ea398a8d4c94a9",
+    "epubSha256": "8169ca2018cd96547adfc82b3505d7977b6f178bf48e94f658cd0c5d1ce60f34"
+  },
+  "creditPage": "s/124.html",
+  "creditSha256": "9bf3f428c2c8c1ad5ba39ab428424594584d2cbb274ed1d596b56f716bd121ca"
+}

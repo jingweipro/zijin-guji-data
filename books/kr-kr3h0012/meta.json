@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr3h0012",
+  "legacyIndex": null,
+  "title": "畫山水賦",
+  "aliases": [],
+  "author": "荊浩",
+  "dynasty": "唐",
+  "byline": "唐 · 荊浩",
+  "coverAuthor": "唐 · 荊浩",
+  "section": "子",
+  "category": "艺术类",
+  "genre": "子 · 艺术类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR3h0012 · 文淵閣四庫全書（漢籍庫編校）",
+  "excerpt": "欽定四庫全書　子部八",
+  "edition": "漢籍リポジトリ KR3h0012 · 文淵閣四庫全書（漢籍庫編校）",
+  "verifiedEdition": "漢籍リポジトリ KR3h0012 · 文淵閣四庫全書（漢籍庫編校）",
+  "workId": "work-kr3h0012",
+  "editionId": "edition-kr-kr3h0012-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR3h0012/tree/a65a83c66254d77960e170499ba91d6e50e51a13"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR3h0012 · 文淵閣四庫全書（漢籍庫編校）",
+      "url": "https://github.com/kanripo/KR3h0012/tree/a65a83c66254d77960e170499ba91d6e50e51a13"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR3h0012/tree/a65a83c66254d77960e170499ba91d6e50e51a13"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 2585,
+  "contentSha256": "2c4da06a9a952cd0b78a0c36bd40f223514425ffb0edbd4177bf94b04bc2301e",
+  "exports": {
+    "contentSha256": "2c4da06a9a952cd0b78a0c36bd40f223514425ffb0edbd4177bf94b04bc2301e",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "b8d1514fd6f701194fa4d39d7211539cd7173edbd928701a9bfa281d1aa594f7",
+    "epubSha256": "91816458025832910cf9abe9f50dc8f4cc9ec14e5a0e961608022bb0195c51fc"
+  },
+  "creditPage": "s/138.html",
+  "creditSha256": "02e58b0f307ac17039105438e5c6a9348fc82a5e618617b65f3ac9541df67568"
+}

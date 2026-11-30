@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr3h0004",
+  "legacyIndex": null,
+  "title": "貞觀公私畫史",
+  "aliases": [],
+  "author": "裴孝源",
+  "dynasty": "唐",
+  "byline": "唐 · 裴孝源",
+  "coverAuthor": "唐 · 裴孝源",
+  "section": "子",
+  "category": "艺术类",
+  "genre": "子 · 艺术类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR3h0004 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書　子部八",
+  "edition": "漢籍リポジトリ KR3h0004 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR3h0004 · 文淵閣四庫全書",
+  "workId": "work-kr3h0004",
+  "editionId": "edition-kr-kr3h0004-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR3h0004/tree/26a4804b104f2667e5c4ca5b33ef01757ab528d8"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR3h0004 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR3h0004/tree/26a4804b104f2667e5c4ca5b33ef01757ab528d8"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR3h0004/tree/26a4804b104f2667e5c4ca5b33ef01757ab528d8"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 2,
+  "characters": 4817,
+  "contentSha256": "71bf9e8ffe6980e3bb2116d44cf46266019c3d5b88198dd471346d1c1f8239b8",
+  "exports": {
+    "contentSha256": "71bf9e8ffe6980e3bb2116d44cf46266019c3d5b88198dd471346d1c1f8239b8",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "8282b2d353f1fd0de0033475d40f85a50004657fa7e159929844275c59dad675",
+    "epubSha256": "86f8c379cb7a3bcbd7ababc635173c04231755a31169932ea0fb6d9ac8176969"
+  },
+  "creditPage": "s/136.html",
+  "creditSha256": "e452ced88a827d0f949930a34db125c3be6096bbfb8b02bd89ba50ec7144fe5b"
+}

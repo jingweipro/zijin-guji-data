@@ -1,0 +1,78 @@
+{
+  "id": "kr-kr3h0072",
+  "legacyIndex": null,
+  "title": "傳神秘要",
+  "aliases": [
+    "傳神祕要"
+  ],
+  "author": "蔣驥",
+  "dynasty": "清",
+  "byline": "清 · 蔣驥",
+  "coverAuthor": "清 · 蔣驥",
+  "section": "子",
+  "category": "艺术类",
+  "genre": "子 · 艺术类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR3h0072 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書",
+  "edition": "漢籍リポジトリ KR3h0072 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR3h0072 · 文淵閣四庫全書",
+  "workId": "work-kr3h0072",
+  "editionId": "edition-kr-kr3h0072-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。外字按漢籍リポジトリ字表的原字欄逐碼還原。",
+    "sourceUrl": "https://github.com/kanripo/KR3h0072/tree/6106a4f15460859f9c038d0762dcb8a19f0856c4"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR3h0072 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR3h0072/tree/6106a4f15460859f9c038d0762dcb8a19f0856c4"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR3h0072/tree/6106a4f15460859f9c038d0762dcb8a19f0856c4"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 4314,
+  "contentSha256": "0f6e554ecccf3027137ab31d8ee31c447a007e35dc94ccbde116c7f932b31dec",
+  "exports": {
+    "contentSha256": "0f6e554ecccf3027137ab31d8ee31c447a007e35dc94ccbde116c7f932b31dec",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。外字按漢籍リポジトリ字表的原字欄逐碼還原。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "ec462010840bff60afa921a733f02fa8967cdf518733da949fbcc6f81fa68d38",
+    "epubSha256": "4f39a4cac918e2bbe1308629a9b5cb2b7d4fc7914f62836be1b8678f04167ddd"
+  },
+  "creditPage": "s/144.html",
+  "creditSha256": "72ec581ede62f7abcd9abdaa084c5278f9d2e69848266f7090fa3e7753585be7"
+}

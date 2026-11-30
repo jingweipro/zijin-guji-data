@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr4j0058",
+  "legacyIndex": null,
+  "title": "斷腸詞",
+  "aliases": [],
+  "author": "朱淑眞",
+  "dynasty": "宋",
+  "byline": "宋 · 朱淑眞",
+  "coverAuthor": "宋 · 朱淑眞",
+  "section": "集",
+  "category": "词曲类",
+  "genre": "集 · 词曲类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR4j0058 · 文淵閣四庫全書",
+  "excerpt": "㫁腸詞紀畧淑真淛中海寧人文公姪女也文章幽豔才色娟麗實閨閤所罕見者因匹偶非倫弗遂素志賦㫁腸集十巻以自解臨安王唐佐為傳以述其始末呉中士大夫集其詩二百",
+  "edition": "漢籍リポジトリ KR4j0058 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR4j0058 · 文淵閣四庫全書",
+  "workId": "work-kr4j0058",
+  "editionId": "edition-kr-kr4j0058-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR4j0058/tree/62fbb9fd67032df3675228abbbf912b244b44437"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR4j0058 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR4j0058/tree/62fbb9fd67032df3675228abbbf912b244b44437"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR4j0058/tree/62fbb9fd67032df3675228abbbf912b244b44437"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 3,
+  "characters": 1642,
+  "contentSha256": "4627e9acab1ef8ee7f698827a5b2acd3f033c0682692a7f957db151d44307fb1",
+  "exports": {
+    "contentSha256": "4627e9acab1ef8ee7f698827a5b2acd3f033c0682692a7f957db151d44307fb1",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "5f7d6f3b3df40225a56301bdc0405401a06919c21584b1793eaa14d0c3f0e14a",
+    "epubSha256": "4a1d7d37637011fbf6778b770868f0ed80cc614f8216ff32b51ffe93c3dca60e"
+  },
+  "creditPage": "s/213.html",
+  "creditSha256": "aa16c1d0097cfbfdb548fc0d6f2147124b8d55d4112459c96bcf5d426f8f38fd"
+}

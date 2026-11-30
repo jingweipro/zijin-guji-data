@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr4i0061",
+  "legacyIndex": null,
+  "title": "談龍錄",
+  "aliases": [],
+  "author": "趙執信",
+  "dynasty": "清",
+  "byline": "清 · 趙執信",
+  "coverAuthor": "清 · 趙執信",
+  "section": "集",
+  "category": "诗文评类",
+  "genre": "集 · 诗文评类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR4i0061 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書",
+  "edition": "漢籍リポジトリ KR4i0061 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR4i0061 · 文淵閣四庫全書",
+  "workId": "work-kr4i0061",
+  "editionId": "edition-kr-kr4i0061-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR4i0061/tree/8d9ee3bc140e62dc73381ff88b60ae1724e81b04"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR4i0061 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR4i0061/tree/8d9ee3bc140e62dc73381ff88b60ae1724e81b04"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR4i0061/tree/8d9ee3bc140e62dc73381ff88b60ae1724e81b04"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 4072,
+  "contentSha256": "93cca6ea40e52d1de7e26442331d0b6cfcbc82758fff8a7e3c9d17a16be23c5c",
+  "exports": {
+    "contentSha256": "93cca6ea40e52d1de7e26442331d0b6cfcbc82758fff8a7e3c9d17a16be23c5c",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "0034cb56a5ce2d250cef3682ac23274865f5e1487136ce32cd7f57720119d743",
+    "epubSha256": "8a29758ffb95224305449cc186290f46babee03a9fb47636220b7ffbff5d323d"
+  },
+  "creditPage": "s/194.html",
+  "creditSha256": "5fecba1b090e752478522d16e7cea823cb50e91080dde402e25d19afecf95052"
+}

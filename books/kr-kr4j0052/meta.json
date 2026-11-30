@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr4j0052",
+  "legacyIndex": null,
+  "title": "山中白雲詞",
+  "aliases": [],
+  "author": "張炎",
+  "dynasty": "宋",
+  "byline": "宋 · 張炎",
+  "coverAuthor": "宋 · 張炎",
+  "section": "集",
+  "category": "词曲类",
+  "genre": "集 · 词曲类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR4j0052 · 文淵閣四庫全書（漢籍庫編校）",
+  "excerpt": "欽定四庫全書　集部十",
+  "edition": "漢籍リポジトリ KR4j0052 · 文淵閣四庫全書（漢籍庫編校）",
+  "verifiedEdition": "漢籍リポジトリ KR4j0052 · 文淵閣四庫全書（漢籍庫編校）",
+  "workId": "work-kr4j0052",
+  "editionId": "edition-kr-kr4j0052-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR4j0052/tree/5286b6a1b6282445e4969ae58d37a6c9a114f60c"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR4j0052 · 文淵閣四庫全書（漢籍庫編校）",
+      "url": "https://github.com/kanripo/KR4j0052/tree/5286b6a1b6282445e4969ae58d37a6c9a114f60c"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR4j0052/tree/5286b6a1b6282445e4969ae58d37a6c9a114f60c"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 8,
+  "characters": 36124,
+  "contentSha256": "2cf449dd97dec94f187d4d016c71560c94f009c1e5371e3fff0e192de6e1b7e9",
+  "exports": {
+    "contentSha256": "2cf449dd97dec94f187d4d016c71560c94f009c1e5371e3fff0e192de6e1b7e9",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "eb6bd9f0f5b00b2cea6a4c32e543126509b60bc3dfaed1829099b943be1789e5",
+    "epubSha256": "4a37b353f06e88e81eb7766800d83a4abce4b87ca8f11f299e32e30dde34a94e"
+  },
+  "creditPage": "s/211.html",
+  "creditSha256": "fdfcdc24d354f638491891bd94157395298ce80754a7b11ffab9e17d90f7cf05"
+}

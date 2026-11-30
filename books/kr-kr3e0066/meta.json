@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr3e0066",
+  "legacyIndex": null,
+  "title": "醫經溯洄集",
+  "aliases": [],
+  "author": "王履",
+  "dynasty": "元",
+  "byline": "元 · 王履",
+  "coverAuthor": "元 · 王履",
+  "section": "子",
+  "category": "医家类",
+  "genre": "子 · 医家类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR3e0066 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書　子部五",
+  "edition": "漢籍リポジトリ KR3e0066 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR3e0066 · 文淵閣四庫全書",
+  "workId": "work-kr3e0066",
+  "editionId": "edition-kr-kr3e0066-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR3e0066/tree/1f8097806368b8b28982318e7f32d9215f260090"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR3e0066 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR3e0066/tree/1f8097806368b8b28982318e7f32d9215f260090"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR3e0066/tree/1f8097806368b8b28982318e7f32d9215f260090"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 3,
+  "characters": 28185,
+  "contentSha256": "c22b76565c586cd02d8808fcd7579546dfb7cde85e23ecdb313f309352bb1f03",
+  "exports": {
+    "contentSha256": "c22b76565c586cd02d8808fcd7579546dfb7cde85e23ecdb313f309352bb1f03",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "5705a25a05436a891e71e4f10318c264f0d3ee78d865dc0d9a27be8d56a40522",
+    "epubSha256": "5227179e55829f7284c209093694ddd8049fad7ce7326c5051ae8ef73e197b3c"
+  },
+  "creditPage": "s/63.html",
+  "creditSha256": "b850118d510b76ee49be30e14085a3b84714cdf0237be0e445ff1cc20ee90abe"
+}

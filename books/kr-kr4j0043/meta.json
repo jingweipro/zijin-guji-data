@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr4j0043",
+  "legacyIndex": null,
+  "title": "放翁詞",
+  "aliases": [],
+  "author": "陸游",
+  "dynasty": "宋",
+  "byline": "宋 · 陸游",
+  "coverAuthor": "宋 · 陸游",
+  "section": "集",
+  "category": "词曲类",
+  "genre": "集 · 词曲类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR4j0043 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書　集部十",
+  "edition": "漢籍リポジトリ KR4j0043 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR4j0043 · 文淵閣四庫全書",
+  "workId": "work-kr4j0043",
+  "editionId": "edition-kr-kr4j0043-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR4j0043/tree/f977c1f7ba0bdf4c72583b95e3794c268a12edee"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR4j0043 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR4j0043/tree/f977c1f7ba0bdf4c72583b95e3794c268a12edee"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR4j0043/tree/f977c1f7ba0bdf4c72583b95e3794c268a12edee"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 3,
+  "characters": 9148,
+  "contentSha256": "db17ec33b4b326b8309e92ad54026394accb55c348cf7182d5557384f2197a1f",
+  "exports": {
+    "contentSha256": "db17ec33b4b326b8309e92ad54026394accb55c348cf7182d5557384f2197a1f",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "2a50e9b59e0a5f7e84c41f5eeb5387a24b0e39822eca42bd9f2066453341e93a",
+    "epubSha256": "a7663a5fb1620aee2d7ed129fc00c4f3f62a97f5a36d82bbc232265905728103"
+  },
+  "creditPage": "s/81.html",
+  "creditSha256": "b76a99b9a8639a4cc9c5cde1fd2444094ce874402fe32886b99f826e32e23538"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr3f0032",
+  "legacyIndex": null,
+  "title": "九章算術",
+  "aliases": [],
+  "author": "劉徽",
+  "dynasty": "晉",
+  "byline": "晉 · 劉徽",
+  "coverAuthor": "晉 · 劉徽",
+  "section": "子",
+  "category": "天文算法类",
+  "genre": "子 · 天文算法类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR3f0032 · 四部叢刊",
+  "excerpt": "劉徽九章算術注原序昔在包犧氏始畫八卦以通神明之德以類萬物之情作九九之術以合六爻之變曁於黃帝神而化之引而伸之於是建歷紀協律呂用稽道原然後兩儀四象精",
+  "edition": "漢籍リポジトリ KR3f0032 · 四部叢刊",
+  "verifiedEdition": "漢籍リポジトリ KR3f0032 · 四部叢刊",
+  "workId": "work-kr3f0032",
+  "editionId": "edition-kr-kr3f0032-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR3f0032/tree/0a44dbd34bfe0cb89573f04a2e00416bd4edfd79"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR3f0032 · 四部叢刊",
+      "url": "https://github.com/kanripo/KR3f0032/tree/0a44dbd34bfe0cb89573f04a2e00416bd4edfd79"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR3f0032/tree/0a44dbd34bfe0cb89573f04a2e00416bd4edfd79"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 11,
+  "characters": 69934,
+  "contentSha256": "38489457ff7c1aec07abd01e734564764a135aa72beed764cd174be115a26322",
+  "exports": {
+    "contentSha256": "38489457ff7c1aec07abd01e734564764a135aa72beed764cd174be115a26322",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "ebc17b646d492254d819d1977b486f9b1fb7d6720eef27e92c3fd76014159c0c",
+    "epubSha256": "1b45a132e73da5f2f505091417bcccb95405d111c09010f5f4333e449997e5ea"
+  },
+  "creditPage": "s/66.html",
+  "creditSha256": "b4fc85821d2fa2dc7ca5d88a84c2f04013cad3f0cf290ff810222585bdd88c18"
+}
