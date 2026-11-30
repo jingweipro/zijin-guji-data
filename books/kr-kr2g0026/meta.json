@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr2g0026",
+  "legacyIndex": null,
+  "title": "錢塘先賢傳贊",
+  "aliases": [],
+  "author": "袁韶",
+  "dynasty": "宋",
+  "byline": "宋 · 袁韶",
+  "coverAuthor": "宋 · 袁韶",
+  "section": "史",
+  "category": "传记类",
+  "genre": "史 · 传记类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR2g0026 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書　史部七",
+  "edition": "漢籍リポジトリ KR2g0026 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR2g0026 · 文淵閣四庫全書",
+  "workId": "work-kr2g0026",
+  "editionId": "edition-kr-kr2g0026-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR2g0026/tree/cdf8d49eb37a00712ba3f856c6fd13a10b77a83d"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR2g0026 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR2g0026/tree/cdf8d49eb37a00712ba3f856c6fd13a10b77a83d"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR2g0026/tree/cdf8d49eb37a00712ba3f856c6fd13a10b77a83d"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 2,
+  "characters": 9103,
+  "contentSha256": "3b32cc9806fcffe9e8363a8ad3cb47fba0b34067ddfd5ec1d581bf75c2dac7df",
+  "exports": {
+    "contentSha256": "3b32cc9806fcffe9e8363a8ad3cb47fba0b34067ddfd5ec1d581bf75c2dac7df",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "1489b4ed97de767fad67202a6a4135caeb13ca105fdf673297db82b8c9e222dc",
+    "epubSha256": "f803eea10601953b29db0da443dfd0a2ae35dc4148bbc35c49e546cb2e82a9ff"
+  },
+  "creditPage": "s/122.html",
+  "creditSha256": "4b9c3ed2361023636d05a6aaa7847626b3f0009b1a6451a2ac2670ebc8330647"
+}

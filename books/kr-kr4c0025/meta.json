@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr4c0025",
+  "legacyIndex": null,
+  "title": "孟浩然集",
+  "aliases": [],
+  "author": "孟浩然",
+  "dynasty": "唐",
+  "byline": "唐 · 孟浩然",
+  "coverAuthor": "唐 · 孟浩然",
+  "section": "集",
+  "category": "别集类",
+  "genre": "集 · 别集类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR4c0025 · 四部叢刊",
+  "excerpt": "孟浩然集序",
+  "edition": "漢籍リポジトリ KR4c0025 · 四部叢刊",
+  "verifiedEdition": "漢籍リポジトリ KR4c0025 · 四部叢刊",
+  "workId": "work-kr4c0025",
+  "editionId": "edition-kr-kr4c0025-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR4c0025/tree/62256120702ca36b4771fe9431af205047db2977"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR4c0025 · 四部叢刊",
+      "url": "https://github.com/kanripo/KR4c0025/tree/62256120702ca36b4771fe9431af205047db2977"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR4c0025/tree/62256120702ca36b4771fe9431af205047db2977"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 5,
+  "characters": 15807,
+  "contentSha256": "a15c48775d9fc41607525b66e33440f37a364b535b7329a9a8def122eeeea71e",
+  "exports": {
+    "contentSha256": "a15c48775d9fc41607525b66e33440f37a364b535b7329a9a8def122eeeea71e",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "17596b021b383b3b4867fcc0b0a4593185e18091667b43a61251096c7b41e2c3",
+    "epubSha256": "c69d76c7b516099d4b65c6fa1db93ae5025582d006fe6d6ecd098da9d1232848"
+  },
+  "creditPage": "s/76.html",
+  "creditSha256": "6d66ae303fdc8e90e334508aba7ca18305c75d6ea061d47f1672f71ab40c4c65"
+}

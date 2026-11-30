@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr2g0007",
+  "legacyIndex": null,
+  "title": "杜工部年譜",
+  "aliases": [],
+  "author": "趙子櫟",
+  "dynasty": "宋",
+  "byline": "宋 · 趙子櫟",
+  "coverAuthor": "宋 · 趙子櫟",
+  "section": "史",
+  "category": "传记类",
+  "genre": "史 · 传记类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR2g0007 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書　史部七",
+  "edition": "漢籍リポジトリ KR2g0007 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR2g0007 · 文淵閣四庫全書",
+  "workId": "work-kr2g0007",
+  "editionId": "edition-kr-kr2g0007-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR2g0007/tree/c5bdb391e82298514d20d679e23feebdf309a4d9"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR2g0007 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR2g0007/tree/c5bdb391e82298514d20d679e23feebdf309a4d9"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR2g0007/tree/c5bdb391e82298514d20d679e23feebdf309a4d9"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 2,
+  "characters": 2705,
+  "contentSha256": "b070e3b8a98247da021c380a56f4bd2f7675759a83d98e1953cda9b162342516",
+  "exports": {
+    "contentSha256": "b070e3b8a98247da021c380a56f4bd2f7675759a83d98e1953cda9b162342516",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "0cac39107ad4c801107d925b560ecc28aa0773b65202df4f3901d1b7ae754fbd",
+    "epubSha256": "307f33dd79a9ef1f6c7622476d2f88914d8474cd04e3dd5646f4a188ddd124c4"
+  },
+  "creditPage": "s/118.html",
+  "creditSha256": "ad6b21916679b8a46466447bb715969b236f93168f4febe71577e49d14bcdf50"
+}

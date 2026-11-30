@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr4i0018",
+  "legacyIndex": null,
+  "title": "石林詩話",
+  "aliases": [],
+  "author": "葉夢得",
+  "dynasty": "宋",
+  "byline": "宋 · 葉夢得",
+  "coverAuthor": "宋 · 葉夢得",
+  "section": "集",
+  "category": "诗文评类",
+  "genre": "集 · 诗文评类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR4i0018 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書　集部九",
+  "edition": "漢籍リポジトリ KR4i0018 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR4i0018 · 文淵閣四庫全書",
+  "workId": "work-kr4i0018",
+  "editionId": "edition-kr-kr4i0018-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR4i0018/tree/ebe1909b52627e8e8fb0fa04de96fb827c2eb401"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR4i0018 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR4i0018/tree/ebe1909b52627e8e8fb0fa04de96fb827c2eb401"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR4i0018/tree/ebe1909b52627e8e8fb0fa04de96fb827c2eb401"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 2,
+  "characters": 14252,
+  "contentSha256": "544740daa9211ea43fd58ce3ca2517237889c70b4299fb9e614f436d14e9618b",
+  "exports": {
+    "contentSha256": "544740daa9211ea43fd58ce3ca2517237889c70b4299fb9e614f436d14e9618b",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "c81789173599836053e15e4ef2d43e56c00692b0d75926ab6e3b4f49e4393f0c",
+    "epubSha256": "99956469b36d60d8b405d130b276c44ec15f1ef05fa28f6609f296ccf1b309ed"
+  },
+  "creditPage": "s/182.html",
+  "creditSha256": "eb551900ca192f213eb732b6ae268c0ee8120f90a60d20fd1b57f6fd9d87a7a1"
+}

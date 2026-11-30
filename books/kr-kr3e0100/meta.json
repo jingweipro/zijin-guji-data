@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr3e0100",
+  "legacyIndex": null,
+  "title": "醫學源流論",
+  "aliases": [],
+  "author": "徐大椿",
+  "dynasty": "清",
+  "byline": "清 · 徐大椿",
+  "coverAuthor": "清 · 徐大椿",
+  "section": "子",
+  "category": "医家类",
+  "genre": "子 · 医家类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR3e0100 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書　子部五",
+  "edition": "漢籍リポジトリ KR3e0100 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR3e0100 · 文淵閣四庫全書",
+  "workId": "work-kr3e0100",
+  "editionId": "edition-kr-kr3e0100-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR3e0100/tree/43bc8efff322211ffc143a9095061648516625e4"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR3e0100 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR3e0100/tree/43bc8efff322211ffc143a9095061648516625e4"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR3e0100/tree/43bc8efff322211ffc143a9095061648516625e4"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 3,
+  "characters": 40497,
+  "contentSha256": "9382b8b2f8921361990803387b67b4156258c30c7a6679d245d9f2baf4b9e94f",
+  "exports": {
+    "contentSha256": "9382b8b2f8921361990803387b67b4156258c30c7a6679d245d9f2baf4b9e94f",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "d9af79c2b166512d22b5bfcdd6784db83dbd6cff06b4fa853453c984e50168d1",
+    "epubSha256": "8f4f7fe455ad31c06d376b07dd7b728179efeacc7983746992e7189231589cbc"
+  },
+  "creditPage": "s/64.html",
+  "creditSha256": "d408ba02bab29a56c451167e3e39b2672e66d397fa4b4d7e1681ae5898e98d77"
+}

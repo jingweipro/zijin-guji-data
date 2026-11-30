@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr3i0025",
+  "legacyIndex": null,
+  "title": "煎茶水記",
+  "aliases": [],
+  "author": "張又新",
+  "dynasty": "唐",
+  "byline": "唐 · 張又新",
+  "coverAuthor": "唐 · 張又新",
+  "section": "子",
+  "category": "谱录类",
+  "genre": "子 · 谱录类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR3i0025 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書　子部九",
+  "edition": "漢籍リポジトリ KR3i0025 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR3i0025 · 文淵閣四庫全書",
+  "workId": "work-kr3i0025",
+  "editionId": "edition-kr-kr3i0025-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR3i0025/tree/87d31384cb3672bf3665e89e9dfb5f426535899e"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR3i0025 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR3i0025/tree/87d31384cb3672bf3665e89e9dfb5f426535899e"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR3i0025/tree/87d31384cb3672bf3665e89e9dfb5f426535899e"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 2,
+  "characters": 2664,
+  "contentSha256": "8f0c783aab023593bbd785c4dac0e7d5b0436ad7e6ee4bbbe9827a4ab07506d9",
+  "exports": {
+    "contentSha256": "8f0c783aab023593bbd785c4dac0e7d5b0436ad7e6ee4bbbe9827a4ab07506d9",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "091206f85acf54bf87b150bc7866e517724f4ce0e1f529d62b484ba5d513490f",
+    "epubSha256": "837c3034be1f69a1aebd9e288b57cf219c3becaf64ef6beb8f04ad41b495a39e"
+  },
+  "creditPage": "s/155.html",
+  "creditSha256": "1fe25720408a42dcc779385701bfb92643ee4b4d765a5fc3617757ab196cebd2"
+}

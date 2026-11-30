@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr4j0018",
+  "legacyIndex": null,
+  "title": "友古詞",
+  "aliases": [],
+  "author": "蔡伸",
+  "dynasty": "宋",
+  "byline": "宋 · 蔡伸",
+  "coverAuthor": "宋 · 蔡伸",
+  "section": "集",
+  "category": "词曲类",
+  "genre": "集 · 词曲类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR4j0018 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書　集部十",
+  "edition": "漢籍リポジトリ KR4j0018 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR4j0018 · 文淵閣四庫全書",
+  "workId": "work-kr4j0018",
+  "editionId": "edition-kr-kr4j0018-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR4j0018/tree/00863683420739e99d9a16f7703a4fd3dab154ea"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR4j0018 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR4j0018/tree/00863683420739e99d9a16f7703a4fd3dab154ea"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR4j0018/tree/00863683420739e99d9a16f7703a4fd3dab154ea"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 2,
+  "characters": 11284,
+  "contentSha256": "ed4ad768498d98f198f28b6a17ff2296fea4d621441dfd734e26ac7d641c277b",
+  "exports": {
+    "contentSha256": "ed4ad768498d98f198f28b6a17ff2296fea4d621441dfd734e26ac7d641c277b",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "65af27fd6923999780fa6c99e9bea3ddae1100125cddeebdfe5566afb5dac65b",
+    "epubSha256": "17f4dff5760abf464335698b48c66d150d2db6d9e61819626b42a335a9d6a180"
+  },
+  "creditPage": "s/199.html",
+  "creditSha256": "6bca61b16d748be6d254c201fa3bd25057ba12d238d559d39a3ee849afcdbb90"
+}

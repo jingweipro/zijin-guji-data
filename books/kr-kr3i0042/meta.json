@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr3i0042",
+  "legacyIndex": null,
+  "title": "菌譜",
+  "aliases": [],
+  "author": "陳仁玉",
+  "dynasty": "宋",
+  "byline": "宋 · 陳仁玉",
+  "coverAuthor": "宋 · 陳仁玉",
+  "section": "子",
+  "category": "谱录类",
+  "genre": "子 · 谱录类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR3i0042 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書",
+  "edition": "漢籍リポジトリ KR3i0042 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR3i0042 · 文淵閣四庫全書",
+  "workId": "work-kr3i0042",
+  "editionId": "edition-kr-kr3i0042-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR3i0042/tree/6c2e78f41d6432b7f55c84bfd752413eb6f2be50"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR3i0042 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR3i0042/tree/6c2e78f41d6432b7f55c84bfd752413eb6f2be50"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR3i0042/tree/6c2e78f41d6432b7f55c84bfd752413eb6f2be50"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 835,
+  "contentSha256": "c86ab73468dbc0ffe424aa61f67fb90d32dac85300166c6864d4b7c98323a146",
+  "exports": {
+    "contentSha256": "c86ab73468dbc0ffe424aa61f67fb90d32dac85300166c6864d4b7c98323a146",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "cee97ccef778b8f4c82222cb5f3fd5a2536763326e3c0f25693941d7942c9455",
+    "epubSha256": "262029b3f6ffce704c9add26a5ed8a0ddac18ef88040d90b527d6f0df270c774"
+  },
+  "creditPage": "s/162.html",
+  "creditSha256": "03b4479c77c0c5a34716d89e47ffe48db670468b252468626a807259b81b43e5"
+}

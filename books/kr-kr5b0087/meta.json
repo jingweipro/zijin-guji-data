@@ -1,0 +1,78 @@
+{
+  "id": "kr-kr5b0087",
+  "legacyIndex": null,
+  "title": "黃庭內外玉景經解",
+  "aliases": [
+    "黄庭经解"
+  ],
+  "author": "蔣慎修",
+  "dynasty": "唐",
+  "byline": "唐 · 蔣慎修",
+  "coverAuthor": "唐 · 蔣慎修",
+  "section": "道",
+  "category": "洞玄部",
+  "genre": "道 · 洞玄部",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR5b0087 · 涵芬樓影印正統道藏",
+  "excerpt": "黃庭内外玉景經解推十",
+  "edition": "漢籍リポジトリ KR5b0087 · 涵芬樓影印正統道藏",
+  "verifiedEdition": "漢籍リポジトリ KR5b0087 · 涵芬樓影印正統道藏",
+  "workId": "work-ref-131",
+  "editionId": "edition-kr-kr5b0087-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR5b0087/tree/7bd6504b5360f95bcbe087541fcb63dd7f22c6fb"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR5b0087 · 涵芬樓影印正統道藏",
+      "url": "https://github.com/kanripo/KR5b0087/tree/7bd6504b5360f95bcbe087541fcb63dd7f22c6fb"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR5b0087/tree/7bd6504b5360f95bcbe087541fcb63dd7f22c6fb"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 3013,
+  "contentSha256": "583e544d968d9bfd2940030f10b05481283806d8a920e7d4b51543405847797c",
+  "exports": {
+    "contentSha256": "583e544d968d9bfd2940030f10b05481283806d8a920e7d4b51543405847797c",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "8b6a7bc064c116c5685e343c74802fd8ed272680a2f3fa0e1484fd90f2cd828b",
+    "epubSha256": "4bcb1c205d3249f9edcb7ae69543071e951aebc90c87fedf4c1bc13090d02ee0"
+  },
+  "creditPage": "s/84.html",
+  "creditSha256": "4afbf1b7b169ffe50c6052b82ba383f2ed53cea2072d98e20a5f57f1d6255de8"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr4j0011",
+  "legacyIndex": null,
+  "title": "晁无咎詞",
+  "aliases": [],
+  "author": "晁補之",
+  "dynasty": "宋",
+  "byline": "宋 · 晁補之",
+  "coverAuthor": "宋 · 晁補之",
+  "section": "集",
+  "category": "词曲类",
+  "genre": "集 · 词曲类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR4j0011 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書　集部十",
+  "edition": "漢籍リポジトリ KR4j0011 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR4j0011 · 文淵閣四庫全書",
+  "workId": "work-kr4j0011",
+  "editionId": "edition-kr-kr4j0011-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR4j0011/tree/8d5eae9129ce3688a9b48741f9f3d2480cb57ed4"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR4j0011 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR4j0011/tree/8d5eae9129ce3688a9b48741f9f3d2480cb57ed4"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR4j0011/tree/8d5eae9129ce3688a9b48741f9f3d2480cb57ed4"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 7,
+  "characters": 13014,
+  "contentSha256": "e037328b407e7e4427d85532ac12760d26e19488c1d456baa3c341a62927f5ad",
+  "exports": {
+    "contentSha256": "e037328b407e7e4427d85532ac12760d26e19488c1d456baa3c341a62927f5ad",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "1a12148a29ecc7ef0864473fdefa52212ec477ea49523c495ae373ee558c3411",
+    "epubSha256": "7aca4f705d9eaac520d5c0d44cdcb97eab2f33c24aebd3681685af2312b44ece"
+  },
+  "creditPage": "s/196.html",
+  "creditSha256": "96f50dc3dbc72c9474d4422f9dca92ff9031ae8d612c7b5f084ea4e386871dab"
+}

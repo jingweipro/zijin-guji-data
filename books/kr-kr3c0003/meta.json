@@ -1,0 +1,79 @@
+{
+  "id": "kr-kr3c0003",
+  "legacyIndex": null,
+  "title": "鄧子",
+  "aliases": [
+    "邓析子",
+    "鄧析子"
+  ],
+  "author": "鄧析",
+  "dynasty": "周",
+  "byline": "周 · 鄧析",
+  "coverAuthor": "周 · 鄧析",
+  "section": "子",
+  "category": "法家类",
+  "genre": "子 · 法家类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR3c0003 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書　子部",
+  "edition": "漢籍リポジトリ KR3c0003 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR3c0003 · 文淵閣四庫全書",
+  "workId": "work-ref-040",
+  "editionId": "edition-kr-kr3c0003-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR3c0003/tree/45e4cf7738bd1011281a04aad8a1269f5a6ba237"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR3c0003 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR3c0003/tree/45e4cf7738bd1011281a04aad8a1269f5a6ba237"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR3c0003/tree/45e4cf7738bd1011281a04aad8a1269f5a6ba237"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 2,
+  "characters": 3766,
+  "contentSha256": "74d96af899dc7fa14e02fe7914f7e1ae28d0fd056c2a84b6fdd5a69e836dc336",
+  "exports": {
+    "contentSha256": "74d96af899dc7fa14e02fe7914f7e1ae28d0fd056c2a84b6fdd5a69e836dc336",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "540884592934ab0578e5bbc2b19f69cac7f1b77fb9b972c827bcc2073c144403",
+    "epubSha256": "e51f19df4a6b9345dfbe3025af1613438c571cc595931e5e69080913d0eac4af"
+  },
+  "creditPage": "s/61.html",
+  "creditSha256": "99d9d8e16f62849db75a743db043a2172937cb5969618027290a060c30c6b7b2"
+}
