@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr1g0021",
+  "legacyIndex": null,
+  "title": "九經誤字",
+  "aliases": [],
+  "author": "顧炎武",
+  "dynasty": "清",
+  "byline": "清 · 顧炎武",
+  "coverAuthor": "清 · 顧炎武",
+  "section": "经",
+  "category": "群经总义类",
+  "genre": "经 · 群经总义类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR1g0021 · 文淵閣四庫全書（漢籍庫編校）",
+  "excerpt": "欽定四庫全書　經部七",
+  "edition": "漢籍リポジトリ KR1g0021 · 文淵閣四庫全書（漢籍庫編校）",
+  "verifiedEdition": "漢籍リポジトリ KR1g0021 · 文淵閣四庫全書（漢籍庫編校）",
+  "workId": "work-kr1g0021",
+  "editionId": "edition-kr-kr1g0021-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR1g0021/tree/06b27574ad089c7712014e2fe5e6d561d4f49927"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR1g0021 · 文淵閣四庫全書（漢籍庫編校）",
+      "url": "https://github.com/kanripo/KR1g0021/tree/06b27574ad089c7712014e2fe5e6d561d4f49927"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR1g0021/tree/06b27574ad089c7712014e2fe5e6d561d4f49927"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 2,
+  "characters": 3210,
+  "contentSha256": "e01c13a0710317857a40a43ef160fbdc0cdb8f9073a4c187199d64ceb7c9d651",
+  "exports": {
+    "contentSha256": "e01c13a0710317857a40a43ef160fbdc0cdb8f9073a4c187199d64ceb7c9d651",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "d1eb05b5b76c7c2c52dcad302dce79efb72f06c93af3ea74e0a8371fd194f725",
+    "epubSha256": "ecff637318c513e53e9b5f67dfe7f20542185ac2376d824171815853f662ac94"
+  },
+  "creditPage": "s/217.html",
+  "creditSha256": "e6aef8519ef229396af985f480cbab864ba0e86fc19d780607c0abeadfeff22b"
+}

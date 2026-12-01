@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr5d0058",
+  "legacyIndex": null,
+  "title": "道體論",
+  "aliases": [],
+  "author": "通玄先生",
+  "dynasty": "原目未題",
+  "byline": "原目未題 · 通玄先生",
+  "coverAuthor": "原目未題 · 通玄先生",
+  "section": "道",
+  "category": "太玄部",
+  "genre": "道 · 太玄部",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR5d0058 · 涵芬樓影印正統道藏",
+  "excerpt": "道體論序去七夫渾然未兆得喪無涯名質旣分則凡聖義顯然凡不自悟必積感以求通聖不棄物亦因機而設教教緒彌綸寧容窮數約其一應之迹所謂道德所言道者極妙環中圓",
+  "edition": "漢籍リポジトリ KR5d0058 · 涵芬樓影印正統道藏",
+  "verifiedEdition": "漢籍リポジトリ KR5d0058 · 涵芬樓影印正統道藏",
+  "workId": "work-kr5d0058",
+  "editionId": "edition-kr-kr5d0058-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR5d0058/tree/9483fedcc574d7474b599e53f02b942e70c4b80f"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR5d0058 · 涵芬樓影印正統道藏",
+      "url": "https://github.com/kanripo/KR5d0058/tree/9483fedcc574d7474b599e53f02b942e70c4b80f"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR5d0058/tree/9483fedcc574d7474b599e53f02b942e70c4b80f"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 9520,
+  "contentSha256": "ded2e110dd0158a94f32ca66624aafb05c7b2f19c75fb3caae8b285605094d3f",
+  "exports": {
+    "contentSha256": "ded2e110dd0158a94f32ca66624aafb05c7b2f19c75fb3caae8b285605094d3f",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "fc9a71bc4b1a9a5652f23c83f55e23d72521e265e04f385a302ded349ee44d5d",
+    "epubSha256": "79950e1f30e5cf00cde3aa5e14484ca2aaf174695633c97cf5dcaab2aca01367"
+  },
+  "creditPage": "s/272.html",
+  "creditSha256": "1daf8afbaa1455b796e7f2a0b254e34c280e43caf4b878644ca7b348b3ec6043"
+}

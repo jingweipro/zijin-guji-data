@@ -1,0 +1,78 @@
+{
+  "id": "kr-kr2k0105",
+  "legacyIndex": null,
+  "title": "荊楚歲時記",
+  "aliases": [
+    "荊楚嵗時記"
+  ],
+  "author": "宗懍",
+  "dynasty": "梁",
+  "byline": "梁 · 宗懍",
+  "coverAuthor": "梁 · 宗懍",
+  "section": "史",
+  "category": "地理类",
+  "genre": "史 · 地理类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR2k0105 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書　史部十一",
+  "edition": "漢籍リポジトリ KR2k0105 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR2k0105 · 文淵閣四庫全書",
+  "workId": "work-kr2k0105",
+  "editionId": "edition-kr-kr2k0105-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR2k0105/tree/db594bbf71654611fd4a82f237599ee6a0247f6f"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR2k0105 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR2k0105/tree/db594bbf71654611fd4a82f237599ee6a0247f6f"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR2k0105/tree/db594bbf71654611fd4a82f237599ee6a0247f6f"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 7649,
+  "contentSha256": "18f71c1f07e04e2357cb5eec58c8031e1d6df5accc769f4692981de78e3a2ab6",
+  "exports": {
+    "contentSha256": "18f71c1f07e04e2357cb5eec58c8031e1d6df5accc769f4692981de78e3a2ab6",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "199fee170177dc05ad09c300d7f82ffd67d90b1fabd3901fa61157c82497e88e",
+    "epubSha256": "77d461634aacab384caf7d04c9d0aca8d775beb6b69c901e86c0a52ac9943bc4"
+  },
+  "creditPage": "s/222.html",
+  "creditSha256": "a9d1ef03ea3aab7175565e30ec2c729508e5d1f7b857905d7ad83be0a75c1680"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr5d0113",
+  "legacyIndex": null,
+  "title": "翠虛篇",
+  "aliases": [],
+  "author": "陳楠",
+  "dynasty": "原目未題",
+  "byline": "原目未題 · 陳楠",
+  "coverAuthor": "原目未題 · 陳楠",
+  "section": "道",
+  "category": "太玄部",
+  "genre": "道 · 太玄部",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR5d0113 · 涵芬樓影印正統道藏",
+  "excerpt": "翠虚篇序婦三嘗觀張紫陽贈白鹿洞主之詩有曰聞君知藥已多年何不修心鍊汞鉛莫教燈被風吹滅六道輪迴難怨天余讀至此掩卷拊膺喟然歎曰紫陽之語是爲已知藥者發也",
+  "edition": "漢籍リポジトリ KR5d0113 · 涵芬樓影印正統道藏",
+  "verifiedEdition": "漢籍リポジトリ KR5d0113 · 涵芬樓影印正統道藏",
+  "workId": "work-kr5d0113",
+  "editionId": "edition-kr-kr5d0113-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR5d0113/tree/39a11377b1e21627da900ec2fe075cc182f7810a"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR5d0113 · 涵芬樓影印正統道藏",
+      "url": "https://github.com/kanripo/KR5d0113/tree/39a11377b1e21627da900ec2fe075cc182f7810a"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR5d0113/tree/39a11377b1e21627da900ec2fe075cc182f7810a"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 8306,
+  "contentSha256": "8d57502a1235be3895007e833c3a60dda68158c1f4613eba6fa4e476145e8866",
+  "exports": {
+    "contentSha256": "8d57502a1235be3895007e833c3a60dda68158c1f4613eba6fa4e476145e8866",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "cdfb4e1736e37a82c34437522fe55badffb02fe66e01a40e2f953602dd67f609",
+    "epubSha256": "eec54f5c7cf7386a891db0346d9dadbaa70b3d20cb9af991657b16532034f720"
+  },
+  "creditPage": "s/285.html",
+  "creditSha256": "5ce90a6e760177438d78ed699d0c762357a57d756915189b4b85d709c7ddb573"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr2k0110",
+  "legacyIndex": null,
+  "title": "岳陽風土記",
+  "aliases": [],
+  "author": "范致明",
+  "dynasty": "宋",
+  "byline": "宋 · 范致明",
+  "coverAuthor": "宋 · 范致明",
+  "section": "史",
+  "category": "地理类",
+  "genre": "史 · 地理类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR2k0110 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書　史部十一",
+  "edition": "漢籍リポジトリ KR2k0110 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR2k0110 · 文淵閣四庫全書",
+  "workId": "work-kr2k0110",
+  "editionId": "edition-kr-kr2k0110-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR2k0110/tree/7108bf09859d9275c8a7128c75f4917e8a2dac5d"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR2k0110 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR2k0110/tree/7108bf09859d9275c8a7128c75f4917e8a2dac5d"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR2k0110/tree/7108bf09859d9275c8a7128c75f4917e8a2dac5d"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 2,
+  "characters": 8603,
+  "contentSha256": "50d88ef39e3aa3ce747e48b9d5be17ad73710aad862368c14db966bf804b738e",
+  "exports": {
+    "contentSha256": "50d88ef39e3aa3ce747e48b9d5be17ad73710aad862368c14db966bf804b738e",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "a315965c461943682a07df6186ced96e7348a49e71714326749c8970de643539",
+    "epubSha256": "dcc52476c8447d373c1191e8b371e190ecec5875bc71e1d0963733b38a3a59c6"
+  },
+  "creditPage": "s/224.html",
+  "creditSha256": "cf89702497c3614c94aaab7130409614661bc75b8ffc9052c2924a85ebb220b0"
+}

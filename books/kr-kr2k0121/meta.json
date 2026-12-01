@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr2k0121",
+  "legacyIndex": null,
+  "title": "嵗華紀麗譜",
+  "aliases": [],
+  "author": "費著",
+  "dynasty": "元",
+  "byline": "元 · 費著",
+  "coverAuthor": "元 · 費著",
+  "section": "史",
+  "category": "地理类",
+  "genre": "史 · 地理类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR2k0121 · 文淵閣四庫全書（漢籍庫編校）",
+  "excerpt": "欽定四庫全書　史部十一",
+  "edition": "漢籍リポジトリ KR2k0121 · 文淵閣四庫全書（漢籍庫編校）",
+  "verifiedEdition": "漢籍リポジトリ KR2k0121 · 文淵閣四庫全書（漢籍庫編校）",
+  "workId": "work-kr2k0121",
+  "editionId": "edition-kr-kr2k0121-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR2k0121/tree/d5f5e7cbcbc0c01436484804a0d0a3f5bc362d68"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR2k0121 · 文淵閣四庫全書（漢籍庫編校）",
+      "url": "https://github.com/kanripo/KR2k0121/tree/d5f5e7cbcbc0c01436484804a0d0a3f5bc362d68"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR2k0121/tree/d5f5e7cbcbc0c01436484804a0d0a3f5bc362d68"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 4647,
+  "contentSha256": "e5dbbc60919706644992d1ed6e813d67b9ed57883af4cf3b71e6f84f00b0df25",
+  "exports": {
+    "contentSha256": "e5dbbc60919706644992d1ed6e813d67b9ed57883af4cf3b71e6f84f00b0df25",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "515d00526353770790b0eb5571bcf9f31f3c647d80efdf0d9cc361f9f9672e55",
+    "epubSha256": "5635b3a4e962ee6f0c9b7d55dd8f89a91faf89530bc57095456464c78153fa7b"
+  },
+  "creditPage": "s/225.html",
+  "creditSha256": "e241ac1b11619e873deea359d575cdb0dcf1a19a8c524febe3044c6f775c465e"
+}

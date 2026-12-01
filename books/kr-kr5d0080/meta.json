@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr5d0080",
+  "legacyIndex": null,
+  "title": "丹陽真人語錄",
+  "aliases": [],
+  "author": "王頤中",
+  "dynasty": "原目未題",
+  "byline": "原目未題 · 王頤中",
+  "coverAuthor": "原目未題 · 王頤中",
+  "section": "道",
+  "category": "太玄部",
+  "genre": "道 · 太玄部",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR5d0080 · 涵芬樓影印正統道藏",
+  "excerpt": "丹陽眞人語録畢二",
+  "edition": "漢籍リポジトリ KR5d0080 · 涵芬樓影印正統道藏",
+  "verifiedEdition": "漢籍リポジトリ KR5d0080 · 涵芬樓影印正統道藏",
+  "workId": "work-kr5d0080",
+  "editionId": "edition-kr-kr5d0080-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR5d0080/tree/6b0dc196562bce31613579fe220089440b396eb4"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR5d0080 · 涵芬樓影印正統道藏",
+      "url": "https://github.com/kanripo/KR5d0080/tree/6b0dc196562bce31613579fe220089440b396eb4"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR5d0080/tree/6b0dc196562bce31613579fe220089440b396eb4"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 4769,
+  "contentSha256": "3da70adf9f458f02472d84d06383b1ce6679cf430b30665ef9a04d55f441b76c",
+  "exports": {
+    "contentSha256": "3da70adf9f458f02472d84d06383b1ce6679cf430b30665ef9a04d55f441b76c",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "6aadf04d7f61731e9422b2db887b1fde3c5c58b4203034605a78611a73cd9402",
+    "epubSha256": "668622a8295d7cc7433c38f0c03b5aed5cfc4c9d383014cb44c6c2e1434685ac"
+  },
+  "creditPage": "s/279.html",
+  "creditSha256": "52e240cb0f394cdbd71f962b375890fa2bc60b1a8be82b6860ac11cd578602f0"
+}
