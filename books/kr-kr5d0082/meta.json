@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr5d0082",
+  "legacyIndex": null,
+  "title": "盤山棲雲王真人語錄",
+  "aliases": [],
+  "author": "論志煥",
+  "dynasty": "原目未題",
+  "byline": "原目未題 · 論志煥",
+  "coverAuthor": "原目未題 · 論志煥",
+  "section": "道",
+  "category": "太玄部",
+  "genre": "道 · 太玄部",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR5d0082 · 涵芬樓影印正統道藏",
+  "excerpt": "盤山棲雲王眞人語録序卑四夫瞽者無以預乎青黄之色聾者無以預乎管籥之音豈惟形骸有如此哉而心智亦有之若夫本分天眞人皆具足奈以積塵所昧正眼不明逐色隨聲尋",
+  "edition": "漢籍リポジトリ KR5d0082 · 涵芬樓影印正統道藏",
+  "verifiedEdition": "漢籍リポジトリ KR5d0082 · 涵芬樓影印正統道藏",
+  "workId": "work-kr5d0082",
+  "editionId": "edition-kr-kr5d0082-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR5d0082/tree/a8a6e818eccad9235d95f259446630f6496f3b36"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR5d0082 · 涵芬樓影印正統道藏",
+      "url": "https://github.com/kanripo/KR5d0082/tree/a8a6e818eccad9235d95f259446630f6496f3b36"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR5d0082/tree/a8a6e818eccad9235d95f259446630f6496f3b36"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 13993,
+  "contentSha256": "e3f76e1c7165fdb70715cc3560ff36eff82d635343136127e193082e2f253a99",
+  "exports": {
+    "contentSha256": "e3f76e1c7165fdb70715cc3560ff36eff82d635343136127e193082e2f253a99",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "e4ca1c3c981535359afc2c093ceabc100e58ff1b39fb11a87e75e687af8ef9ee",
+    "epubSha256": "cdb2fe38d4b67bfe50b2dec05cd16a36825ae724558b374e1a4bc40a2d7a36bb"
+  },
+  "creditPage": "s/281.html",
+  "creditSha256": "104c9c1516bb989f40614cc52d11c42a3d86f97b0e334b34513bfae5a7c632d8"
+}

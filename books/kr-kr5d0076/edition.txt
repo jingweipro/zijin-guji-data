@@ -1,0 +1,51 @@
+吳尊師傳
+原目未題 · 權德輿
+漢籍リポジトリ KR5d0076 · 涵芬樓影印正統道藏
+内容版本 1.0.0
+漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
+依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
+CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
+https://github.com/kanripo/KR5d0076/tree/987063153e74f3e188bdaff220c560c7db832021
+https://github.com/kanripo
+https://github.com/kanripo/KR5d0076/tree/987063153e74f3e188bdaff220c560c7db832021
+https://raw.githubusercontent.com/kanripo/KR5d0076/987063153e74f3e188bdaff220c560c7db832021/Readme.org
+https://raw.githubusercontent.com/kanripo/KR5d0076/987063153e74f3e188bdaff220c560c7db832021/KR5d0076_000.txt
+
+目录
+吴尊師傳
+
+吴尊師傳
+吴尊師傳
+吴筠字貞節魯中儒士也少通經善屬文
+舉進士不第性高潔不伍流俗乃入嵩山
+依體玄先生潘師正爲道士傳正一之法
+苦心鑽仰盡通其術開元中南遊金陵訪
+道茅山久之東遊天台筠尤善著述在剡
+與越中文士爲詩酒之會所著歌篇傳於
+京師玄宗聞其名遣使徵之旣至與語甚
+悅令待詔翰林帝問以道法對曰道法之
+精無如五千言其諸枝詞蔓說徒費紙劄
+爾又問神仙修鍊之事對曰此野人之事
+當以歲月功行求之非人主所當適意每
+與緇黄列坐朝臣啓奏筠之所陳但名教
+世務而巳間之以諷詠以達其誠玄宗深
+重之天寶中李林甫楊國忠用事綱紀日
+紊筠知天下將亂堅求還嵩山累表不許
+乃詔於嶽觀别立道院禄山將亂求還茅
+山許之旣而中原大亂江淮多盜乃東遊
+會稽常於天台剡中往來與詩人李白孔
+巢父詩篇酬和逍遥泉石人多從之竟終越中文集二十卷其玄綱三篇神仙可學論尤爲達識之士所稱凡爲文詞理宏通文彩焕發每製一篇人皆傳寫雖李白之放蕩杜甫之壯麗能兼之者其唯筠乎唐禮部尚書權德輿撰
+
+版本与来源
+
+原目未題 · 權德輿
+漢籍リポジトリ KR5d0076 · 涵芬樓影印正統道藏
+内容版本 1.0.0
+漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
+依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
+CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
+https://github.com/kanripo/KR5d0076/tree/987063153e74f3e188bdaff220c560c7db832021
+https://github.com/kanripo
+https://github.com/kanripo/KR5d0076/tree/987063153e74f3e188bdaff220c560c7db832021
+https://raw.githubusercontent.com/kanripo/KR5d0076/987063153e74f3e188bdaff220c560c7db832021/Readme.org
+https://raw.githubusercontent.com/kanripo/KR5d0076/987063153e74f3e188bdaff220c560c7db832021/KR5d0076_000.txt

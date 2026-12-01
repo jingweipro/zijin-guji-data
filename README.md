@@ -18,7 +18,7 @@ Each book includes JSON, TXT, EPUB, metadata and attribution. Preserve per-book 
 ## 授权 / Licensing
 本仓库不对公有领域的古籍原文主张专有权利；电子整理、校注等依法受保护的贡献按各自许可使用。子衿古籍拥有权利的整理贡献沿用相应书籍许可。权利人继续保有其权利。各书的详细许可、修改说明与上游链接见出处页及目录清单。
 
-本组共 157 部。1 部采用 CC BY 4.0，155 部采用 CC BY-SA 4.0，1 部采用 MIT。MIT 原文见 licenses/MIT-chinese-poetry.txt。
+本组共 228 部。1 部采用 CC BY 4.0，226 部采用 CC BY-SA 4.0，1 部采用 MIT。MIT 原文见 licenses/MIT-chinese-poetry.txt。
 
 ## 书目 / Catalogue
 
@@ -181,6 +181,77 @@ Each book includes JSON, TXT, EPUB, metadata and attribution. Preserve per-book 
 | 石屏詞 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr4j0057/edition.txt) · [EPUB](books/kr-kr4j0057/edition.epub) · [JSON](books/kr-kr4j0057/content.json) | [版本及署名](s/212.html) |
 | 斷腸詞 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr4j0058/edition.txt) · [EPUB](books/kr-kr4j0058/edition.epub) · [JSON](books/kr-kr4j0058/content.json) | [版本及署名](s/213.html) |
 | 渚山堂詞話 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr4j0083/edition.txt) · [EPUB](books/kr-kr4j0083/edition.epub) · [JSON](books/kr-kr4j0083/content.json) | [版本及署名](s/214.html) |
+| 駁五經異義 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr1g0001/edition.txt) · [EPUB](books/kr-kr1g0001/edition.epub) · [JSON](books/kr-kr1g0001/content.json) | [版本及署名](s/215.html) |
+| 程氏經說 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr1g0005/edition.txt) · [EPUB](books/kr-kr1g0005/edition.epub) · [JSON](books/kr-kr1g0005/content.json) | [版本及署名](s/216.html) |
+| 九經誤字 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr1g0021/edition.txt) · [EPUB](books/kr-kr1g0021/edition.epub) · [JSON](books/kr-kr1g0021/content.json) | [版本及署名](s/217.html) |
+| 東觀奏記 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr2e0008/edition.txt) · [EPUB](books/kr-kr2e0008/edition.epub) · [JSON](books/kr-kr2e0008/content.json) | [版本及署名](s/218.html) |
+| 五代史闕文 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr2e0009/edition.txt) · [EPUB](books/kr-kr2e0009/edition.epub) · [JSON](books/kr-kr2e0009/content.json) | [版本及署名](s/219.html) |
+| 燕翼詒謀錄 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr2e0013/edition.txt) · [EPUB](books/kr-kr2e0013/edition.epub) · [JSON](books/kr-kr2e0013/content.json) | [版本及署名](s/220.html) |
+| 汝南遺事 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr2e0017/edition.txt) · [EPUB](books/kr-kr2e0017/edition.epub) · [JSON](books/kr-kr2e0017/content.json) | [版本及署名](s/221.html) |
+| 荊楚歲時記 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr2k0105/edition.txt) · [EPUB](books/kr-kr2k0105/edition.epub) · [JSON](books/kr-kr2k0105/content.json) | [版本及署名](s/222.html) |
+| 桂林風土記 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr2k0107/edition.txt) · [EPUB](books/kr-kr2k0107/edition.epub) · [JSON](books/kr-kr2k0107/content.json) | [版本及署名](s/223.html) |
+| 岳陽風土記 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr2k0110/edition.txt) · [EPUB](books/kr-kr2k0110/edition.epub) · [JSON](books/kr-kr2k0110/content.json) | [版本及署名](s/224.html) |
+| 嵗華紀麗譜 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr2k0121/edition.txt) · [EPUB](books/kr-kr2k0121/edition.epub) · [JSON](books/kr-kr2k0121/content.json) | [版本及署名](s/225.html) |
+| 平江記事 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr2k0123/edition.txt) · [EPUB](books/kr-kr2k0123/edition.epub) · [JSON](books/kr-kr2k0123/content.json) | [版本及署名](s/226.html) |
+| 嶺南風物記 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr2k0129/edition.txt) · [EPUB](books/kr-kr2k0129/edition.epub) · [JSON](books/kr-kr2k0129/content.json) | [版本及署名](s/227.html) |
+| 遊城南記 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr2k0133/edition.txt) · [EPUB](books/kr-kr2k0133/edition.epub) · [JSON](books/kr-kr2k0133/content.json) | [版本及署名](s/228.html) |
+| 素履子 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0019/edition.txt) · [EPUB](books/kr-kr3a0019/edition.epub) · [JSON](books/kr-kr3a0019/content.json) | [版本及署名](s/229.html) |
+| 二程粹言 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0032/edition.txt) · [EPUB](books/kr-kr3a0032/edition.epub) · [JSON](books/kr-kr3a0032/content.json) | [版本及署名](s/230.html) |
+| 儒言 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0036/edition.txt) · [EPUB](books/kr-kr3a0036/edition.epub) · [JSON](books/kr-kr3a0036/content.json) | [版本及署名](s/231.html) |
+| 童蒙訓 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0037/edition.txt) · [EPUB](books/kr-kr3a0037/edition.epub) · [JSON](books/kr-kr3a0037/content.json) | [版本及署名](s/232.html) |
+| 省心雜言 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0038/edition.txt) · [EPUB](books/kr-kr3a0038/edition.epub) · [JSON](books/kr-kr3a0038/content.json) | [版本及署名](s/233.html) |
+| 上蔡語錄 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0039/edition.txt) · [EPUB](books/kr-kr3a0039/edition.epub) · [JSON](books/kr-kr3a0039/content.json) | [版本及署名](s/234.html) |
+| 延平答問 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0041/edition.txt) · [EPUB](books/kr-kr3a0041/edition.epub) · [JSON](books/kr-kr3a0041/content.json) | [版本及署名](s/235.html) |
+| 知言 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0049/edition.txt) · [EPUB](books/kr-kr3a0049/edition.epub) · [JSON](books/kr-kr3a0049/content.json) | [版本及署名](s/236.html) |
+| 邇言 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0055/edition.txt) · [EPUB](books/kr-kr3a0055/edition.epub) · [JSON](books/kr-kr3a0055/content.json) | [版本及署名](s/237.html) |
+| 心經 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0060/edition.txt) · [EPUB](books/kr-kr3a0060/edition.epub) · [JSON](books/kr-kr3a0060/content.json) | [版本及署名](s/238.html) |
+| 北溪字義 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0065/edition.txt) · [EPUB](books/kr-kr3a0065/edition.epub) · [JSON](books/kr-kr3a0065/content.json) | [版本及署名](s/239.html) |
+| 辨惑編 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0073/edition.txt) · [EPUB](books/kr-kr3a0073/edition.epub) · [JSON](books/kr-kr3a0073/content.json) | [版本及署名](s/240.html) |
+| 治世龜鑑 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0074/edition.txt) · [EPUB](books/kr-kr3a0074/edition.epub) · [JSON](books/kr-kr3a0074/content.json) | [版本及署名](s/241.html) |
+| 內訓 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0076/edition.txt) · [EPUB](books/kr-kr3a0076/edition.epub) · [JSON](books/kr-kr3a0076/content.json) | [版本及署名](s/242.html) |
+| 楓山語錄 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0082/edition.txt) · [EPUB](books/kr-kr3a0082/edition.epub) · [JSON](books/kr-kr3a0082/content.json) | [版本及署名](s/243.html) |
+| 世緯 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0095/edition.txt) · [EPUB](books/kr-kr3a0095/edition.epub) · [JSON](books/kr-kr3a0095/content.json) | [版本及署名](s/244.html) |
+| 溫氏母訓 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0100/edition.txt) · [EPUB](books/kr-kr3a0100/edition.epub) · [JSON](books/kr-kr3a0100/content.json) | [版本及署名](s/245.html) |
+| 讀朱隨筆 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3a0115/edition.txt) · [EPUB](books/kr-kr3a0115/edition.epub) · [JSON](books/kr-kr3a0115/content.json) | [版本及署名](s/246.html) |
+| 褚氏遺書 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3e0011/edition.txt) · [EPUB](books/kr-kr3e0011/edition.epub) · [JSON](books/kr-kr3e0011/content.json) | [版本及署名](s/247.html) |
+| 旅舍備要方 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3e0023/edition.txt) · [EPUB](books/kr-kr3e0023/edition.epub) · [JSON](books/kr-kr3e0023/content.json) | [版本及署名](s/248.html) |
+| 素問玄機原病式 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3e0047/edition.txt) · [EPUB](books/kr-kr3e0047/edition.epub) · [JSON](books/kr-kr3e0047/content.json) | [版本及署名](s/249.html) |
+| 局方發揮 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3e0061/edition.txt) · [EPUB](books/kr-kr3e0061/edition.epub) · [JSON](books/kr-kr3e0061/content.json) | [版本及署名](s/250.html) |
+| 神農本草經百種錄 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3e0098/edition.txt) · [EPUB](books/kr-kr3e0098/edition.epub) · [JSON](books/kr-kr3e0098/content.json) | [版本及署名](s/251.html) |
+| 傷寒類方 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3e0099/edition.txt) · [EPUB](books/kr-kr3e0099/edition.epub) · [JSON](books/kr-kr3e0099/content.json) | [版本及署名](s/252.html) |
+| 鬻子 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3j0001/edition.txt) · [EPUB](books/kr-kr3j0001/edition.epub) · [JSON](books/kr-kr3j0001/content.json) | [版本及署名](s/253.html) |
+| 本語 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3j0022/edition.txt) · [EPUB](books/kr-kr3j0022/edition.epub) · [JSON](books/kr-kr3j0022/content.json) | [版本及署名](s/254.html) |
+| 日損齋筆記 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3j0058/edition.txt) · [EPUB](books/kr-kr3j0058/edition.epub) · [JSON](books/kr-kr3j0058/content.json) | [版本及署名](s/255.html) |
+| 東原錄 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3j0088/edition.txt) · [EPUB](books/kr-kr3j0088/edition.epub) · [JSON](books/kr-kr3j0088/content.json) | [版本及署名](s/256.html) |
+| 晁氏客語 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3j0096/edition.txt) · [EPUB](books/kr-kr3j0096/edition.epub) · [JSON](books/kr-kr3j0096/content.json) | [版本及署名](s/257.html) |
+| 呂氏雜記 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3j0099/edition.txt) · [EPUB](books/kr-kr3j0099/edition.epub) · [JSON](books/kr-kr3j0099/content.json) | [版本及署名](s/258.html) |
+| 祛疑說 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3j0125/edition.txt) · [EPUB](books/kr-kr3j0125/edition.epub) · [JSON](books/kr-kr3j0125/content.json) | [版本及署名](s/259.html) |
+| 日聞錄 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3j0139/edition.txt) · [EPUB](books/kr-kr3j0139/edition.epub) · [JSON](books/kr-kr3j0139/content.json) | [版本及署名](s/260.html) |
+| 勤有堂隨錄 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3j0140/edition.txt) · [EPUB](books/kr-kr3j0140/edition.epub) · [JSON](books/kr-kr3j0140/content.json) | [版本及署名](s/261.html) |
+| 雪履齋筆記 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3j0146/edition.txt) · [EPUB](books/kr-kr3j0146/edition.epub) · [JSON](books/kr-kr3j0146/content.json) | [版本及署名](s/262.html) |
+| 負暄野錄 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3j0168/edition.txt) · [EPUB](books/kr-kr3j0168/edition.epub) · [JSON](books/kr-kr3j0168/content.json) | [版本及署名](s/263.html) |
+| 山房隨筆 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3l0080/edition.txt) · [EPUB](books/kr-kr3l0080/edition.epub) · [JSON](books/kr-kr3l0080/content.json) | [版本及署名](s/264.html) |
+| 樂郊私語 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3l0083/edition.txt) · [EPUB](books/kr-kr3l0083/edition.epub) · [JSON](books/kr-kr3l0083/content.json) | [版本及署名](s/265.html) |
+| 漢武故事 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3l0096/edition.txt) · [EPUB](books/kr-kr3l0096/edition.epub) · [JSON](books/kr-kr3l0096/content.json) | [版本及署名](s/286.html) |
+| 續齊諧記 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3l0102/edition.txt) · [EPUB](books/kr-kr3l0102/edition.epub) · [JSON](books/kr-kr3l0102/content.json) | [版本及署名](s/267.html) |
+| 集異記 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3l0104/edition.txt) · [EPUB](books/kr-kr3l0104/edition.epub) · [JSON](books/kr-kr3l0104/content.json) | [版本及署名](s/268.html) |
+| 宣室志 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3l0110/edition.txt) · [EPUB](books/kr-kr3l0110/edition.epub) · [JSON](books/kr-kr3l0110/content.json) | [版本及署名](s/269.html) |
+| 江淮異人錄 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr3l0115/edition.txt) · [EPUB](books/kr-kr3l0115/edition.epub) · [JSON](books/kr-kr3l0115/content.json) | [版本及署名](s/270.html) |
+| 易外別傳 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr5d0028/edition.txt) · [EPUB](books/kr-kr5d0028/edition.epub) · [JSON](books/kr-kr5d0028/content.json) | [版本及署名](s/271.html) |
+| 道體論 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr5d0058/edition.txt) · [EPUB](books/kr-kr5d0058/edition.epub) · [JSON](books/kr-kr5d0058/content.json) | [版本及署名](s/272.html) |
+| 大道論 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr5d0060/edition.txt) · [EPUB](books/kr-kr5d0060/edition.epub) · [JSON](books/kr-kr5d0060/content.json) | [版本及署名](s/273.html) |
+| 心目論 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr5d0061/edition.txt) · [EPUB](books/kr-kr5d0061/edition.epub) · [JSON](books/kr-kr5d0061/content.json) | [版本及署名](s/274.html) |
+| 悟玄篇 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr5d0069/edition.txt) · [EPUB](books/kr-kr5d0069/edition.epub) · [JSON](books/kr-kr5d0069/content.json) | [版本及署名](s/275.html) |
+| 太虛心淵篇 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr5d0070/edition.txt) · [EPUB](books/kr-kr5d0070/edition.epub) · [JSON](books/kr-kr5d0070/content.json) | [版本及署名](s/276.html) |
+| 吳尊師傳 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr5d0076/edition.txt) · [EPUB](books/kr-kr5d0076/edition.epub) · [JSON](books/kr-kr5d0076/content.json) | [版本及署名](s/277.html) |
+| 晉真人語錄 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr5d0079/edition.txt) · [EPUB](books/kr-kr5d0079/edition.epub) · [JSON](books/kr-kr5d0079/content.json) | [版本及署名](s/278.html) |
+| 丹陽真人語錄 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr5d0080/edition.txt) · [EPUB](books/kr-kr5d0080/edition.epub) · [JSON](books/kr-kr5d0080/content.json) | [版本及署名](s/279.html) |
+| 無為清靜長生真人至真語錄 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr5d0081/edition.txt) · [EPUB](books/kr-kr5d0081/edition.epub) · [JSON](books/kr-kr5d0081/content.json) | [版本及署名](s/280.html) |
+| 盤山棲雲王真人語錄 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr5d0082/edition.txt) · [EPUB](books/kr-kr5d0082/edition.epub) · [JSON](books/kr-kr5d0082/content.json) | [版本及署名](s/281.html) |
+| 道禪集 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr5d0096/edition.txt) · [EPUB](books/kr-kr5d0096/edition.epub) · [JSON](books/kr-kr5d0096/content.json) | [版本及署名](s/282.html) |
+| 道玄篇 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr5d0098/edition.txt) · [EPUB](books/kr-kr5d0098/edition.epub) · [JSON](books/kr-kr5d0098/content.json) | [版本及署名](s/283.html) |
+| 漁莊邂逅錄 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr5d0109/edition.txt) · [EPUB](books/kr-kr5d0109/edition.epub) · [JSON](books/kr-kr5d0109/content.json) | [版本及署名](s/284.html) |
+| 翠虛篇 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [TXT](books/kr-kr5d0113/edition.txt) · [EPUB](books/kr-kr5d0113/edition.epub) · [JSON](books/kr-kr5d0113/content.json) | [版本及署名](s/285.html) |
 
 ## 纠错 / Corrections
 欢迎使用 Issues 提交书名、版本、章句、原始出处及修改理由。不要上传未授权资料或个人信息。

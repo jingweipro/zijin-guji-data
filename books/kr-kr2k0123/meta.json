@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr2k0123",
+  "legacyIndex": null,
+  "title": "平江記事",
+  "aliases": [],
+  "author": "高德基",
+  "dynasty": "元",
+  "byline": "元 · 高德基",
+  "coverAuthor": "元 · 高德基",
+  "section": "史",
+  "category": "地理类",
+  "genre": "史 · 地理类",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR2k0123 · 文淵閣四庫全書",
+  "excerpt": "欽定四庫全書　史部十一",
+  "edition": "漢籍リポジトリ KR2k0123 · 文淵閣四庫全書",
+  "verifiedEdition": "漢籍リポジトリ KR2k0123 · 文淵閣四庫全書",
+  "workId": "work-kr2k0123",
+  "editionId": "edition-kr-kr2k0123-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR2k0123/tree/9212b42aaf5252007cf47b3ccb7a45537a820970"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR2k0123 · 文淵閣四庫全書",
+      "url": "https://github.com/kanripo/KR2k0123/tree/9212b42aaf5252007cf47b3ccb7a45537a820970"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR2k0123/tree/9212b42aaf5252007cf47b3ccb7a45537a820970"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 2,
+  "characters": 6324,
+  "contentSha256": "0ab1a38376ec08bf651dcbd1d7259ac20a06fcb6bb61cea0f23206405f520dda",
+  "exports": {
+    "contentSha256": "0ab1a38376ec08bf651dcbd1d7259ac20a06fcb6bb61cea0f23206405f520dda",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "71d8dccbbbbc30c4227da475a2b7ac9d9624df4e0010f6ca8b01b4a5b2d470b9",
+    "epubSha256": "975ee44ed164b1e2e9dcb4a2294983d28e54dc9cf68146c5db4d6729837b271d"
+  },
+  "creditPage": "s/226.html",
+  "creditSha256": "297abfe5e561942df61a82d1e322414b4c5fe71f72bbec0a4b7bf756fea37b9b"
+}

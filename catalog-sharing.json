@@ -1,6 +1,6 @@
 {
   "status": "PUBLIC_RELEASE",
-  "sourceCommit": "380f5a15a986b65461316c4cca8e65c26a7292ee",
+  "sourceCommit": "8b3d4e10f558ca410ec1156975e7cb095e63c74e",
   "books": [
     {
       "id": "taiyi-jinhua-zongzhi",
@@ -10252,6 +10252,4621 @@
           "path": "s/214.html",
           "sha256": "e92d9a5affc90f6a4aefd20cd7d02bd01a1f0da6f9630fa18407373b31153540",
           "bytes": 2038
+        }
+      ]
+    },
+    {
+      "id": "kr-kr1g0001",
+      "title": "駁五經異義",
+      "edition": "漢籍リポジトリ KR1g0001 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR1g0001 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR1g0001/tree/0d87a53d188b7010f59e93b87ae55e7aac7ac6a5"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR1g0001/tree/0d87a53d188b7010f59e93b87ae55e7aac7ac6a5"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr1g0001/content.json",
+          "sha256": "4556225860bd53d387d707f5abf83fa96908661e90e7bc95d7f634bb9b42eef2",
+          "bytes": 74394
+        },
+        {
+          "path": "books/kr-kr1g0001/edition.epub",
+          "sha256": "24eb1ed8fcf73a60d34df41264d36566573372548ad2c7e1441709482ab99aba",
+          "bytes": 28461
+        },
+        {
+          "path": "books/kr-kr1g0001/edition.txt",
+          "sha256": "dfedab17d4093f23311342c33d48f29edf887075e51d1ca9b911c1e5e50fa263",
+          "bytes": 51182
+        },
+        {
+          "path": "books/kr-kr1g0001/meta.json",
+          "sha256": "4978ba885ce76cdd978b96d1f3838ce35ba3732160a509b9322e9f52b3a9c7d1",
+          "bytes": 2991
+        },
+        {
+          "path": "s/215.html",
+          "sha256": "e3f19981f8b2212a0f2502e63d3df0be4b635bcdbfec5bfc5d3526c08d601eb0",
+          "bytes": 1892
+        }
+      ]
+    },
+    {
+      "id": "kr-kr1g0005",
+      "title": "程氏經說",
+      "edition": "漢籍リポジトリ KR1g0005 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR1g0005 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR1g0005/tree/7baa9d356ca8e7e5b12a22ae4da0e3b2590d910c"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR1g0005/tree/7baa9d356ca8e7e5b12a22ae4da0e3b2590d910c"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr1g0005/content.json",
+          "sha256": "160e205b4543cc00dbef1effdd05f5c1076cc7cba64307956fab684715cfe071",
+          "bytes": 237190
+        },
+        {
+          "path": "books/kr-kr1g0005/edition.epub",
+          "sha256": "557d9914488d81b0a4a265d88f6d4a1b1070192be3c05b33096a5d036550d50d",
+          "bytes": 82673
+        },
+        {
+          "path": "books/kr-kr1g0005/edition.txt",
+          "sha256": "2c24abb1555df040e47b71f0e1d715b9ce43be616a1c57d5b1c696514005ed15",
+          "bytes": 150142
+        },
+        {
+          "path": "books/kr-kr1g0005/meta.json",
+          "sha256": "43c0ac21c3de9623b30eb5ca7f51cfdd0374d8e614cb9dc13d0d96533478fb7f",
+          "bytes": 2988
+        },
+        {
+          "path": "s/216.html",
+          "sha256": "bddc105eced042f2e1b5d3967aed4e3d57bea7c3ba1c4e322ab688bd26841383",
+          "bytes": 2617
+        }
+      ]
+    },
+    {
+      "id": "kr-kr1g0021",
+      "title": "九經誤字",
+      "edition": "漢籍リポジトリ KR1g0021 · 文淵閣四庫全書（漢籍庫編校）",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR1g0021 · 文淵閣四庫全書（漢籍庫編校）",
+          "url": "https://github.com/kanripo/KR1g0021/tree/06b27574ad089c7712014e2fe5e6d561d4f49927"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR1g0021/tree/06b27574ad089c7712014e2fe5e6d561d4f49927"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr1g0021/content.json",
+          "sha256": "e01c13a0710317857a40a43ef160fbdc0cdb8f9073a4c187199d64ceb7c9d651",
+          "bytes": 26073
+        },
+        {
+          "path": "books/kr-kr1g0021/edition.epub",
+          "sha256": "ecff637318c513e53e9b5f67dfe7f20542185ac2376d824171815853f662ac94",
+          "bytes": 9524
+        },
+        {
+          "path": "books/kr-kr1g0021/edition.txt",
+          "sha256": "d1eb05b5b76c7c2c52dcad302dce79efb72f06c93af3ea74e0a8371fd194f725",
+          "bytes": 14449
+        },
+        {
+          "path": "books/kr-kr1g0021/meta.json",
+          "sha256": "692bb6b0c8a6df74d624b6d04862c800b42167631f800bb0477d5bfc3a29df96",
+          "bytes": 3080
+        },
+        {
+          "path": "s/217.html",
+          "sha256": "e6aef8519ef229396af985f480cbab864ba0e86fc19d780607c0abeadfeff22b",
+          "bytes": 1764
+        }
+      ]
+    },
+    {
+      "id": "kr-kr2e0008",
+      "title": "東觀奏記",
+      "edition": "漢籍リポジトリ KR2e0008 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR2e0008 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR2e0008/tree/3aaf7359a7bf22cf8ae4bad981554f8bceb8fa0e"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR2e0008/tree/3aaf7359a7bf22cf8ae4bad981554f8bceb8fa0e"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr2e0008/content.json",
+          "sha256": "4a9f235f582568d3d6b88ecfbf22d63eddec6ddf2dccbf6ac644578fc06fa9f6",
+          "bytes": 40553
+        },
+        {
+          "path": "books/kr-kr2e0008/edition.epub",
+          "sha256": "67eb8fe1148e063c254bb540824338fc69ae2af0241115a2aa75217fedcaa234",
+          "bytes": 26002
+        },
+        {
+          "path": "books/kr-kr2e0008/edition.txt",
+          "sha256": "2df7a0082f6afb70bca55c3b46b5b8d747ce5fca418ae581caaf08bfec7089c7",
+          "bytes": 38950
+        },
+        {
+          "path": "books/kr-kr2e0008/meta.json",
+          "sha256": "c9f5e4225eae2f49f4b4e81e2ea2eabbc0920beadcf04a3343ddc177a294f875",
+          "bytes": 2985
+        },
+        {
+          "path": "s/218.html",
+          "sha256": "3bb6753191c9ee3157fd4c64ed530daa9b4a64d64a43982e9c476b2ef586f4fa",
+          "bytes": 2035
+        }
+      ]
+    },
+    {
+      "id": "kr-kr2e0009",
+      "title": "五代史闕文",
+      "edition": "漢籍リポジトリ KR2e0009 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR2e0009 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR2e0009/tree/e75224095aeb2dcd414dab177909e1d24a4ac54f"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR2e0009/tree/e75224095aeb2dcd414dab177909e1d24a4ac54f"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr2e0009/content.json",
+          "sha256": "8a860fd65def777ff2a2a9c2a00cd982c0eb7b1efc9d2248c21640f3b56cc8ce",
+          "bytes": 19469
+        },
+        {
+          "path": "books/kr-kr2e0009/edition.epub",
+          "sha256": "7d1a0b94b1b82d89f9d48c6fcdcff3489fc21599184b2b98ae5e48b1ace6396b",
+          "bytes": 12511
+        },
+        {
+          "path": "books/kr-kr2e0009/edition.txt",
+          "sha256": "4d6ba4b76ed31a86c79d3e151a58f06dfb1f93700079b9427ba6999307099083",
+          "bytes": 16732
+        },
+        {
+          "path": "books/kr-kr2e0009/meta.json",
+          "sha256": "b5dfba419836969c88407813017869647cf3fc5b20e6f033789a4bf988388451",
+          "bytes": 2987
+        },
+        {
+          "path": "s/219.html",
+          "sha256": "d63d808fdb51796e71528416ec9791b59637870b977f6e16f3fcf1692a225cb4",
+          "bytes": 1749
+        }
+      ]
+    },
+    {
+      "id": "kr-kr2e0013",
+      "title": "燕翼詒謀錄",
+      "edition": "漢籍リポジトリ KR2e0013 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR2e0013 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR2e0013/tree/6551dfa3b6149c6ac2bede5d754edda860025aa5"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR2e0013/tree/6551dfa3b6149c6ac2bede5d754edda860025aa5"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr2e0013/content.json",
+          "sha256": "fbc38092825106359c8dd3d6c7bd1827bf67e32593e14bb91425796671431818",
+          "bytes": 74481
+        },
+        {
+          "path": "books/kr-kr2e0013/edition.epub",
+          "sha256": "d34b2afe2f2c162d2dcd20e7cc2e955004d1984155b5e723786a772ceaeba021",
+          "bytes": 45297
+        },
+        {
+          "path": "books/kr-kr2e0013/edition.txt",
+          "sha256": "deda1b145f87d24d181c6d3a081244ac4106aa6dafcc228bb46f6145b29f371f",
+          "bytes": 73751
+        },
+        {
+          "path": "books/kr-kr2e0013/meta.json",
+          "sha256": "c45013321bf14dbbc2cc657e4b1ecb46977c0288ceddb1a58015956278c7ebcb",
+          "bytes": 2979
+        },
+        {
+          "path": "s/220.html",
+          "sha256": "9b2ed0ce36413f4aeb676a1123e49bee5baed6613d990f98d6df2930684814ef",
+          "bytes": 2330
+        }
+      ]
+    },
+    {
+      "id": "kr-kr2e0017",
+      "title": "汝南遺事",
+      "edition": "漢籍リポジトリ KR2e0017 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR2e0017 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR2e0017/tree/08285d1364a244b83e0d6773063a47f60533b351"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR2e0017/tree/08285d1364a244b83e0d6773063a47f60533b351"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr2e0017/content.json",
+          "sha256": "e2289d1aac2c9da09979a3a11e6f719d99e3c458457f9f1edf74db2be230dca5",
+          "bytes": 85357
+        },
+        {
+          "path": "books/kr-kr2e0017/edition.epub",
+          "sha256": "45cac6b4773f23e0ecec9d806305afc2a3c3e3d2d42191644d8bf78b25947559",
+          "bytes": 33171
+        },
+        {
+          "path": "books/kr-kr2e0017/edition.txt",
+          "sha256": "e34ed4a2bd8acb3cd8d06bf35dd0a106384ca4fcba0ed920ab530ba73e2c75fd",
+          "bytes": 50735
+        },
+        {
+          "path": "books/kr-kr2e0017/meta.json",
+          "sha256": "0bb6b8f1ed1217916f8cd0100108072ad6a6cfb0075bd90ae02a8cb2fa37180e",
+          "bytes": 2976
+        },
+        {
+          "path": "s/221.html",
+          "sha256": "dc5ab9d50d8a370caf7131f713823b342085b68298a67e932ca0976429b59c88",
+          "bytes": 2178
+        }
+      ]
+    },
+    {
+      "id": "kr-kr2k0105",
+      "title": "荊楚歲時記",
+      "edition": "漢籍リポジトリ KR2k0105 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR2k0105 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR2k0105/tree/db594bbf71654611fd4a82f237599ee6a0247f6f"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR2k0105/tree/db594bbf71654611fd4a82f237599ee6a0247f6f"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr2k0105/content.json",
+          "sha256": "18f71c1f07e04e2357cb5eec58c8031e1d6df5accc769f4692981de78e3a2ab6",
+          "bytes": 39399
+        },
+        {
+          "path": "books/kr-kr2k0105/edition.epub",
+          "sha256": "77d461634aacab384caf7d04c9d0aca8d775beb6b69c901e86c0a52ac9943bc4",
+          "bytes": 17173
+        },
+        {
+          "path": "books/kr-kr2k0105/edition.txt",
+          "sha256": "199fee170177dc05ad09c300d7f82ffd67d90b1fabd3901fa61157c82497e88e",
+          "bytes": 25149
+        },
+        {
+          "path": "books/kr-kr2k0105/meta.json",
+          "sha256": "ff1d108f3ed254efd1e0fde72359052f0e7d0e0bb3f9281381ad80213b0d32d2",
+          "bytes": 3006
+        },
+        {
+          "path": "s/222.html",
+          "sha256": "a9d1ef03ea3aab7175565e30ec2c729508e5d1f7b857905d7ad83be0a75c1680",
+          "bytes": 1600
+        }
+      ]
+    },
+    {
+      "id": "kr-kr2k0107",
+      "title": "桂林風土記",
+      "edition": "漢籍リポジトリ KR2k0107 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR2k0107 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR2k0107/tree/30b075c170134149b00bb2be61482de50cace099"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR2k0107/tree/30b075c170134149b00bb2be61482de50cace099"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr2k0107/content.json",
+          "sha256": "14b777d3c282f5ab1add5eb8f1197697c7b3179df76fdfc42939f48a0175742d",
+          "bytes": 29884
+        },
+        {
+          "path": "books/kr-kr2k0107/edition.epub",
+          "sha256": "fc95ef27f627be23b96cc72bc1686217a4244a0edf7f9998fb75bb33c5a89832",
+          "bytes": 18613
+        },
+        {
+          "path": "books/kr-kr2k0107/edition.txt",
+          "sha256": "68b3496139a83145098091bb6b8f2f4d278921be8401e1871a8d1ba76372877d",
+          "bytes": 26139
+        },
+        {
+          "path": "books/kr-kr2k0107/meta.json",
+          "sha256": "9de8abb58c3660c12c5380bbc8328d142e5e4db7421e756ac60033c19ff266c4",
+          "bytes": 2990
+        },
+        {
+          "path": "s/223.html",
+          "sha256": "8f2471571f8c449b5b29dce168d1508b72113e64f0d9c07a3bf2339f89a41c1d",
+          "bytes": 1749
+        }
+      ]
+    },
+    {
+      "id": "kr-kr2k0110",
+      "title": "岳陽風土記",
+      "edition": "漢籍リポジトリ KR2k0110 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR2k0110 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR2k0110/tree/7108bf09859d9275c8a7128c75f4917e8a2dac5d"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR2k0110/tree/7108bf09859d9275c8a7128c75f4917e8a2dac5d"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr2k0110/content.json",
+          "sha256": "50d88ef39e3aa3ce747e48b9d5be17ad73710aad862368c14db966bf804b738e",
+          "bytes": 27931
+        },
+        {
+          "path": "books/kr-kr2k0110/edition.epub",
+          "sha256": "dcc52476c8447d373c1191e8b371e190ecec5875bc71e1d0963733b38a3a59c6",
+          "bytes": 18367
+        },
+        {
+          "path": "books/kr-kr2k0110/edition.txt",
+          "sha256": "a315965c461943682a07df6186ced96e7348a49e71714326749c8970de643539",
+          "bytes": 27752
+        },
+        {
+          "path": "books/kr-kr2k0110/meta.json",
+          "sha256": "068d6a3566774107547c4a25d140758bb1b9025acb1a9deb090af65afbbcf3b1",
+          "bytes": 2990
+        },
+        {
+          "path": "s/224.html",
+          "sha256": "cf89702497c3614c94aaab7130409614661bc75b8ffc9052c2924a85ebb220b0",
+          "bytes": 1749
+        }
+      ]
+    },
+    {
+      "id": "kr-kr2k0121",
+      "title": "嵗華紀麗譜",
+      "edition": "漢籍リポジトリ KR2k0121 · 文淵閣四庫全書（漢籍庫編校）",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR2k0121 · 文淵閣四庫全書（漢籍庫編校）",
+          "url": "https://github.com/kanripo/KR2k0121/tree/d5f5e7cbcbc0c01436484804a0d0a3f5bc362d68"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR2k0121/tree/d5f5e7cbcbc0c01436484804a0d0a3f5bc362d68"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr2k0121/content.json",
+          "sha256": "e5dbbc60919706644992d1ed6e813d67b9ed57883af4cf3b71e6f84f00b0df25",
+          "bytes": 18359
+        },
+        {
+          "path": "books/kr-kr2k0121/edition.epub",
+          "sha256": "5635b3a4e962ee6f0c9b7d55dd8f89a91faf89530bc57095456464c78153fa7b",
+          "bytes": 11394
+        },
+        {
+          "path": "books/kr-kr2k0121/edition.txt",
+          "sha256": "515d00526353770790b0eb5571bcf9f31f3c647d80efdf0d9cc361f9f9672e55",
+          "bytes": 15866
+        },
+        {
+          "path": "books/kr-kr2k0121/meta.json",
+          "sha256": "355bc8049adf51d0c6b084f2f371795f2f9f2d7a91729dc25116780c6c2d15ee",
+          "bytes": 3065
+        },
+        {
+          "path": "s/225.html",
+          "sha256": "e241ac1b11619e873deea359d575cdb0dcf1a19a8c524febe3044c6f775c465e",
+          "bytes": 1621
+        }
+      ]
+    },
+    {
+      "id": "kr-kr2k0123",
+      "title": "平江記事",
+      "edition": "漢籍リポジトリ KR2k0123 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR2k0123 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR2k0123/tree/9212b42aaf5252007cf47b3ccb7a45537a820970"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR2k0123/tree/9212b42aaf5252007cf47b3ccb7a45537a820970"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr2k0123/content.json",
+          "sha256": "0ab1a38376ec08bf651dcbd1d7259ac20a06fcb6bb61cea0f23206405f520dda",
+          "bytes": 20497
+        },
+        {
+          "path": "books/kr-kr2k0123/edition.epub",
+          "sha256": "975ee44ed164b1e2e9dcb4a2294983d28e54dc9cf68146c5db4d6729837b271d",
+          "bytes": 15083
+        },
+        {
+          "path": "books/kr-kr2k0123/edition.txt",
+          "sha256": "71d8dccbbbbc30c4227da475a2b7ac9d9624df4e0010f6ca8b01b4a5b2d470b9",
+          "bytes": 20886
+        },
+        {
+          "path": "books/kr-kr2k0123/meta.json",
+          "sha256": "1a7e93e4f3d2133690eb72b63ec14a9e660db60a5952743c7437d115b0fb8db0",
+          "bytes": 2987
+        },
+        {
+          "path": "s/226.html",
+          "sha256": "297abfe5e561942df61a82d1e322414b4c5fe71f72bbec0a4b7bf756fea37b9b",
+          "bytes": 1743
+        }
+      ]
+    },
+    {
+      "id": "kr-kr2k0129",
+      "title": "嶺南風物記",
+      "edition": "漢籍リポジトリ KR2k0129 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。外字按漢籍リポジトリ字表的原字欄逐碼還原。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR2k0129 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR2k0129/tree/88df878de0e58ac3da9842b3552a283cdc995534"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR2k0129/tree/88df878de0e58ac3da9842b3552a283cdc995534"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr2k0129/content.json",
+          "sha256": "15c9b21b5a4f8ebb84b0fc5dc373cf9f67979c982a0fac6b1c217fe856f4cf6d",
+          "bytes": 21852
+        },
+        {
+          "path": "books/kr-kr2k0129/edition.epub",
+          "sha256": "729fb8f1f84e7232b2cef59610d7f1e3bf686fd5b232c4a9aba4f17ad4121589",
+          "bytes": 15399
+        },
+        {
+          "path": "books/kr-kr2k0129/edition.txt",
+          "sha256": "2e7d228d0234e589145f3ecd3e48b6dc4c138c61335018f46835bdc1ce603bc8",
+          "bytes": 22339
+        },
+        {
+          "path": "books/kr-kr2k0129/meta.json",
+          "sha256": "0729c530b8cb0a55fd8932491c9d21c2e162261e8251925d1e2148297a7c746e",
+          "bytes": 3107
+        },
+        {
+          "path": "s/227.html",
+          "sha256": "c14d076563d83cb4e2c95b6191ac356f87dd680f565de2fd3d45175527dd9623",
+          "bytes": 1955
+        }
+      ]
+    },
+    {
+      "id": "kr-kr2k0133",
+      "title": "遊城南記",
+      "edition": "漢籍リポジトリ KR2k0133 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR2k0133 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR2k0133/tree/7f2e6f9dfd6d4d506157af6b044b30f91d5a4d34"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR2k0133/tree/7f2e6f9dfd6d4d506157af6b044b30f91d5a4d34"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr2k0133/content.json",
+          "sha256": "a126666560905d09b76ed183b3affda1d579a66c0d2b6da66db9251dc4da724b",
+          "bytes": 38962
+        },
+        {
+          "path": "books/kr-kr2k0133/edition.epub",
+          "sha256": "ac2ef2dfa02e3517895fe3d4ccd3dd3bf2da116cd6973324b9de02524a83ec63",
+          "bytes": 16945
+        },
+        {
+          "path": "books/kr-kr2k0133/edition.txt",
+          "sha256": "526f39f453e3992faba6cea1d2b1b875010b2d8745844cd453f64fed986622e0",
+          "bytes": 25505
+        },
+        {
+          "path": "books/kr-kr2k0133/meta.json",
+          "sha256": "fde5bc45138acd9396ed913fb340a2d8977513e52a988cdb400519cc16a57ef1",
+          "bytes": 2978
+        },
+        {
+          "path": "s/228.html",
+          "sha256": "8610327e27ab773fcc6bc7dbc65ca8259cfeb51ef7e6a4f9e64ca3ced96d3775",
+          "bytes": 1594
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0019",
+      "title": "素履子",
+      "edition": "漢籍リポジトリ KR3a0019 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0019 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0019/tree/cd67ec27c06fd893ce4de020f88abbcda60674e2"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0019/tree/cd67ec27c06fd893ce4de020f88abbcda60674e2"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0019/content.json",
+          "sha256": "9e887705e1114c42d091881af55418f66c88694f1deb11118bad5a9c986d3716",
+          "bytes": 18037
+        },
+        {
+          "path": "books/kr-kr3a0019/edition.epub",
+          "sha256": "80e4ac4550eeada1eeb7317709cb0ea13e8beda3f7b1657762ac76c2a3105736",
+          "bytes": 13720
+        },
+        {
+          "path": "books/kr-kr3a0019/edition.txt",
+          "sha256": "4e5aae987ee716d801fa696ef180d2907d597d51fabbf081095c72db374dfe5b",
+          "bytes": 17772
+        },
+        {
+          "path": "books/kr-kr3a0019/meta.json",
+          "sha256": "c5bfca2d2243a375f133015eff998290586e3c71e7f2d4f184b2f54904c3bf24",
+          "bytes": 2972
+        },
+        {
+          "path": "s/229.html",
+          "sha256": "feee89514fc091fe0a3566ea9de156cac85c0e279e4ab937fc529478d9c5aaaf",
+          "bytes": 2026
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0032",
+      "title": "二程粹言",
+      "edition": "漢籍リポジトリ KR3a0032 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0032 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0032/tree/9259b5561be80a9960b6c827f5915de4f9eae025"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0032/tree/9259b5561be80a9960b6c827f5915de4f9eae025"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0032/content.json",
+          "sha256": "026bb0d87613477aa3d10085bb84da2d6bd38f4ed7562542e805a2bb7ca5ae2a",
+          "bytes": 201939
+        },
+        {
+          "path": "books/kr-kr3a0032/edition.epub",
+          "sha256": "8a0040a7afe1138f048e1136cad34e53b25234f335edf54da4a134ae77b3725b",
+          "bytes": 72099
+        },
+        {
+          "path": "books/kr-kr3a0032/edition.txt",
+          "sha256": "155ae781d6dae69b3b40318ddd9460eee3ad9736e409c60fdf8b2e5ecf7bad22",
+          "bytes": 133857
+        },
+        {
+          "path": "books/kr-kr3a0032/meta.json",
+          "sha256": "5d66488d86db685d894d5db071260cf06a187111eff401706238cc18cc8e405b",
+          "bytes": 2976
+        },
+        {
+          "path": "s/230.html",
+          "sha256": "52fb418e5c4388cd8c6ad94bf4c20dfc47078f969399a0c4234edc64a46d45d2",
+          "bytes": 1886
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0036",
+      "title": "儒言",
+      "edition": "漢籍リポジトリ KR3a0036 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0036 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0036/tree/795cc488b23f5615fe7c1088bbf9744c3163bb63"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0036/tree/795cc488b23f5615fe7c1088bbf9744c3163bb63"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0036/content.json",
+          "sha256": "6cd219de6f9c60018a32cf3c68720dc9b74eb7ab58c77d93637c21d1c5159d59",
+          "bytes": 29009
+        },
+        {
+          "path": "books/kr-kr3a0036/edition.epub",
+          "sha256": "937169dcd6899dde9a0cff3306f7ba36f9e592c3f6e58e73e572afe6337b1b40",
+          "bytes": 16770
+        },
+        {
+          "path": "books/kr-kr3a0036/edition.txt",
+          "sha256": "6b5e32e576e9adabaa5deecadd9f57d55b31d474aa31a667fdea1379ff32e710",
+          "bytes": 25450
+        },
+        {
+          "path": "books/kr-kr3a0036/meta.json",
+          "sha256": "f0f70fad5b526ac1a7b9fc6b3ec82bd4545740065bd471a33941683b8824726e",
+          "bytes": 2978
+        },
+        {
+          "path": "s/231.html",
+          "sha256": "8898e9a6a296e069bbd0a20b64dbd1c99d52b75527440b8255e17298bafccf9e",
+          "bytes": 1731
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0037",
+      "title": "童蒙訓",
+      "edition": "漢籍リポジトリ KR3a0037 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。外字按漢籍リポジトリ字表的原字欄逐碼還原。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0037 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0037/tree/7887823006a08bf07272341f3e96ae6951201742"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0037/tree/7887823006a08bf07272341f3e96ae6951201742"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0037/content.json",
+          "sha256": "5b6aa7d17d397b6ae244b7ff3c8b52fbf8b938aab0a99f9c88cc475b5266543d",
+          "bytes": 54915
+        },
+        {
+          "path": "books/kr-kr3a0037/edition.epub",
+          "sha256": "f223feb3ada91c6d8fab79e4cf853f48de4555b1c0b44513ee2f07179e3f9168",
+          "bytes": 32757
+        },
+        {
+          "path": "books/kr-kr3a0037/edition.txt",
+          "sha256": "58b5d373a73fea65981fda2bb63ffacbba355c6fb79ecdface445517f6bed10a",
+          "bytes": 53169
+        },
+        {
+          "path": "books/kr-kr3a0037/meta.json",
+          "sha256": "509b50989a6775ab4f0e1a858faf476ab5052be97b3c9f6ae622b04a59725d29",
+          "bytes": 3108
+        },
+        {
+          "path": "s/232.html",
+          "sha256": "45c1abd956f620ee36700365fd534e054515a5f1c42ccc97db82e96c29e85fcc",
+          "bytes": 2384
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0038",
+      "title": "省心雜言",
+      "edition": "漢籍リポジトリ KR3a0038 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0038 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0038/tree/ed093121586cccc1ddbb2b652bcc13314ae1d1a3"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0038/tree/ed093121586cccc1ddbb2b652bcc13314ae1d1a3"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0038/content.json",
+          "sha256": "9cdc888ce1cc91c0cb35a3fddb3efc09470f837c27676179ace0b6b3d7ed0d09",
+          "bytes": 33366
+        },
+        {
+          "path": "books/kr-kr3a0038/edition.epub",
+          "sha256": "3b102af5e93fbe1cba6a544ad60641367e8f5a574091d8dfaa60c8358f927bbc",
+          "bytes": 19633
+        },
+        {
+          "path": "books/kr-kr3a0038/edition.txt",
+          "sha256": "0565e69fd2ad56b37d14df14a44f50ca2eea6758ba5a5e0f440b5bedaf6b84d1",
+          "bytes": 30844
+        },
+        {
+          "path": "books/kr-kr3a0038/meta.json",
+          "sha256": "5d4cb9521c4b1d3e2858e5a7e42b8f9dfe735c2ebdd2bb106ce5c90f4cc0ed76",
+          "bytes": 2984
+        },
+        {
+          "path": "s/233.html",
+          "sha256": "5b3b2671bb3e92a8ec23e4d9f7537f11ffab0d428cde665243fd4a2da445fc16",
+          "bytes": 1743
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0039",
+      "title": "上蔡語錄",
+      "edition": "漢籍リポジトリ KR3a0039 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0039 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0039/tree/f11e1237974f7bc9e22f1bd7197f9dd92657c030"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0039/tree/f11e1237974f7bc9e22f1bd7197f9dd92657c030"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0039/content.json",
+          "sha256": "51586fa9ee578b80a1c2821cc0e8cb9e66d11b63293daa96b1f0cc549d596c5e",
+          "bytes": 81401
+        },
+        {
+          "path": "books/kr-kr3a0039/edition.epub",
+          "sha256": "c05368f5d17d5a865822c7605508bad29c42426ba06fd5bec4568be9886a3d81",
+          "bytes": 31998
+        },
+        {
+          "path": "books/kr-kr3a0039/edition.txt",
+          "sha256": "28b729cc9d7a723a0c821ec145a41e95c9e8b1755e200b9b37547e3a2e0ab6f6",
+          "bytes": 51140
+        },
+        {
+          "path": "books/kr-kr3a0039/meta.json",
+          "sha256": "bad743ecdb56f52a1d9f882848d2cccf21d2d878c328ea730156c63ec0ab33d8",
+          "bytes": 2985
+        },
+        {
+          "path": "s/234.html",
+          "sha256": "7ff07137472c17bdc28a314385cdc56e14c130b1397aebcb0421b6a2397a1b81",
+          "bytes": 2181
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0041",
+      "title": "延平答問",
+      "edition": "漢籍リポジトリ KR3a0041 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0041 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0041/tree/20ccd62cfe5770717784c5c1e9d9abc7c7ac6e1f"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0041/tree/20ccd62cfe5770717784c5c1e9d9abc7c7ac6e1f"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0041/content.json",
+          "sha256": "b5655d2f3e8400db038ef1534210df627a261fa1694253a036a1eb40ef913ce1",
+          "bytes": 95679
+        },
+        {
+          "path": "books/kr-kr3a0041/edition.epub",
+          "sha256": "a5a1c737ccdfc6bfcede04570ce67c3b6bdee28f3e6e5b8776d9fb2830d46e9a",
+          "bytes": 35078
+        },
+        {
+          "path": "books/kr-kr3a0041/edition.txt",
+          "sha256": "a9a701c00112fdd05e193a52ed6371f11f2997fdb654f0c939343a24151b5aeb",
+          "bytes": 59591
+        },
+        {
+          "path": "books/kr-kr3a0041/meta.json",
+          "sha256": "8e8252817a4ffa5916900fded81c132887a185b642f410f9f95aa8ebba42d03e",
+          "bytes": 2976
+        },
+        {
+          "path": "s/235.html",
+          "sha256": "ca69cf13219f4164a39f007e42c2e014b120f537511aa9100fee1379fa37f5dd",
+          "bytes": 1886
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0049",
+      "title": "知言",
+      "edition": "漢籍リポジトリ KR3a0049 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0049 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0049/tree/9fd6e2a4a04b8000fcf354c9107ef89ba86c5e84"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0049/tree/9fd6e2a4a04b8000fcf354c9107ef89ba86c5e84"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0049/content.json",
+          "sha256": "c35992c51b207f2074eec7cbe82a304f519d40f3a044e8ac2558cfe24064a7c8",
+          "bytes": 86291
+        },
+        {
+          "path": "books/kr-kr3a0049/edition.epub",
+          "sha256": "e3346b9f2f45f295401043ac27cb901cc6c0cfc1fe8cfd8970240c91dcc847ef",
+          "bytes": 49263
+        },
+        {
+          "path": "books/kr-kr3a0049/edition.txt",
+          "sha256": "1622f407de9164abaf5e674ba3803884d445aba7f8db6ba2a61e1529d7ae1543",
+          "bytes": 86166
+        },
+        {
+          "path": "books/kr-kr3a0049/meta.json",
+          "sha256": "6c0c804091020b002564ac2aa8d05b850a719c6ed486d98c3abec86093a45e81",
+          "bytes": 2970
+        },
+        {
+          "path": "s/236.html",
+          "sha256": "72ca15e985ac4cf9892ae781a2b9bec48a3d1fcd08a674aa17d0ae775016492f",
+          "bytes": 2752
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0055",
+      "title": "邇言",
+      "edition": "漢籍リポジトリ KR3a0055 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0055 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0055/tree/6ce741a851e72308fedbcf2161ccefa2a3090a95"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0055/tree/6ce741a851e72308fedbcf2161ccefa2a3090a95"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0055/content.json",
+          "sha256": "7ef4453f5b6cbb2d4bbdabf7d21ae160ab8f3a9f6f8b34cebdb4e9ce8c5c36f0",
+          "bytes": 70199
+        },
+        {
+          "path": "books/kr-kr3a0055/edition.epub",
+          "sha256": "b5bb6c5b7f988fbd8304294de23a7d1b54e11fd10cfdf14cd1b5b0e9a87d9937",
+          "bytes": 45979
+        },
+        {
+          "path": "books/kr-kr3a0055/edition.txt",
+          "sha256": "ee0c4f2acd3e73d9270640afbce1c923408627908170a3bd4583795d75bf49fa",
+          "bytes": 68681
+        },
+        {
+          "path": "books/kr-kr3a0055/meta.json",
+          "sha256": "acf0b29baf9ecc8ae69c5373fad4b58462500c61ddcd46e7aa49f5040eac534d",
+          "bytes": 2971
+        },
+        {
+          "path": "s/237.html",
+          "sha256": "50e9091b3b60dd5de60eb6e9cb15ebbc23ffd6598e3c411dbc3a67d82297e467",
+          "bytes": 3487
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0060",
+      "title": "心經",
+      "edition": "漢籍リポジトリ KR3a0060 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0060 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0060/tree/441cbabeeff9c8bcdc4fe30ef13d993ce2f3b885"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0060/tree/441cbabeeff9c8bcdc4fe30ef13d993ce2f3b885"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0060/content.json",
+          "sha256": "974dda91e3bfeacc18bf240593986d0d5d63804bc54be866c59942065a4f0372",
+          "bytes": 33787
+        },
+        {
+          "path": "books/kr-kr3a0060/edition.epub",
+          "sha256": "fbea861b3af2ff58e6507166b5c8106ffa44f031a6026b4a3529a82b323d086a",
+          "bytes": 15338
+        },
+        {
+          "path": "books/kr-kr3a0060/edition.txt",
+          "sha256": "bb5394ea164122de32d7819e89a0b49cf0a391610bf3385c108f0b650b6aed65",
+          "bytes": 24430
+        },
+        {
+          "path": "books/kr-kr3a0060/meta.json",
+          "sha256": "a800e2afa33a9e0542835e44216526b4fcc5f944db4504c8f3b6b333ad882d6b",
+          "bytes": 2978
+        },
+        {
+          "path": "s/238.html",
+          "sha256": "f049a921e21fad6e04269f6cf2fcdff4bedc5240f7601a0b93dfb791fe85c33c",
+          "bytes": 1731
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0065",
+      "title": "北溪字義",
+      "edition": "漢籍リポジトリ KR3a0065 · 文淵閣四庫全書（漢籍庫編校）",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0065 · 文淵閣四庫全書（漢籍庫編校）",
+          "url": "https://github.com/kanripo/KR3a0065/tree/78bc5cfa4eeb028e5863a62d1a9b6287dfffea8e"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0065/tree/78bc5cfa4eeb028e5863a62d1a9b6287dfffea8e"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0065/content.json",
+          "sha256": "f714296659fdb08afff5dd051debb322817117c52206979c50578a618cd9b745",
+          "bytes": 116617
+        },
+        {
+          "path": "books/kr-kr3a0065/edition.epub",
+          "sha256": "d2a27be9537e403823f521456fa592f23d7274307354b9b41289049c6708cea2",
+          "bytes": 54185
+        },
+        {
+          "path": "books/kr-kr3a0065/edition.txt",
+          "sha256": "9e4188de151740521c8d9f90ba5f65fd569968e1fcbcdd37a249048348099c93",
+          "bytes": 106296
+        },
+        {
+          "path": "books/kr-kr3a0065/meta.json",
+          "sha256": "4d6c875a4d024cb94e6a8a90ba8d72a88424ff9666c5d223e32a80c53110a0d4",
+          "bytes": 3060
+        },
+        {
+          "path": "s/239.html",
+          "sha256": "91a327eb45b908d88038cc28ab6663c0fca0a963130fb4f030f416c2792450d7",
+          "bytes": 1907
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0073",
+      "title": "辨惑編",
+      "edition": "漢籍リポジトリ KR3a0073 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0073 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0073/tree/4f90aeb81d67aff9db66b560dfa354233adc5e7f"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0073/tree/4f90aeb81d67aff9db66b560dfa354233adc5e7f"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0073/content.json",
+          "sha256": "43d9fa28ea1d8fb22b4c9c07fab036fe9bcded9248f5df3a2ce40d0681436247",
+          "bytes": 169790
+        },
+        {
+          "path": "books/kr-kr3a0073/edition.epub",
+          "sha256": "35a0d92c5891cc603eff7d8a551993816411b94a4c63192e44d239944fdc86ea",
+          "bytes": 66420
+        },
+        {
+          "path": "books/kr-kr3a0073/edition.txt",
+          "sha256": "a86c34411b626cb5293dea07950912535c1e201ceb4e1b1da91a7f09cf199391",
+          "bytes": 107481
+        },
+        {
+          "path": "books/kr-kr3a0073/meta.json",
+          "sha256": "166840fc86758f19d033c68b0744fc416d6f58e6e1d903982c3bd5be6d2dee97",
+          "bytes": 2982
+        },
+        {
+          "path": "s/240.html",
+          "sha256": "dfa6e24a1f9efdb543f11048edcc06a414214f8dd14c0db4244c608793b59ad1",
+          "bytes": 2467
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0074",
+      "title": "治世龜鑑",
+      "edition": "漢籍リポジトリ KR3a0074 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0074 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0074/tree/ff5330d47cfc7f0afe010ff108ef939f456eb7bf"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0074/tree/ff5330d47cfc7f0afe010ff108ef939f456eb7bf"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0074/content.json",
+          "sha256": "e55a947fcaebac7ee6031b01f75d888b3002b0ea59d1827ca5ea35b3e93b5917",
+          "bytes": 56836
+        },
+        {
+          "path": "books/kr-kr3a0074/edition.epub",
+          "sha256": "4b115526ae57693faa69a22d2a7ffbf31b4ccb97677ce47396f90b9abd43c96f",
+          "bytes": 24689
+        },
+        {
+          "path": "books/kr-kr3a0074/edition.txt",
+          "sha256": "3e7cb2696e2eee5f6e261aebcc829c12ef5171032fc2cf3ffc76e9894c86d467",
+          "bytes": 36836
+        },
+        {
+          "path": "books/kr-kr3a0074/meta.json",
+          "sha256": "445d95d3d09902c9f476c3979b641f55b1824ad40627ecd0ac66c460201b161d",
+          "bytes": 2985
+        },
+        {
+          "path": "s/241.html",
+          "sha256": "33569717de68876255cd2291e4d4c845ea0f760e8b5851b1853215a5d7e93dce",
+          "bytes": 1743
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0076",
+      "title": "內訓",
+      "edition": "漢籍リポジトリ KR3a0076 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0076 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0076/tree/d9c5696a9364d4c8fee10c6e0e9c142f69dc0434"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0076/tree/d9c5696a9364d4c8fee10c6e0e9c142f69dc0434"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0076/content.json",
+          "sha256": "5eb49e0c1a4fa663d43e9a140bdcc558dd40f281ce5f4ca43a16f9914db1653c",
+          "bytes": 76050
+        },
+        {
+          "path": "books/kr-kr3a0076/edition.epub",
+          "sha256": "61b20273c664e7f46e6aee609c7ce0debfa2b059960e812c9cf1e60a7e617cf0",
+          "bytes": 32286
+        },
+        {
+          "path": "books/kr-kr3a0076/edition.txt",
+          "sha256": "18806f7a7ad3993871b6209920659b9a3eedfe1f7e96ca8782cb8f217244c4cc",
+          "bytes": 61318
+        },
+        {
+          "path": "books/kr-kr3a0076/meta.json",
+          "sha256": "260787335e85831f056265129a474db5923aab113b11ced3bf80439d44ccf5d5",
+          "bytes": 3015
+        },
+        {
+          "path": "s/242.html",
+          "sha256": "6c05f802cc921db3f902683a48f081866299a07dd48708b0b201c97741a090fa",
+          "bytes": 1597
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0082",
+      "title": "楓山語錄",
+      "edition": "漢籍リポジトリ KR3a0082 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0082 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0082/tree/3a85b7b7e809fb3907ca54fbf13ea7ffe1177abd"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0082/tree/3a85b7b7e809fb3907ca54fbf13ea7ffe1177abd"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0082/content.json",
+          "sha256": "cc5ec2ebdaaf51f6433c29e1978717ae7ebc308f2560ed749b99c478ef06b1d2",
+          "bytes": 44092
+        },
+        {
+          "path": "books/kr-kr3a0082/edition.epub",
+          "sha256": "dbeee28e93a1de8a12b50f7670047504282c24357e54d29357ab11f6702cb3e9",
+          "bytes": 26151
+        },
+        {
+          "path": "books/kr-kr3a0082/edition.txt",
+          "sha256": "1f274a1c556744b15963efe450e448cf9241d2a4f4454c51e707ac40d9476784",
+          "bytes": 43591
+        },
+        {
+          "path": "books/kr-kr3a0082/meta.json",
+          "sha256": "a92eea82fa01124bbb0731ed3958766f2156fd6351e242294689340d6ea411ae",
+          "bytes": 2976
+        },
+        {
+          "path": "s/243.html",
+          "sha256": "df0e6344e7f7615d36cf84f7df3667b70ff668202417b4831a458a14936f36b6",
+          "bytes": 1594
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0095",
+      "title": "世緯",
+      "edition": "漢籍リポジトリ KR3a0095 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0095 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0095/tree/2b8105d567cb7717cb3def33bbd578cc949f3ef7"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0095/tree/2b8105d567cb7717cb3def33bbd578cc949f3ef7"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0095/content.json",
+          "sha256": "e5574eb91d4ee138ea591be69a4abb7a0f90324123cf770cd8051349472ba515",
+          "bytes": 47750
+        },
+        {
+          "path": "books/kr-kr3a0095/edition.epub",
+          "sha256": "cb775b5059301bb02f8cecdd11cd59fceef0d4ec1ce3918ff22a14061537f656",
+          "bytes": 29712
+        },
+        {
+          "path": "books/kr-kr3a0095/edition.txt",
+          "sha256": "b64d3277364548ed77f87d688661e336d3e9bec1514ad9c44be62a4311c966aa",
+          "bytes": 47066
+        },
+        {
+          "path": "books/kr-kr3a0095/meta.json",
+          "sha256": "36bee05b618500edaaa57012ae0d19b87c43f00bd1b302bba3daf88f7ffd3373",
+          "bytes": 2970
+        },
+        {
+          "path": "s/244.html",
+          "sha256": "2b1d22877691dacc31b3e8b9f6f9acd5029ef56dc7c4d73a5e5f7738fb89ede6",
+          "bytes": 1874
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0100",
+      "title": "溫氏母訓",
+      "edition": "漢籍リポジトリ KR3a0100 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0100 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0100/tree/add8b78ebbebed5bdc81e0ce73c88b95185587ff"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0100/tree/add8b78ebbebed5bdc81e0ce73c88b95185587ff"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0100/content.json",
+          "sha256": "42a4632a9d3c2cace39c88a43e47148dab2bb9a3cc07a9d99a2b905f26b1ac80",
+          "bytes": 20352
+        },
+        {
+          "path": "books/kr-kr3a0100/edition.epub",
+          "sha256": "3276b62b8d218b12f496a17ea248a14fa254d118648651b9dda511516733dcf1",
+          "bytes": 11039
+        },
+        {
+          "path": "books/kr-kr3a0100/edition.txt",
+          "sha256": "10f323e7a868785b8f74c6c1431eef7e27967bb4a71812be2eeb5acd811eabd1",
+          "bytes": 14418
+        },
+        {
+          "path": "books/kr-kr3a0100/meta.json",
+          "sha256": "0c736042b50a0e9fd902193927e494baf1bffda63c67ca83613dcab0f9a2b947",
+          "bytes": 2975
+        },
+        {
+          "path": "s/245.html",
+          "sha256": "f02dbe763a808789880350279784fbfd9859862c971e97bca4b24857bbe429fd",
+          "bytes": 1594
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3a0115",
+      "title": "讀朱隨筆",
+      "edition": "漢籍リポジトリ KR3a0115 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3a0115 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3a0115/tree/fea9af8cfc9597dfaaa637cc1501636002d14276"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3a0115/tree/fea9af8cfc9597dfaaa637cc1501636002d14276"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3a0115/content.json",
+          "sha256": "d8bfcf3815c491b6a89195651bd714d33fd2e52f22c7838883dc6908b5b66629",
+          "bytes": 149898
+        },
+        {
+          "path": "books/kr-kr3a0115/edition.epub",
+          "sha256": "55b4de09afb61582765812ae4486f6d66bad3c13f57404e5954451f59d088701",
+          "bytes": 78123
+        },
+        {
+          "path": "books/kr-kr3a0115/edition.txt",
+          "sha256": "97876f87212b51c363952e29c4e660edbb61c5242343c3d36280173fefb4ff15",
+          "bytes": 146889
+        },
+        {
+          "path": "books/kr-kr3a0115/meta.json",
+          "sha256": "e0370109d379427f7ce1c759e05eb7dde617afae61a0570c4f937d0bc42e4125",
+          "bytes": 2985
+        },
+        {
+          "path": "s/246.html",
+          "sha256": "e7b7ea1179c70c0504ea85416abefa46eb315ae625ef5cc29a62f21bd8b9367f",
+          "bytes": 2181
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3e0011",
+      "title": "褚氏遺書",
+      "edition": "漢籍リポジトリ KR3e0011 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。外字按漢籍リポジトリ字表的原字欄逐碼還原。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3e0011 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3e0011/tree/ef96ec27ef31b6067e2ab8a0cf9c04249de485df"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3e0011/tree/ef96ec27ef31b6067e2ab8a0cf9c04249de485df"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3e0011/content.json",
+          "sha256": "f34b9b22e6b2d50bb32a90e6af283972eb4f1c0487a61474a13e373740526d52",
+          "bytes": 14384
+        },
+        {
+          "path": "books/kr-kr3e0011/edition.epub",
+          "sha256": "ae39b3c1060e43961216c8a55115db48b74f032296f01c6fee0ea1f13f1268af",
+          "bytes": 11321
+        },
+        {
+          "path": "books/kr-kr3e0011/edition.txt",
+          "sha256": "e26379b023d55515a65ea86c9b6870e72c7ca1f11676f008d29c991f17e7c994",
+          "bytes": 14235
+        },
+        {
+          "path": "books/kr-kr3e0011/meta.json",
+          "sha256": "51ee3731d06201fcd7172ca243e2c49f466f08fb8024095bfeafeedb0d0d4aaf",
+          "bytes": 3110
+        },
+        {
+          "path": "s/247.html",
+          "sha256": "0a9521d2ed3b0b5a25deaeea9a38671f8151d0c5a46d7a16161dffeb0ceb12cc",
+          "bytes": 2098
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3e0023",
+      "title": "旅舍備要方",
+      "edition": "漢籍リポジトリ KR3e0023 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3e0023 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3e0023/tree/f3cf794b4c8f6d680fc03459cec4fd2c7cbf56d1"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3e0023/tree/f3cf794b4c8f6d680fc03459cec4fd2c7cbf56d1"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3e0023/content.json",
+          "sha256": "6c016c9a6bf0b020c94a7613fbb8ba37b0329c28602e236295fc1a1653f66a95",
+          "bytes": 31497
+        },
+        {
+          "path": "books/kr-kr3e0023/edition.epub",
+          "sha256": "a66b9851558e5252c524bd6cb7f42603b4db83f29f2a573fdc0c4631dbd141dc",
+          "bytes": 12948
+        },
+        {
+          "path": "books/kr-kr3e0023/edition.txt",
+          "sha256": "fcf11015e26942608d04c9bec9cfba1c5b7d173503c507de002af7e9c5208e15",
+          "bytes": 18782
+        },
+        {
+          "path": "books/kr-kr3e0023/meta.json",
+          "sha256": "0cd012d52d6f46373dca7ca4af53c9afa4befbf1f9d586d9ca4079cd69c67914",
+          "bytes": 2978
+        },
+        {
+          "path": "s/248.html",
+          "sha256": "73ac2e4288c35490a38eaa0442071ab2fbfe666ea6e27b3d7099d8fbab6f5c74",
+          "bytes": 1892
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3e0047",
+      "title": "素問玄機原病式",
+      "edition": "漢籍リポジトリ KR3e0047 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3e0047 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3e0047/tree/ef2396e5ab0ebcfa0af12837b19f67a08d50a539"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3e0047/tree/ef2396e5ab0ebcfa0af12837b19f67a08d50a539"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3e0047/content.json",
+          "sha256": "dcee24a275430bba2551b570c08dcab8c7ffbd3edb7ec77f7288cee11a6f291e",
+          "bytes": 128540
+        },
+        {
+          "path": "books/kr-kr3e0047/edition.epub",
+          "sha256": "9f88f31bd988619c2651d35b40f69dc708244470b9f2f9bf459b534dec232faa",
+          "bytes": 41155
+        },
+        {
+          "path": "books/kr-kr3e0047/edition.txt",
+          "sha256": "00ab4c1e3d57a3d8e5734bbd7bd4ed3d2194059205e24d3a3701d44296b0f7a4",
+          "bytes": 76711
+        },
+        {
+          "path": "books/kr-kr3e0047/meta.json",
+          "sha256": "79a384d5b0adfe135230621503985848828033ba94906b03b6f3a42fedec9628",
+          "bytes": 2994
+        },
+        {
+          "path": "s/249.html",
+          "sha256": "41d2ce51f272f8f706f806decbad9db287560d26309fdefd0e7df35354cb0062",
+          "bytes": 1761
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3e0061",
+      "title": "局方發揮",
+      "edition": "漢籍リポジトリ KR3e0061 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3e0061 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3e0061/tree/f54d3e90140d255d4af345c3f521694efc380f70"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3e0061/tree/f54d3e90140d255d4af345c3f521694efc380f70"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3e0061/content.json",
+          "sha256": "66348c6f8b17bf1ea201f0112cfec390e23563528286017997ac915c6f934a5e",
+          "bytes": 44254
+        },
+        {
+          "path": "books/kr-kr3e0061/edition.epub",
+          "sha256": "1c726d68ae4c6c7b97475ad28cac8421e667bd55b5815ba2f80f3bc0d0905b7c",
+          "bytes": 24025
+        },
+        {
+          "path": "books/kr-kr3e0061/edition.txt",
+          "sha256": "7e5410e84fae2b2a853bdf90ae74311b5a779637d5e3281719e94a37cf73ea49",
+          "bytes": 41018
+        },
+        {
+          "path": "books/kr-kr3e0061/meta.json",
+          "sha256": "84716551ffe3952519ea8248fe4e7a0b016b3f69d34e6b15026958eadb5e86f0",
+          "bytes": 2985
+        },
+        {
+          "path": "s/250.html",
+          "sha256": "dcdbd56f140f57d13dee8dc597da79623d15f792d911a090bfcf82414cb746d9",
+          "bytes": 1743
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3e0098",
+      "title": "神農本草經百種錄",
+      "edition": "漢籍リポジトリ KR3e0098 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3e0098 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3e0098/tree/0b5f01bf69331c057f95c97e4caf5902158da4d2"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3e0098/tree/0b5f01bf69331c057f95c97e4caf5902158da4d2"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3e0098/content.json",
+          "sha256": "afbe57faf8bba5ba04958cea04867e5d6bac9bf52b2d16dc840606cdedd8bfbd",
+          "bytes": 117687
+        },
+        {
+          "path": "books/kr-kr3e0098/edition.epub",
+          "sha256": "19ebca2503126f99c7d6ea6a2c00ed12775148b4adbfd76e7ca3bef4b231142c",
+          "bytes": 34106
+        },
+        {
+          "path": "books/kr-kr3e0098/edition.txt",
+          "sha256": "17e69870b6b61e55682573f891fb4d30b673e1b3d96290a91bf9d3eefe7b377a",
+          "bytes": 71030
+        },
+        {
+          "path": "books/kr-kr3e0098/meta.json",
+          "sha256": "cf1a20d7f5fd951de7c239c3c8ad1543c64c715f9e9fdfcc1b92f382f5a40d26",
+          "bytes": 2997
+        },
+        {
+          "path": "s/251.html",
+          "sha256": "aa895b6e79a3c20e250ce6af429403286eafdad47edd2f5183de628f59a14809",
+          "bytes": 1621
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3e0099",
+      "title": "傷寒類方",
+      "edition": "漢籍リポジトリ KR3e0099 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3e0099 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3e0099/tree/fcee8f1ad8c2799af58f1942e1a2d8b7d489f078"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3e0099/tree/fcee8f1ad8c2799af58f1942e1a2d8b7d489f078"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3e0099/content.json",
+          "sha256": "65c52f461ceee445ec3733e03233c2519902a31334d23009747f0e590e1a2395",
+          "bytes": 241066
+        },
+        {
+          "path": "books/kr-kr3e0099/edition.epub",
+          "sha256": "7af12d45907d9dc818888ebfe2c760d9a920d008041ae49b0bd620a519ff38fa",
+          "bytes": 56566
+        },
+        {
+          "path": "books/kr-kr3e0099/edition.txt",
+          "sha256": "57c2bd4294c5885f7217cc483d8d1476ccecbe3c6ad35f83ec5759776d6e4ea7",
+          "bytes": 129448
+        },
+        {
+          "path": "books/kr-kr3e0099/meta.json",
+          "sha256": "367212418e62f7064d82e0f9f9ece87713e6576a4cb5684a0c7cd3ec145fbc77",
+          "bytes": 2985
+        },
+        {
+          "path": "s/252.html",
+          "sha256": "8cff66c45804992ae50b06ef05da4bddfa8601b09746362532854eff372f9aaf",
+          "bytes": 1889
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3j0001",
+      "title": "鬻子",
+      "edition": "漢籍リポジトリ KR3j0001 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3j0001 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3j0001/tree/f09dedfff80bb1c0f5cb1b6f7c05889fa2833eba"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3j0001/tree/f09dedfff80bb1c0f5cb1b6f7c05889fa2833eba"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3j0001/content.json",
+          "sha256": "64e7b291c97ff2773fbe71c8eba1ab608ebf560f763d9528c833e4c8016a3b56",
+          "bytes": 35981
+        },
+        {
+          "path": "books/kr-kr3j0001/edition.epub",
+          "sha256": "22f00ab1bcfd833348ef71dc74c83bae0df217f000d1e7b0807d5d83e756bb89",
+          "bytes": 15680
+        },
+        {
+          "path": "books/kr-kr3j0001/edition.txt",
+          "sha256": "bb075ef43487260f7d6a6a51fda870a6d0dbe4f6cd3003cff748161bec0854cd",
+          "bytes": 23402
+        },
+        {
+          "path": "books/kr-kr3j0001/meta.json",
+          "sha256": "01d590471c2a7b5be2b14284761faf3b1d49827f851ff8ed77349e3d01aa6c2b",
+          "bytes": 2969
+        },
+        {
+          "path": "s/253.html",
+          "sha256": "7970c2fd3359bf995ef82f1c0f5a33b577e92825a67b67c2364fdea993c80bbd",
+          "bytes": 1728
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3j0022",
+      "title": "本語",
+      "edition": "漢籍リポジトリ KR3j0022 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3j0022 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3j0022/tree/a7ec6cb30bc22bc837b1c928bfa2772fa115fd9c"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3j0022/tree/a7ec6cb30bc22bc837b1c928bfa2772fa115fd9c"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3j0022/content.json",
+          "sha256": "806f5cd8d89c6869fa25c8d39dfbc235619b87bf0e771d4ec25dae60110628a8",
+          "bytes": 168685
+        },
+        {
+          "path": "books/kr-kr3j0022/edition.epub",
+          "sha256": "9bb25a30f9553e8843c9d1c1b9205d09421ca5143a2d7ec19b3a95d8ce571345",
+          "bytes": 62814
+        },
+        {
+          "path": "books/kr-kr3j0022/edition.txt",
+          "sha256": "a3ff155b099fc237edd9dd3f51f3fce9cb5125dfc0606223876c9212e80d517d",
+          "bytes": 105399
+        },
+        {
+          "path": "books/kr-kr3j0022/meta.json",
+          "sha256": "044d28b5d022672604ee2c6caa9a99a0ae413c898762f6646c8d095997437ffd",
+          "bytes": 2970
+        },
+        {
+          "path": "s/254.html",
+          "sha256": "7e7ca2c4d09749f1a6092609b2c7864dc413124e2157246c040435417fb993c7",
+          "bytes": 2458
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3j0058",
+      "title": "日損齋筆記",
+      "edition": "漢籍リポジトリ KR3j0058 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3j0058 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3j0058/tree/762fa084460a3cd91b4db2deeecbce79087972b7"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3j0058/tree/762fa084460a3cd91b4db2deeecbce79087972b7"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3j0058/content.json",
+          "sha256": "59e03ea7286be6ecb7bc368acef9ea1de33a72bf7b8061246cea6af513bae8f6",
+          "bytes": 34174
+        },
+        {
+          "path": "books/kr-kr3j0058/edition.epub",
+          "sha256": "86fc8da676c9d6b22db4015f964541ae1e64b91e6814773f3afe9739b6416a18",
+          "bytes": 22855
+        },
+        {
+          "path": "books/kr-kr3j0058/edition.txt",
+          "sha256": "c72c2dea9101bd9da3fde24e6637632e1c12a42343a5305e988ba1d8fca9bbee",
+          "bytes": 33376
+        },
+        {
+          "path": "books/kr-kr3j0058/meta.json",
+          "sha256": "2a6678f053705c410cd42dec34e278a401cd0e551a2d4ea3c5b0dd0bfa29da8b",
+          "bytes": 2979
+        },
+        {
+          "path": "s/255.html",
+          "sha256": "fa313a044d54c0261fff35868e32a814cd26160d780c8c15554b78f4fb2c37a1",
+          "bytes": 2038
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3j0088",
+      "title": "東原錄",
+      "edition": "漢籍リポジトリ KR3j0088 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3j0088 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3j0088/tree/dd9c868e22ea8c803d67d2ada5ccc9003df92a33"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3j0088/tree/dd9c868e22ea8c803d67d2ada5ccc9003df92a33"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3j0088/content.json",
+          "sha256": "fec074ae6a7a50e9592cf7aae9823d3ffb6ece884fd3fb6d8919e12cd19f59ff",
+          "bytes": 36210
+        },
+        {
+          "path": "books/kr-kr3j0088/edition.epub",
+          "sha256": "c47581764629bd25f82f73127647f4b103caed10ba0cccf15957b8503146eaf1",
+          "bytes": 22601
+        },
+        {
+          "path": "books/kr-kr3j0088/edition.txt",
+          "sha256": "b598b575e6268d7aceda7010106fc9d9e53d7d00722c58d0528a82424ce94a38",
+          "bytes": 35499
+        },
+        {
+          "path": "books/kr-kr3j0088/meta.json",
+          "sha256": "42efbc8f1ab1913bf1873fd323d7a720ea8b01a8d11fdeb048ba264eb2619673",
+          "bytes": 2982
+        },
+        {
+          "path": "s/256.html",
+          "sha256": "e47c3aad0afac98d39b23aa777205956d165155d4576dde42ffd79606278acfc",
+          "bytes": 1591
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3j0096",
+      "title": "晁氏客語",
+      "edition": "漢籍リポジトリ KR3j0096 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3j0096 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3j0096/tree/2647cbb35da4599f9d486c26872b1796eea9d7ef"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3j0096/tree/2647cbb35da4599f9d486c26872b1796eea9d7ef"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3j0096/content.json",
+          "sha256": "52cf5547f6b1c518f36404404e3436c582ba46a6466cdabcc91a30aa16961648",
+          "bytes": 50486
+        },
+        {
+          "path": "books/kr-kr3j0096/edition.epub",
+          "sha256": "3bf52f9428da46ff259ee73026b727a2f8c69cf27a80019695e1a81a22bb8a08",
+          "bytes": 29358
+        },
+        {
+          "path": "books/kr-kr3j0096/edition.txt",
+          "sha256": "3b2812fece74166ee3b978ca6bd8a7a30533dc1008147e06042eb3d9487c1adc",
+          "bytes": 49690
+        },
+        {
+          "path": "books/kr-kr3j0096/meta.json",
+          "sha256": "acf1ca685c73fe372775897676fbd21f8d23ba5ae1fe956fdbe2da53b07fdb31",
+          "bytes": 2985
+        },
+        {
+          "path": "s/257.html",
+          "sha256": "38bf5e616f44f2651b04e971edd63c19cb201acd168dbf11733b1dcfd744b21b",
+          "bytes": 1743
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3j0099",
+      "title": "呂氏雜記",
+      "edition": "漢籍リポジトリ KR3j0099 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3j0099 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3j0099/tree/b03e663eac46c229208b58d01a74ce91f7fed383"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3j0099/tree/b03e663eac46c229208b58d01a74ce91f7fed383"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3j0099/content.json",
+          "sha256": "2a8704adf0ffaf2f93882d1a333f42ff0e21fbc2eb882b969a88865804d53e6c",
+          "bytes": 56333
+        },
+        {
+          "path": "books/kr-kr3j0099/edition.epub",
+          "sha256": "7743032a97844fa0c2bf8158d5c9093f2a8cafcb1064a5a9063bcf2e454659a9",
+          "bytes": 33539
+        },
+        {
+          "path": "books/kr-kr3j0099/edition.txt",
+          "sha256": "bb4445d10401444560815007b6c47c71d753ae375deef3a7521531cd333b91c5",
+          "bytes": 53824
+        },
+        {
+          "path": "books/kr-kr3j0099/meta.json",
+          "sha256": "82149f8b5315dfbf62ee80c1289dbd7d912065ab297a14655c7a1a7a7edbe835",
+          "bytes": 2985
+        },
+        {
+          "path": "s/258.html",
+          "sha256": "06689e7a67d9691dc9db923748d8dd07d7e6ee34afeac622903f4b5f57999f6d",
+          "bytes": 1889
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3j0125",
+      "title": "祛疑說",
+      "edition": "漢籍リポジトリ KR3j0125 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。外字按漢籍リポジトリ字表的原字欄逐碼還原。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3j0125 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3j0125/tree/a2fa23f81e4216b5b012b711422a2f9501d95f7c"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3j0125/tree/a2fa23f81e4216b5b012b711422a2f9501d95f7c"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3j0125/content.json",
+          "sha256": "2b2f7b5595bb80054ed792ff51e4d6545053200813a0d465fda8e652f3812873",
+          "bytes": 38861
+        },
+        {
+          "path": "books/kr-kr3j0125/edition.epub",
+          "sha256": "73f81fba8908ca5372e9cceb28c00cd02b61549c99150812383fb4fe0a6df356",
+          "bytes": 20882
+        },
+        {
+          "path": "books/kr-kr3j0125/edition.txt",
+          "sha256": "624aa323164bfd1596cfd0686581e7a0911bb7790bd957d3a894a88c7d865b91",
+          "bytes": 35421
+        },
+        {
+          "path": "books/kr-kr3j0125/meta.json",
+          "sha256": "8982c72af140de886909638af384a8ae66d40dcede01909d2e5794a3adfaceec",
+          "bytes": 3118
+        },
+        {
+          "path": "s/259.html",
+          "sha256": "89826338fbc0689752f8b78e0e96119e8d52fc2f441b1bd1f1f3b8ae8032b217",
+          "bytes": 1797
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3j0139",
+      "title": "日聞錄",
+      "edition": "漢籍リポジトリ KR3j0139 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3j0139 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3j0139/tree/d205248240ec36b9b57069fc9480209b35cb7547"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3j0139/tree/d205248240ec36b9b57069fc9480209b35cb7547"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3j0139/content.json",
+          "sha256": "e3b7d91243aca1320788ea8c6b86d7e7f311bedb27b912ac9be97a25e99a6a06",
+          "bytes": 31281
+        },
+        {
+          "path": "books/kr-kr3j0139/edition.epub",
+          "sha256": "77e7a0c12815f35f6b912ca28c2fbdd8cb3a585cc5eb58c9855a2f2b43b43c22",
+          "bytes": 19752
+        },
+        {
+          "path": "books/kr-kr3j0139/edition.txt",
+          "sha256": "882a7ed8a85a415b35add51272df59879ad7989da4a4aba40b033764d35fbbbf",
+          "bytes": 30394
+        },
+        {
+          "path": "books/kr-kr3j0139/meta.json",
+          "sha256": "c09e4173b9382c88555cfabb24896bd8ba3e887c07ca39209acb949965f24d63",
+          "bytes": 2972
+        },
+        {
+          "path": "s/260.html",
+          "sha256": "d4e333c2f616d008474f3181b55fbdec1b3f1e9a4bf5c2f8ddfb75aaae99b868",
+          "bytes": 1734
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3j0140",
+      "title": "勤有堂隨錄",
+      "edition": "漢籍リポジトリ KR3j0140 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3j0140 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3j0140/tree/28f3fa36efb87827998d38eb666fa41f8a94608d"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3j0140/tree/28f3fa36efb87827998d38eb666fa41f8a94608d"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3j0140/content.json",
+          "sha256": "34d057f410828601e80c442ba9cd8829a83b573dac94409d54e7ad7a9c52ab57",
+          "bytes": 14865
+        },
+        {
+          "path": "books/kr-kr3j0140/edition.epub",
+          "sha256": "7e24bb981bce4b2b3747958a9e6ee8f6c482219c16374739dc992772c6560b14",
+          "bytes": 8805
+        },
+        {
+          "path": "books/kr-kr3j0140/edition.txt",
+          "sha256": "3167ad296ad41a55522c965aea25f1cade30833e779f5104d6e485e50617ecdf",
+          "bytes": 10729
+        },
+        {
+          "path": "books/kr-kr3j0140/meta.json",
+          "sha256": "961c678ab68ea655ee10185cd94135d95d0ddf947b7f93c1a9a8a0328f33d000",
+          "bytes": 2966
+        },
+        {
+          "path": "s/261.html",
+          "sha256": "81be9d17f7fb96d5701b1a6db3f50b0b3296972b1e55066e1e8cb7065bc31f8f",
+          "bytes": 1746
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3j0146",
+      "title": "雪履齋筆記",
+      "edition": "漢籍リポジトリ KR3j0146 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3j0146 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3j0146/tree/251e69df4689656c43f7c10860bc37576fffb3b6"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3j0146/tree/251e69df4689656c43f7c10860bc37576fffb3b6"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3j0146/content.json",
+          "sha256": "9f01ef08dbe9a0f8e6956ca38bfcba7fbc3dafb567d02b7baeb0173e73de9935",
+          "bytes": 28071
+        },
+        {
+          "path": "books/kr-kr3j0146/edition.epub",
+          "sha256": "920a2d980acec1bb40e4e2492745e1c53a2c68cb5cdac6532efe875c65d5e85f",
+          "bytes": 14441
+        },
+        {
+          "path": "books/kr-kr3j0146/edition.txt",
+          "sha256": "af0a33b06f8457f803245e2ee410ae6d360f1837755db0f0ae4602fe7bbc3839",
+          "bytes": 18673
+        },
+        {
+          "path": "books/kr-kr3j0146/meta.json",
+          "sha256": "89b3699c0b8465526b5a2e53e85f5cecf607e93ff6a4e693e8b44582d4e6d5ee",
+          "bytes": 2978
+        },
+        {
+          "path": "s/262.html",
+          "sha256": "c8bf4860972515a00592bd10d332fe37e87fda6a10d09589f63fe4faa94011c4",
+          "bytes": 1746
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3j0168",
+      "title": "負暄野錄",
+      "edition": "漢籍リポジトリ KR3j0168 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3j0168 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3j0168/tree/9c89cb96d77156b0969a173bcd4d1cee7941be24"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3j0168/tree/9c89cb96d77156b0969a173bcd4d1cee7941be24"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3j0168/content.json",
+          "sha256": "c70c88ae2a2829070d946a827a3ed152e5bd1a781f65b1fe1712b453d492d959",
+          "bytes": 24964
+        },
+        {
+          "path": "books/kr-kr3j0168/edition.epub",
+          "sha256": "de957431cc474fcc034275d63bc7a4b00943f7d6913d1250e8a8d6bc8c80b6ae",
+          "bytes": 17775
+        },
+        {
+          "path": "books/kr-kr3j0168/edition.txt",
+          "sha256": "15f454f234dee1882c7b398577b1f60b29123bf5d42e2cda205d995c22ce21a5",
+          "bytes": 23763
+        },
+        {
+          "path": "books/kr-kr3j0168/meta.json",
+          "sha256": "4a96b0b22c3f20ac6dcf36c3d3b316c3d19de7c40ad26be0b2f5452fb0734a60",
+          "bytes": 2975
+        },
+        {
+          "path": "s/263.html",
+          "sha256": "1c80bf5c01cda42ae47337b125be126c21efbcc38ae98f4724c048f5ce449098",
+          "bytes": 2032
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3l0080",
+      "title": "山房隨筆",
+      "edition": "漢籍リポジトリ KR3l0080 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3l0080 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3l0080/tree/4c1d7de923c8e3c250fc07690a0b1f633f4a3b1a"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3l0080/tree/4c1d7de923c8e3c250fc07690a0b1f633f4a3b1a"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3l0080/content.json",
+          "sha256": "452dcba608c7e3a7c1607ae1723771fea0f8f57510c1711e2a7764da87df9b3f",
+          "bytes": 31368
+        },
+        {
+          "path": "books/kr-kr3l0080/edition.epub",
+          "sha256": "f71381cd08a682161abb06d4251dd49a7f2b0f062ac3afe098ebc622495d9f67",
+          "bytes": 16122
+        },
+        {
+          "path": "books/kr-kr3l0080/edition.txt",
+          "sha256": "d95f181f90449f812fe74a380cc65692c60addb61afd2723b10952f9695513be",
+          "bytes": 20588
+        },
+        {
+          "path": "books/kr-kr3l0080/meta.json",
+          "sha256": "cf2d3502383c41076f455456b9d6345ac4a673a8cf2e8d7f0b8eaf3ef601182e",
+          "bytes": 2987
+        },
+        {
+          "path": "s/264.html",
+          "sha256": "60f6e85bff34a973289ceb501194b014bb916a0565359be671d2c58fa1873a51",
+          "bytes": 1743
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3l0083",
+      "title": "樂郊私語",
+      "edition": "漢籍リポジトリ KR3l0083 · 文淵閣四庫全書（漢籍庫編校）",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3l0083 · 文淵閣四庫全書（漢籍庫編校）",
+          "url": "https://github.com/kanripo/KR3l0083/tree/8b6b2ae620c285c587cde2859ed6dbddab25de49"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3l0083/tree/8b6b2ae620c285c587cde2859ed6dbddab25de49"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3l0083/content.json",
+          "sha256": "256f63d78f0d5bbd62b22409e1db2171e86cc6d97eb42dbe3b582a9cab5aaca9",
+          "bytes": 23055
+        },
+        {
+          "path": "books/kr-kr3l0083/edition.epub",
+          "sha256": "af39ddceedccff34e3b8aa08f53d2e25340dd7592fd59be81815d881632d590a",
+          "bytes": 16388
+        },
+        {
+          "path": "books/kr-kr3l0083/edition.txt",
+          "sha256": "97cc4a3433cc3e206c2d2f0ad9cdbdd22b267b6a15fd93ea23790ccbe1877d26",
+          "bytes": 23180
+        },
+        {
+          "path": "books/kr-kr3l0083/meta.json",
+          "sha256": "b3580fff66b0c39f80b9d69109683afb1b9561575a05f0f805aba17e150a7732",
+          "bytes": 3038
+        },
+        {
+          "path": "s/265.html",
+          "sha256": "41477432a5d39a3dfd37036ba8e0534552511a2b7a34491b78e55d12ed6d8c23",
+          "bytes": 1618
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3l0096",
+      "title": "漢武故事",
+      "edition": "漢籍リポジトリ KR3l0096 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3l0096 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3l0096/tree/3ed7cc76151cd0dbf8fc1a1795734bcdce65d2bd"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3l0096/tree/3ed7cc76151cd0dbf8fc1a1795734bcdce65d2bd"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3l0096/content.json",
+          "sha256": "74ffddc8802b51f65712c86696c7c5b43070834bf2e99720993d2d256c11fcbd",
+          "bytes": 15343
+        },
+        {
+          "path": "books/kr-kr3l0096/edition.epub",
+          "sha256": "752d277b77133bac69650f4eed0520312c02eecae870363cfcca5e24bc372bd4",
+          "bytes": 10724
+        },
+        {
+          "path": "books/kr-kr3l0096/edition.txt",
+          "sha256": "3be6f49fc2945e6b0ab25f6794114f1f3e4f776ff5bcd5c4df8d361c4413dcce",
+          "bytes": 13573
+        },
+        {
+          "path": "books/kr-kr3l0096/meta.json",
+          "sha256": "f6d0f2eb5a7363c9dd2d27c73bea7f147e9541c01628ae941d7da6d4afdbdda8",
+          "bytes": 3019
+        },
+        {
+          "path": "s/286.html",
+          "sha256": "936afa9f98100a657db8597a48ad14cbdc09233c35458a1bdfdb727fc31e8d20",
+          "bytes": 1761
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3l0102",
+      "title": "續齊諧記",
+      "edition": "漢籍リポジトリ KR3l0102 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3l0102 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3l0102/tree/f1b93d53adedf7d5be957516077b9eeef308525a"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3l0102/tree/f1b93d53adedf7d5be957516077b9eeef308525a"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3l0102/content.json",
+          "sha256": "6821aa97a8be6a19c3200165a341d599f705d5a2e8234dcb90c89438f937dd95",
+          "bytes": 12947
+        },
+        {
+          "path": "books/kr-kr3l0102/edition.epub",
+          "sha256": "196abe8f60ca18329f881ecbcc2b283afcf96fa5a21a72dbfad93cc4bc66d3a9",
+          "bytes": 10234
+        },
+        {
+          "path": "books/kr-kr3l0102/edition.txt",
+          "sha256": "dcb47278a0940208fef7bde96f3b569407bed4afdafbaa92273377c6870e8db3",
+          "bytes": 12459
+        },
+        {
+          "path": "books/kr-kr3l0102/meta.json",
+          "sha256": "c74c232cc01e53349570f6612627c73a8bb7c055bf566bcedb77eb65bee8c116",
+          "bytes": 2978
+        },
+        {
+          "path": "s/267.html",
+          "sha256": "b3c6e8a9a34567d790eefdb9e7316cb994a57db1e5fcc10691903b283b33c44a",
+          "bytes": 1740
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3l0104",
+      "title": "集異記",
+      "edition": "漢籍リポジトリ KR3l0104 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3l0104 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3l0104/tree/7ae1b9de4fad59bcc4b720fc1dc15053680a0de6"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3l0104/tree/7ae1b9de4fad59bcc4b720fc1dc15053680a0de6"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3l0104/content.json",
+          "sha256": "95548b31e02362a9a35587a0238fbeffcf66182970cfc3a7f0342dbb64e40602",
+          "bytes": 22331
+        },
+        {
+          "path": "books/kr-kr3l0104/edition.epub",
+          "sha256": "79b6b1f68e08bd9fb7f5029dfa3d7b8b696754b5ffa96a6447409e82280aa8bb",
+          "bytes": 15181
+        },
+        {
+          "path": "books/kr-kr3l0104/edition.txt",
+          "sha256": "14ef3c59e65fabb4d3ba77d0682e0c0c6f7eef855d6e557e6e647f5f3d99e32f",
+          "bytes": 20811
+        },
+        {
+          "path": "books/kr-kr3l0104/meta.json",
+          "sha256": "796cc9bbd2fdd3104230ef1a84f65421b762e5abc43c95d714c97ade2b61b2df",
+          "bytes": 2984
+        },
+        {
+          "path": "s/268.html",
+          "sha256": "774470da05c63f0d99de9b92297a5ff99e7ca9ba0505aa7aa5e67c42ce5d6f0f",
+          "bytes": 1737
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3l0110",
+      "title": "宣室志",
+      "edition": "漢籍リポジトリ KR3l0110 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。外字按漢籍リポジトリ字表的原字欄逐碼還原。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3l0110 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3l0110/tree/0dbd752d1bf3579026225eebf47e6ae6112ec377"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3l0110/tree/0dbd752d1bf3579026225eebf47e6ae6112ec377"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3l0110/content.json",
+          "sha256": "a000df00016d0c09fce90016cdaac212a83771867f7ab5bde1499b650f73c8f6",
+          "bytes": 255417
+        },
+        {
+          "path": "books/kr-kr3l0110/edition.epub",
+          "sha256": "3ff704855150b137721db183f45a6fe6850fb8f2ea5f2302dc496ea8cd4e8e7b",
+          "bytes": 101032
+        },
+        {
+          "path": "books/kr-kr3l0110/edition.txt",
+          "sha256": "b0bd8c15602ab16f31cea647d525224800003777f680d782148d99087efdbd6f",
+          "bytes": 157726
+        },
+        {
+          "path": "books/kr-kr3l0110/meta.json",
+          "sha256": "da694ceaa08a5b75b4217d5be591afa588e72a6210b460684028c27ae64d5850",
+          "bytes": 3103
+        },
+        {
+          "path": "s/269.html",
+          "sha256": "c40569a384e351ef538eb2a049bc388fd906ba2103b7f626ecf1a35d0132a6ae",
+          "bytes": 3409
+        }
+      ]
+    },
+    {
+      "id": "kr-kr3l0115",
+      "title": "江淮異人錄",
+      "edition": "漢籍リポジトリ KR3l0115 · 文淵閣四庫全書",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR3l0115 · 文淵閣四庫全書",
+          "url": "https://github.com/kanripo/KR3l0115/tree/7f048081ec45d75c749bb3f1fc09cbc701fc75e4"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR3l0115/tree/7f048081ec45d75c749bb3f1fc09cbc701fc75e4"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr3l0115/content.json",
+          "sha256": "a03f64af498a2667ea875838a39ab143c806684cd2fa5c550189edec45544616",
+          "bytes": 25048
+        },
+        {
+          "path": "books/kr-kr3l0115/edition.epub",
+          "sha256": "ed3809425026ea168dd68a9ad8c2a06501793bc948cf6c5753946c7d3eceaa74",
+          "bytes": 16397
+        },
+        {
+          "path": "books/kr-kr3l0115/edition.txt",
+          "sha256": "703fa85eb839f7206ad7d1bfbf798f2408c7e8e34099698c2436efe3859a4841",
+          "bytes": 22486
+        },
+        {
+          "path": "books/kr-kr3l0115/meta.json",
+          "sha256": "63ea2c7589d887f92bd495fa1ec9d3aea4246da2c219a55053348cc0da5f02e1",
+          "bytes": 2981
+        },
+        {
+          "path": "s/270.html",
+          "sha256": "499b6d7aa327800cae9225fe8be2cb978c32704d7fded27f677759bacb0f6254",
+          "bytes": 1892
+        }
+      ]
+    },
+    {
+      "id": "kr-kr5d0028",
+      "title": "易外別傳",
+      "edition": "漢籍リポジトリ KR5d0028 · 涵芬樓影印正統道藏",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR5d0028 · 涵芬樓影印正統道藏",
+          "url": "https://github.com/kanripo/KR5d0028/tree/78434676e70b35edf998f7a3ffe9dbc600128bdd"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR5d0028/tree/78434676e70b35edf998f7a3ffe9dbc600128bdd"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr5d0028/content.json",
+          "sha256": "e38af7b4c2b05272a409a39d0b0e2c62bb22a340bf61e428443d16f0aac33a35",
+          "bytes": 31878
+        },
+        {
+          "path": "books/kr-kr5d0028/edition.epub",
+          "sha256": "5574ae6e4aecd68fb75cde3137dbed5c43cb13bf2e748e1b172a9fbc19aa2780",
+          "bytes": 12686
+        },
+        {
+          "path": "books/kr-kr5d0028/edition.txt",
+          "sha256": "5cf3f6bb449f573359c215ea360774c809d3c072d2d57a4789e11e8bcd8b611f",
+          "bytes": 19387
+        },
+        {
+          "path": "books/kr-kr5d0028/meta.json",
+          "sha256": "626048dcc0b27a943160040d4e5472acc681426481d03e4579712b862409bed4",
+          "bytes": 3212
+        },
+        {
+          "path": "s/271.html",
+          "sha256": "2d08f5a153beb819e0a80c78ec91effaacee441aed7fb51f2745f87d44d49648",
+          "bytes": 1609
+        }
+      ]
+    },
+    {
+      "id": "kr-kr5d0058",
+      "title": "道體論",
+      "edition": "漢籍リポジトリ KR5d0058 · 涵芬樓影印正統道藏",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR5d0058 · 涵芬樓影印正統道藏",
+          "url": "https://github.com/kanripo/KR5d0058/tree/9483fedcc574d7474b599e53f02b942e70c4b80f"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR5d0058/tree/9483fedcc574d7474b599e53f02b942e70c4b80f"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr5d0058/content.json",
+          "sha256": "ded2e110dd0158a94f32ca66624aafb05c7b2f19c75fb3caae8b285605094d3f",
+          "bytes": 28923
+        },
+        {
+          "path": "books/kr-kr5d0058/edition.epub",
+          "sha256": "79950e1f30e5cf00cde3aa5e14484ca2aaf174695633c97cf5dcaab2aca01367",
+          "bytes": 15411
+        },
+        {
+          "path": "books/kr-kr5d0058/edition.txt",
+          "sha256": "fc9a71bc4b1a9a5652f23c83f55e23d72521e265e04f385a302ded349ee44d5d",
+          "bytes": 30158
+        },
+        {
+          "path": "books/kr-kr5d0058/meta.json",
+          "sha256": "40e7c1f585c1883b7205714a0254ec416484cbbb6734c5c9cef531f9791b4de3",
+          "bytes": 3209
+        },
+        {
+          "path": "s/272.html",
+          "sha256": "1daf8afbaa1455b796e7f2a0b254e34c280e43caf4b878644ca7b348b3ec6043",
+          "bytes": 1609
+        }
+      ]
+    },
+    {
+      "id": "kr-kr5d0060",
+      "title": "大道論",
+      "edition": "漢籍リポジトリ KR5d0060 · 涵芬樓影印正統道藏",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR5d0060 · 涵芬樓影印正統道藏",
+          "url": "https://github.com/kanripo/KR5d0060/tree/fcd6dff62105210624ce62fc609b7b7a88dc2a84"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR5d0060/tree/fcd6dff62105210624ce62fc609b7b7a88dc2a84"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr5d0060/content.json",
+          "sha256": "6fe1c30764d53b38a22ead544a7467a8600bf48293323b04134cbbd2e0a5a496",
+          "bytes": 32559
+        },
+        {
+          "path": "books/kr-kr5d0060/edition.epub",
+          "sha256": "dc9c1c9c0f42e8607f94c4bbbf09422ee33d584513049da41109bdd567d7c50e",
+          "bytes": 16230
+        },
+        {
+          "path": "books/kr-kr5d0060/edition.txt",
+          "sha256": "b022b5ab68a239d35a78eeda5ef89a34ac45bea2f2514f616ca04070ebce6bf4",
+          "bytes": 27184
+        },
+        {
+          "path": "books/kr-kr5d0060/meta.json",
+          "sha256": "3663d05d3ed7e2da0a6e231f38f15423cc230a3605277dfefab889cf91252f49",
+          "bytes": 2990
+        },
+        {
+          "path": "s/273.html",
+          "sha256": "90f3421f11910a6373fc6627880ec332ebabd3f98fa91c4e45074dcf3c9b150a",
+          "bytes": 1597
+        }
+      ]
+    },
+    {
+      "id": "kr-kr5d0061",
+      "title": "心目論",
+      "edition": "漢籍リポジトリ KR5d0061 · 涵芬樓影印正統道藏",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR5d0061 · 涵芬樓影印正統道藏",
+          "url": "https://github.com/kanripo/KR5d0061/tree/e5da289c9e0b26aef57fa63fcfd9bddc6c41eabb"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR5d0061/tree/e5da289c9e0b26aef57fa63fcfd9bddc6c41eabb"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr5d0061/content.json",
+          "sha256": "4155897a31385247135fbd4252051bfb005804c3545e38c2cd7101852923eb84",
+          "bytes": 4014
+        },
+        {
+          "path": "books/kr-kr5d0061/edition.epub",
+          "sha256": "d3fd5c7854b9d30c73ec4214cb821a65b7149d5435716bc98a63dbb3a7e3fd9a",
+          "bytes": 5651
+        },
+        {
+          "path": "books/kr-kr5d0061/edition.txt",
+          "sha256": "1dbfd00ba5a968128541e42be325945357ff12235fb81d2e84f2222b0c60b3d6",
+          "bytes": 5302
+        },
+        {
+          "path": "books/kr-kr5d0061/meta.json",
+          "sha256": "9457f25fc855bcf50dcc6321fafe799bd0e2ba33d0fd0538d09a6ed6c8f5af15",
+          "bytes": 3029
+        },
+        {
+          "path": "s/274.html",
+          "sha256": "e9b972e8e33c50f8184564da98422682983ac776640a8d3920dcea6a34a52ffc",
+          "bytes": 1609
+        }
+      ]
+    },
+    {
+      "id": "kr-kr5d0069",
+      "title": "悟玄篇",
+      "edition": "漢籍リポジトリ KR5d0069 · 涵芬樓影印正統道藏",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR5d0069 · 涵芬樓影印正統道藏",
+          "url": "https://github.com/kanripo/KR5d0069/tree/eca6109e64741bbfafbf42f311fb0ed48c9df853"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR5d0069/tree/eca6109e64741bbfafbf42f311fb0ed48c9df853"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr5d0069/content.json",
+          "sha256": "8f2869fa18ea198e8678f464836c0bb29a1ef60f13895bbbdf00dfd87a725363",
+          "bytes": 10994
+        },
+        {
+          "path": "books/kr-kr5d0069/edition.epub",
+          "sha256": "aa222c0aa8397ed92382f9051eaed354c981a334ceba52474bcffeb926b4944d",
+          "bytes": 8413
+        },
+        {
+          "path": "books/kr-kr5d0069/edition.txt",
+          "sha256": "fd7ae90128b85ea91858470fc1c5e39169c5bae1da211da70cb3d399dfa7cc87",
+          "bytes": 10829
+        },
+        {
+          "path": "books/kr-kr5d0069/meta.json",
+          "sha256": "f09a381bc3378ba260ae615817ab1ecc662fd98254ad09cc55206816af0f3154",
+          "bytes": 3002
+        },
+        {
+          "path": "s/275.html",
+          "sha256": "0e47b4564654c62e61b08a560f147c5259c1299c45415428958d0f999d7dcdcd",
+          "bytes": 1606
+        }
+      ]
+    },
+    {
+      "id": "kr-kr5d0070",
+      "title": "太虛心淵篇",
+      "edition": "漢籍リポジトリ KR5d0070 · 涵芬樓影印正統道藏",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR5d0070 · 涵芬樓影印正統道藏",
+          "url": "https://github.com/kanripo/KR5d0070/tree/846608af076a1e654a59ea5029267a58da26e004"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR5d0070/tree/846608af076a1e654a59ea5029267a58da26e004"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr5d0070/content.json",
+          "sha256": "fecc89138fe173375c46e2f7bba493c5f353db190ba8796dd66542662c177d87",
+          "bytes": 5919
+        },
+        {
+          "path": "books/kr-kr5d0070/edition.epub",
+          "sha256": "41d5d463fe4a3669afc95aed781121a0569ff249948b7e55efd5030598ba2fce",
+          "bytes": 5601
+        },
+        {
+          "path": "books/kr-kr5d0070/edition.txt",
+          "sha256": "f1781527f181bd605ce67708a79d295bbfb6bc6bff7ab9d3ac31fc4c8e99fc59",
+          "bytes": 5558
+        },
+        {
+          "path": "books/kr-kr5d0070/meta.json",
+          "sha256": "85b47fc78f2682c80c2e9f055f1c2c0015e1e16e00673e36d5b59b115e6112e0",
+          "bytes": 3215
+        },
+        {
+          "path": "s/276.html",
+          "sha256": "e7bcc9a35975fd69bb4ab9b1006338a3db8f86dc3739e908ee71396d99a7b6a6",
+          "bytes": 1621
+        }
+      ]
+    },
+    {
+      "id": "kr-kr5d0076",
+      "title": "吳尊師傳",
+      "edition": "漢籍リポジトリ KR5d0076 · 涵芬樓影印正統道藏",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR5d0076 · 涵芬樓影印正統道藏",
+          "url": "https://github.com/kanripo/KR5d0076/tree/987063153e74f3e188bdaff220c560c7db832021"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR5d0076/tree/987063153e74f3e188bdaff220c560c7db832021"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr5d0076/content.json",
+          "sha256": "d23f276b39e7fc5a198cb6b65c7d1d33fd89a0ba906031208f4d492a8e7ebf06",
+          "bytes": 2145
+        },
+        {
+          "path": "books/kr-kr5d0076/edition.epub",
+          "sha256": "80cf78377ea07571932e875e50a6e8628c2120cd535ac21252f551b2bd44b35f",
+          "bytes": 4097
+        },
+        {
+          "path": "books/kr-kr5d0076/edition.txt",
+          "sha256": "ad28a76b888e8d996da5b3745dc00ce779dda81cd6f9aae1f506a971d46f8669",
+          "bytes": 2756
+        },
+        {
+          "path": "books/kr-kr5d0076/meta.json",
+          "sha256": "3790d7626be5be28af8f118319cae82ee8bedcc63f090989678050929da2d123",
+          "bytes": 2998
+        },
+        {
+          "path": "s/277.html",
+          "sha256": "e52fb72c0fda418ce7602e0e0c4f0d0cd035e9e6dddf3390ba46be28ddaa21a2",
+          "bytes": 1612
+        }
+      ]
+    },
+    {
+      "id": "kr-kr5d0079",
+      "title": "晉真人語錄",
+      "edition": "漢籍リポジトリ KR5d0079 · 涵芬樓影印正統道藏",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR5d0079 · 涵芬樓影印正統道藏",
+          "url": "https://github.com/kanripo/KR5d0079/tree/1f79d45c3b129051e162ecdb8a5bd3ccde759084"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR5d0079/tree/1f79d45c3b129051e162ecdb8a5bd3ccde759084"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr5d0079/content.json",
+          "sha256": "003b21846519b5ef4dac764a528a3632f38277ec8981f8deb49b1f5fae96d25b",
+          "bytes": 14125
+        },
+        {
+          "path": "books/kr-kr5d0079/edition.epub",
+          "sha256": "ebf186dbcf119f83cedaf44f762727299ba334c50698eb32471b63b4a51f374a",
+          "bytes": 9916
+        },
+        {
+          "path": "books/kr-kr5d0079/edition.txt",
+          "sha256": "35e397eacaaa32b481c04f862ab4202e2192fb204f4c4dcc4c2c800e993864db",
+          "bytes": 12945
+        },
+        {
+          "path": "books/kr-kr5d0079/meta.json",
+          "sha256": "1ddd7a321222868cd3682e432928a8112aa858c1bd1d9a41ffd91358d65803d0",
+          "bytes": 3216
+        },
+        {
+          "path": "s/278.html",
+          "sha256": "c1b1da78956c828e83dfcacbd4d1f39b322dee69dd1bd6261a10bb490b35d38a",
+          "bytes": 1621
+        }
+      ]
+    },
+    {
+      "id": "kr-kr5d0080",
+      "title": "丹陽真人語錄",
+      "edition": "漢籍リポジトリ KR5d0080 · 涵芬樓影印正統道藏",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR5d0080 · 涵芬樓影印正統道藏",
+          "url": "https://github.com/kanripo/KR5d0080/tree/6b0dc196562bce31613579fe220089440b396eb4"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR5d0080/tree/6b0dc196562bce31613579fe220089440b396eb4"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr5d0080/content.json",
+          "sha256": "3da70adf9f458f02472d84d06383b1ce6679cf430b30665ef9a04d55f441b76c",
+          "bytes": 14631
+        },
+        {
+          "path": "books/kr-kr5d0080/edition.epub",
+          "sha256": "668622a8295d7cc7433c38f0c03b5aed5cfc4c9d383014cb44c6c2e1434685ac",
+          "bytes": 11629
+        },
+        {
+          "path": "books/kr-kr5d0080/edition.txt",
+          "sha256": "6aadf04d7f61731e9422b2db887b1fde3c5c58b4203034605a78611a73cd9402",
+          "bytes": 15928
+        },
+        {
+          "path": "books/kr-kr5d0080/meta.json",
+          "sha256": "e4c885d0f532805099cb1c4c4be700509aceebb443b3cc5bb36976ec41a859ce",
+          "bytes": 3035
+        },
+        {
+          "path": "s/279.html",
+          "sha256": "52e240cb0f394cdbd71f962b375890fa2bc60b1a8be82b6860ac11cd578602f0",
+          "bytes": 1624
+        }
+      ]
+    },
+    {
+      "id": "kr-kr5d0081",
+      "title": "無為清靜長生真人至真語錄",
+      "edition": "漢籍リポジトリ KR5d0081 · 涵芬樓影印正統道藏",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR5d0081 · 涵芬樓影印正統道藏",
+          "url": "https://github.com/kanripo/KR5d0081/tree/673c375cd28cf2d9cfd49497e095773dc19fdf99"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR5d0081/tree/673c375cd28cf2d9cfd49497e095773dc19fdf99"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr5d0081/content.json",
+          "sha256": "83e8ec3735b3591278b65d0a92bca038cd9300462d376b12c5ec054ff24d9807",
+          "bytes": 32361
+        },
+        {
+          "path": "books/kr-kr5d0081/edition.epub",
+          "sha256": "e1c98bb78bfc1263548c94ebabc1c0f56d11a7fc6fc5bb462db374cc350a0ce9",
+          "bytes": 16300
+        },
+        {
+          "path": "books/kr-kr5d0081/edition.txt",
+          "sha256": "b9db9d3c651eeed57fb3fac737d736d68230680ba127936b80f93355c6e4a4e5",
+          "bytes": 32766
+        },
+        {
+          "path": "books/kr-kr5d0081/meta.json",
+          "sha256": "e1840cce9ba99e2ebc951166db8b1f725ca28513f00d55b3cce0e09d7dc2c867",
+          "bytes": 3246
+        },
+        {
+          "path": "s/280.html",
+          "sha256": "025b72e971567a4604c44d78489edc57d4f0d492cba12ed73863c265fee46685",
+          "bytes": 1660
+        }
+      ]
+    },
+    {
+      "id": "kr-kr5d0082",
+      "title": "盤山棲雲王真人語錄",
+      "edition": "漢籍リポジトリ KR5d0082 · 涵芬樓影印正統道藏",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR5d0082 · 涵芬樓影印正統道藏",
+          "url": "https://github.com/kanripo/KR5d0082/tree/a8a6e818eccad9235d95f259446630f6496f3b36"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR5d0082/tree/a8a6e818eccad9235d95f259446630f6496f3b36"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr5d0082/content.json",
+          "sha256": "e3f76e1c7165fdb70715cc3560ff36eff82d635343136127e193082e2f253a99",
+          "bytes": 42219
+        },
+        {
+          "path": "books/kr-kr5d0082/edition.epub",
+          "sha256": "cdb2fe38d4b67bfe50b2dec05cd16a36825ae724558b374e1a4bc40a2d7a36bb",
+          "bytes": 24563
+        },
+        {
+          "path": "books/kr-kr5d0082/edition.txt",
+          "sha256": "e4ca1c3c981535359afc2c093ceabc100e58ff1b39fb11a87e75e687af8ef9ee",
+          "bytes": 43607
+        },
+        {
+          "path": "books/kr-kr5d0082/meta.json",
+          "sha256": "9d48992a9b8e17fd08b530deea2db3307a4cc05d6b39ee0f0e3a2a0e11204e1c",
+          "bytes": 3219
+        },
+        {
+          "path": "s/281.html",
+          "sha256": "104c9c1516bb989f40614cc52d11c42a3d86f97b0e334b34513bfae5a7c632d8",
+          "bytes": 1642
+        }
+      ]
+    },
+    {
+      "id": "kr-kr5d0096",
+      "title": "道禪集",
+      "edition": "漢籍リポジトリ KR5d0096 · 涵芬樓影印正統道藏",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR5d0096 · 涵芬樓影印正統道藏",
+          "url": "https://github.com/kanripo/KR5d0096/tree/baf871b0659f99db0ce14e7e5820de3a592b70cf"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR5d0096/tree/baf871b0659f99db0ce14e7e5820de3a592b70cf"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr5d0096/content.json",
+          "sha256": "e19af89bf75ab61645dcb8e7d92b2f0ed299a5da9d93227fa5ff53e3449ca0a9",
+          "bytes": 7921
+        },
+        {
+          "path": "books/kr-kr5d0096/edition.epub",
+          "sha256": "c1f228858dc3c440705f2553dec7a5f5eacaf61e10df194650092595fab20f5d",
+          "bytes": 7934
+        },
+        {
+          "path": "books/kr-kr5d0096/edition.txt",
+          "sha256": "a037789e2f21be414977a3810b0f2e98db7ea7595f809767ebce60b5a2c72238",
+          "bytes": 9200
+        },
+        {
+          "path": "books/kr-kr5d0096/meta.json",
+          "sha256": "881f47afc8dc36ccb3af3dbddc6cc72cdf327003447544f969776a6d8f05ee8b",
+          "bytes": 3017
+        },
+        {
+          "path": "s/282.html",
+          "sha256": "dba76af099331718f67972c288697e3df428d11f4360ad62b0adda5aa08cb157",
+          "bytes": 1606
+        }
+      ]
+    },
+    {
+      "id": "kr-kr5d0098",
+      "title": "道玄篇",
+      "edition": "漢籍リポジトリ KR5d0098 · 涵芬樓影印正統道藏",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR5d0098 · 涵芬樓影印正統道藏",
+          "url": "https://github.com/kanripo/KR5d0098/tree/09b80db0f92c550ccba5fb0872de4f552d31f018"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR5d0098/tree/09b80db0f92c550ccba5fb0872de4f552d31f018"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr5d0098/content.json",
+          "sha256": "667bb453379cd8fb66d32dd968bc5655ec97b842e7b94a426c8174130be94d01",
+          "bytes": 14775
+        },
+        {
+          "path": "books/kr-kr5d0098/edition.epub",
+          "sha256": "0aca89e6d3ab63d0aa60fbff2d2f2dd14768fd2ebeb93b63c880b5ca2c24d336",
+          "bytes": 9227
+        },
+        {
+          "path": "books/kr-kr5d0098/edition.txt",
+          "sha256": "cd59ec5895bcab416aad717e175eff294fbcdd50cb08bd17c15c5d6b8554078a",
+          "bytes": 13863
+        },
+        {
+          "path": "books/kr-kr5d0098/meta.json",
+          "sha256": "f4931ef8f76fd4a277e189a305359f5d33dbaff8ee2ff1bbf740e600fa17dc07",
+          "bytes": 2990
+        },
+        {
+          "path": "s/283.html",
+          "sha256": "14d7c0a9f05d702e48ae15d033ce3def6def1fcd042b16a4cb712b42a2748c2c",
+          "bytes": 1603
+        }
+      ]
+    },
+    {
+      "id": "kr-kr5d0109",
+      "title": "漁莊邂逅錄",
+      "edition": "漢籍リポジトリ KR5d0109 · 涵芬樓影印正統道藏",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR5d0109 · 涵芬樓影印正統道藏",
+          "url": "https://github.com/kanripo/KR5d0109/tree/e2ddb438701d9f3d97d0fdcf9150e1b3243eff94"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR5d0109/tree/e2ddb438701d9f3d97d0fdcf9150e1b3243eff94"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr5d0109/content.json",
+          "sha256": "019b0f99bd310a3a83c736c796b15e7a5bf88d0be8f720fa374ecde289e10988",
+          "bytes": 11160
+        },
+        {
+          "path": "books/kr-kr5d0109/edition.epub",
+          "sha256": "931904bc99ede9fdc1a9c4aa5b1567b3750de103cb602068e091510ceffe6066",
+          "bytes": 8752
+        },
+        {
+          "path": "books/kr-kr5d0109/edition.txt",
+          "sha256": "3169be07fe19b508c591617558d39e46de60e5cece2b6b15fd945ca41b2c5b19",
+          "bytes": 11607
+        },
+        {
+          "path": "books/kr-kr5d0109/meta.json",
+          "sha256": "a6ce7e5235d348dcdb9f5e388e0172205ab9ed83bbae5ea4a45ee672f2bd776a",
+          "bytes": 2996
+        },
+        {
+          "path": "s/284.html",
+          "sha256": "495ec8be31ebe8610ba68bad41e01f0571e9e885bfab307015154f854eb31456",
+          "bytes": 1615
+        }
+      ]
+    },
+    {
+      "id": "kr-kr5d0113",
+      "title": "翠虛篇",
+      "edition": "漢籍リポジトリ KR5d0113 · 涵芬樓影印正統道藏",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "漢籍リポジトリ KR5d0113 · 涵芬樓影印正統道藏",
+          "url": "https://github.com/kanripo/KR5d0113/tree/39a11377b1e21627da900ec2fe075cc182f7810a"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+          "url": "https://github.com/kanripo/KR5d0113/tree/39a11377b1e21627da900ec2fe075cc182f7810a"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/kr-kr5d0113/content.json",
+          "sha256": "8d57502a1235be3895007e833c3a60dda68158c1f4613eba6fa4e476145e8866",
+          "bytes": 25491
+        },
+        {
+          "path": "books/kr-kr5d0113/edition.epub",
+          "sha256": "eec54f5c7cf7386a891db0346d9dadbaa70b3d20cb9af991657b16532034f720",
+          "bytes": 17659
+        },
+        {
+          "path": "books/kr-kr5d0113/edition.txt",
+          "sha256": "cdfb4e1736e37a82c34437522fe55badffb02fe66e01a40e2f953602dd67f609",
+          "bytes": 26509
+        },
+        {
+          "path": "books/kr-kr5d0113/meta.json",
+          "sha256": "d9c11f9b17ea963523183045da7e5284f761803c2ea3ee407f71b85fb710ec30",
+          "bytes": 3191
+        },
+        {
+          "path": "s/285.html",
+          "sha256": "5ce90a6e760177438d78ed699d0c762357a57d756915189b4b85d709c7ddb573",
+          "bytes": 1603
         }
       ]
     }

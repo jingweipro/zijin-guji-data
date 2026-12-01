@@ -1,0 +1,76 @@
+{
+  "id": "kr-kr5d0081",
+  "legacyIndex": null,
+  "title": "無為清靜長生真人至真語錄",
+  "aliases": [],
+  "author": "劉處玄",
+  "dynasty": "原目未題",
+  "byline": "原目未題 · 劉處玄",
+  "coverAuthor": "原目未題 · 劉處玄",
+  "section": "道",
+  "category": "太玄部",
+  "genre": "道 · 太玄部",
+  "layout": "classic",
+  "description": "漢籍リポジトリ KR5d0081 · 涵芬樓影印正統道藏",
+  "excerpt": "無爲清靜長生眞人至眞語録序畢三我聞道在域中所宜馴致仙居象外不可苟求故樂天詩云若非金骨相不列丹臺名非種百千劫善根得三五一眞之氣安能至此境哉今長生子",
+  "edition": "漢籍リポジトリ KR5d0081 · 涵芬樓影印正統道藏",
+  "verifiedEdition": "漢籍リポジトリ KR5d0081 · 涵芬樓影印正統道藏",
+  "workId": "work-kr5d0081",
+  "editionId": "edition-kr-kr5d0081-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "sourceUrl": "https://github.com/kanripo/KR5d0081/tree/673c375cd28cf2d9cfd49497e095773dc19fdf99"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "漢籍リポジトリ KR5d0081 · 涵芬樓影印正統道藏",
+      "url": "https://github.com/kanripo/KR5d0081/tree/673c375cd28cf2d9cfd49497e095773dc19fdf99"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+      "url": "https://github.com/kanripo/KR5d0081/tree/673c375cd28cf2d9cfd49497e095773dc19fdf99"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 10356,
+  "contentSha256": "83e8ec3735b3591278b65d0a92bca038cd9300462d376b12c5ec054ff24d9807",
+  "exports": {
+    "contentSha256": "83e8ec3735b3591278b65d0a92bca038cd9300462d376b12c5ec054ff24d9807",
+    "licence": "CC BY-SA 4.0",
+    "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
+    "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "b9db9d3c651eeed57fb3fac737d736d68230680ba127936b80f93355c6e4a4e5",
+    "epubSha256": "e1c98bb78bfc1263548c94ebabc1c0f56d11a7fc6fc5bb462db374cc350a0ce9"
+  },
+  "creditPage": "s/280.html",
+  "creditSha256": "025b72e971567a4604c44d78489edc57d4f0d492cba12ed73863c265fee46685"
+}
