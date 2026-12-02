@@ -1,7 +1,7 @@
 省心雜言
 宋 · 李邦獻
 漢籍リポジトリ KR3a0038 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -13,10 +13,10 @@ https://raw.githubusercontent.com/kanripo/KR3a0038/ed093121586cccc1ddbb2b652bcc1
 https://raw.githubusercontent.com/kanripo/KR3a0038/ed093121586cccc1ddbb2b652bcc13314ae1d1a3/KR3a0038_001.txt
 
 目录
-原叙
+提要、原叙
 省心雜言
 
-原叙
+提要、原叙
 欽定四庫全書　子部一
 提要
 省心襍言一卷　儒家類
@@ -125,7 +125,7 @@ https://raw.githubusercontent.com/kanripo/KR3a0038/ed093121586cccc1ddbb2b652bcc1
 
 宋 · 李邦獻
 漢籍リポジトリ KR3a0038 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

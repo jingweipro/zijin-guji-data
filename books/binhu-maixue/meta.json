@@ -1,0 +1,78 @@
+{
+  "id": "binhu-maixue",
+  "legacyIndex": null,
+  "title": "瀕湖脈學",
+  "aliases": [
+    "濒湖脉学"
+  ],
+  "author": "李時珍",
+  "dynasty": "明",
+  "byline": "明 · 李時珍",
+  "coverAuthor": "明 · 李時珍",
+  "section": "子",
+  "category": "医家类",
+  "genre": "子 · 医家类",
+  "layout": "classic",
+  "description": "明萬曆間（1573－1620）刊本（國家圖書館掃描本）；《欽定四庫全書·子部五·醫家類·瀕湖脈學》，文淵閣本（漢リポ掃描及文字化本）",
+  "excerpt": "李時珍曰：宋有俗子，杜撰《脈訣》，鄙陋紕繆，醫學習誦，以為權輿，逮臻頒白，脈理竟昧。戴同父常刊其誤，先考月池翁著《四診發明》八卷，皆精詣奧室，淺",
+  "edition": "明萬曆間（1573－1620）刊本（國家圖書館掃描本）；《欽定四庫全書·子部五·醫家類·瀕湖脈學》，文淵閣本（漢リポ掃描及文字化本）",
+  "verifiedEdition": "明萬曆間（1573－1620）刊本（國家圖書館掃描本）；《欽定四庫全書·子部五·醫家類·瀕湖脈學》，文淵閣本（漢リポ掃描及文字化本）",
+  "workId": "work-kr3e0081",
+  "editionId": "edition-binhu-maixue-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "中醫笈成校錄。原電子底本：漢籍リポジトリ（Kanripo）。",
+    "method": "子衿古籍按底本卷篇及段落整理；标记的小字分排为夹注。",
+    "sourceUrl": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E7%80%95%E6%B9%96%E8%84%88%E5%AD%B8/index.html"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "明萬曆間（1573－1620）刊本（國家圖書館掃描本）；《欽定四庫全書·子部五·醫家類·瀕湖脈學》，文淵閣本（漢リポ掃描及文字化本）",
+      "url": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E7%80%95%E6%B9%96%E8%84%88%E5%AD%B8/index.html"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "中醫笈成校錄。原電子底本：漢籍リポジトリ（Kanripo）。",
+      "url": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E7%80%95%E6%B9%96%E8%84%88%E5%AD%B8/index.html"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 29,
+  "characters": 9498,
+  "contentSha256": "70ffe3a60c51864c5f18d2dddf8c0eb88eb7e468f12186359c51e7e0843fa27e",
+  "exports": {
+    "contentSha256": "70ffe3a60c51864c5f18d2dddf8c0eb88eb7e468f12186359c51e7e0843fa27e",
+    "licence": "CC BY-SA 4.0",
+    "credit": "中醫笈成校錄。原電子底本：漢籍リポジトリ（Kanripo）。",
+    "method": "子衿古籍按底本卷篇及段落整理；标记的小字分排为夹注。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "6b48f8225000f2d74db1878747081923473a1b10f26b5c62ffe430914502722a",
+    "epubSha256": "65d2f2514b7ed77e56e711fa6de700d2ef74e63c7e9eee52924de3b6edca1d98"
+  },
+  "creditPage": "s/287.html",
+  "creditSha256": "a35cf03378947cf512cb99e6a63791de9acbc68b4e5d9fb7939bca2986a190d5"
+}

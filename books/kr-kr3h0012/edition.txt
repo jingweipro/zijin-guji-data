@@ -1,7 +1,7 @@
 畫山水賦
 唐 · 荊浩
 漢籍リポジトリ KR3h0012 · 文淵閣四庫全書（漢籍庫編校）
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -12,9 +12,9 @@ https://raw.githubusercontent.com/kanripo/KR3h0012/a65a83c66254d77960e170499ba91
 https://raw.githubusercontent.com/kanripo/KR3h0012/a65a83c66254d77960e170499ba91d6e50e51a13/KR3h0012_000.txt
 
 目录
-卷首
+提要、畫山水賦、筆法記
 
-卷首
+提要、畫山水賦、筆法記
 欽定四庫全書　子部八
 畫山水賦　藝術類一
 〔夹注〕書畫之屬
@@ -51,7 +51,7 @@ https://raw.githubusercontent.com/kanripo/KR3h0012/a65a83c66254d77960e170499ba91
 
 唐 · 荊浩
 漢籍リポジトリ KR3h0012 · 文淵閣四庫全書（漢籍庫編校）
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

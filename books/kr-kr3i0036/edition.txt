@@ -1,7 +1,7 @@
 金漳蘭譜
 宋 · 趙時庾
 漢籍リポジトリ KR3i0036 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -16,13 +16,13 @@ https://raw.githubusercontent.com/kanripo/KR3i0036/dbded661b01888e1a585a016563a8
 https://raw.githubusercontent.com/kanripo/KR3i0036/dbded661b01888e1a585a016563a8f818392b454/KR3i0036_004.txt
 
 目录
-原序
+提要、原序
 卷上
 卷中
 卷下
 跋
 
-原序
+提要、原序
 欽定四庫全書　子部九
 金漳蘭譜　譜録類三
 〔夹注〕草木禽魚之屬
@@ -92,7 +92,7 @@ https://raw.githubusercontent.com/kanripo/KR3i0036/dbded661b01888e1a585a016563a8
 
 宋 · 趙時庾
 漢籍リポジトリ KR3i0036 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

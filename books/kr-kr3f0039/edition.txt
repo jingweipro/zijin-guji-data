@@ -1,7 +1,7 @@
 張邱建算經
 北周 · 張邱建
 漢籍リポジトリ KR3f0039 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -15,12 +15,12 @@ https://raw.githubusercontent.com/kanripo/KR3f0039/7a4b7a5d0b9935faa317cd1c7e236
 https://raw.githubusercontent.com/kanripo/KR3f0039/7a4b7a5d0b9935faa317cd1c7e23608ad8969600/KR3f0039_003.txt
 
 目录
-序
+提要、序
 卷上
 卷中
 卷下
 
-序
+提要、序
 欽定四庫全書　子部六
 張邱建算經　天文算法類二
 〔夹注〕算書之屬
@@ -1228,7 +1228,7 @@ https://raw.githubusercontent.com/kanripo/KR3f0039/7a4b7a5d0b9935faa317cd1c7e236
 
 北周 · 張邱建
 漢籍リポジトリ KR3f0039 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

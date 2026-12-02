@@ -1,7 +1,7 @@
 鬻子
 周 · 鬻熊
 漢籍リポジトリ KR3j0001 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -13,10 +13,10 @@ https://raw.githubusercontent.com/kanripo/KR3j0001/f09dedfff80bb1c0f5cb1b6f7c058
 https://raw.githubusercontent.com/kanripo/KR3j0001/f09dedfff80bb1c0f5cb1b6f7c05889fa2833eba/KR3j0001_001.txt
 
 目录
-進鬻子表
+提要、原序、進鬻子表
 鬻子
 
-進鬻子表
+提要、原序、進鬻子表
 欽定四庫全書　子部十
 鬻子　雜家類一
 〔夹注〕雜學之屬
@@ -370,7 +370,7 @@ https://raw.githubusercontent.com/kanripo/KR3j0001/f09dedfff80bb1c0f5cb1b6f7c058
 
 周 · 鬻熊
 漢籍リポジトリ KR3j0001 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

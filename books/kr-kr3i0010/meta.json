@@ -11,13 +11,13 @@
   "category": "谱录类",
   "genre": "子 · 谱录类",
   "layout": "classic",
-  "description": "漢籍リポジトリ KR3i0010 · 文淵閣四庫全書",
+  "description": "漢籍リポジトリ KR3i0010 · 文淵閣四庫全書。本版收录《墨谱法式》文字。卷下列举墨品及其图说，原书墨样图未收，辨识形制须对照影印本。",
   "excerpt": "欽定四庫全書　子部九",
   "edition": "漢籍リポジトリ KR3i0010 · 文淵閣四庫全書",
   "verifiedEdition": "漢籍リポジトリ KR3i0010 · 文淵閣四庫全書",
   "workId": "work-kr3i0010",
   "editionId": "edition-kr-kr3i0010-01",
-  "contentVersion": "1.0.0",
+  "contentVersion": "1.0.1",
   "collationStatus": "B",
   "rights": {
     "status": "public-approved",
@@ -56,21 +56,21 @@
     {
       "kind": "facsimile",
       "status": "not-applicable",
-      "detail": "读本中未附影印。"
+      "detail": "本版收录《墨谱法式》文字。卷下列举墨品及其图说，原书墨样图未收，辨识形制须对照影印本。"
     }
   ],
   "chapterCount": 4,
-  "characters": 5890,
-  "contentSha256": "3a61f902b5be6ea5bed9c6e1c119469b775329720c559042f71edd0925893fde",
+  "characters": 5892,
+  "contentSha256": "ea291c5152ccea9be653cc2cf4892ab70a98a4167ce04b4ff3577870b0007a96",
   "exports": {
-    "contentSha256": "3a61f902b5be6ea5bed9c6e1c119469b775329720c559042f71edd0925893fde",
+    "contentSha256": "ea291c5152ccea9be653cc2cf4892ab70a98a4167ce04b4ff3577870b0007a96",
     "licence": "CC BY-SA 4.0",
     "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
     "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。外字按漢籍リポジトリ字表的原字欄逐碼還原。",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "txtSha256": "42f05cf697d8cb8aff53a92fa821a921df6869feea91bcc2c7e68aeb60ead98a",
-    "epubSha256": "a37d1867c9ec95c20ea3667be81479dce0a335bd4092f6bea2aa9b7ff09c3b19"
+    "txtSha256": "20e011c0fb8fa36467b357950d368b110fa50a57d93474b106e73c99be79c380",
+    "epubSha256": "5e6fd033cd6c1a1d9fd930af3644b571fedda255ad58d9cb9c9fad4c143ed08f"
   },
-  "creditPage": "s/150.html",
-  "creditSha256": "f8c1829edec4c64dbf44e0a44e021ac47a12749ad162d79b6c2f9a6316b5ffab"
+  "creditPage": "s/327.html",
+  "creditSha256": "299e8a2caff2491fd0ab4d5051357aa8af8ef0cc6ce0ed189ea7dc8180600fd3"
 }

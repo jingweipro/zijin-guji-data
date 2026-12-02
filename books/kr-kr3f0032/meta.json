@@ -11,13 +11,13 @@
   "category": "天文算法类",
   "genre": "子 · 天文算法类",
   "layout": "classic",
-  "description": "漢籍リポジトリ KR3f0032 · 四部叢刊",
+  "description": "漢籍リポジトリ KR3f0032 · 四部叢刊。本版收录《九章算术》文字、注文及订讹说明，原书几何图和补图未收。涉及图形的演算须对照影印本。",
   "excerpt": "劉徽九章算術注原序昔在包犧氏始畫八卦以通神明之德以類萬物之情作九九之術以合六爻之變曁於黃帝神而化之引而伸之於是建歷紀協律呂用稽道原然後兩儀四象精",
   "edition": "漢籍リポジトリ KR3f0032 · 四部叢刊",
   "verifiedEdition": "漢籍リポジトリ KR3f0032 · 四部叢刊",
   "workId": "work-kr3f0032",
   "editionId": "edition-kr-kr3f0032-01",
-  "contentVersion": "1.0.0",
+  "contentVersion": "1.0.1",
   "collationStatus": "B",
   "rights": {
     "status": "public-approved",
@@ -56,21 +56,21 @@
     {
       "kind": "facsimile",
       "status": "not-applicable",
-      "detail": "读本中未附影印。"
+      "detail": "本版收录《九章算术》文字、注文及订讹说明，原书几何图和补图未收。涉及图形的演算须对照影印本。"
     }
   ],
   "chapterCount": 11,
-  "characters": 69934,
-  "contentSha256": "38489457ff7c1aec07abd01e734564764a135aa72beed764cd174be115a26322",
+  "characters": 70017,
+  "contentSha256": "fcd0ccfddd7feedfdf52873327570dcda8f73352963fb1f771e90d351bad6123",
   "exports": {
-    "contentSha256": "38489457ff7c1aec07abd01e734564764a135aa72beed764cd174be115a26322",
+    "contentSha256": "fcd0ccfddd7feedfdf52873327570dcda8f73352963fb1f771e90d351bad6123",
     "licence": "CC BY-SA 4.0",
     "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
     "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "txtSha256": "ebc17b646d492254d819d1977b486f9b1fb7d6720eef27e92c3fd76014159c0c",
-    "epubSha256": "1b45a132e73da5f2f505091417bcccb95405d111c09010f5f4333e449997e5ea"
+    "txtSha256": "8b62bbd47693518e5eb53df27653f104d6c1dc2e757866ee6c76ebd12c320fcc",
+    "epubSha256": "c2fa0c408e55a1671ccdf348032a92395cac1bbeac24db158964bbaa4305eb43"
   },
-  "creditPage": "s/66.html",
-  "creditSha256": "b4fc85821d2fa2dc7ca5d88a84c2f04013cad3f0cf290ff810222585bdd88c18"
+  "creditPage": "s/306.html",
+  "creditSha256": "b4b8ddba2dfa4b3ca2d8b75c6f4438c06665a958710f7566ac4e5b16f7fdd98d"
 }

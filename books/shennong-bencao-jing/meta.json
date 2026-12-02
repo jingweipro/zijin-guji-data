@@ -1,0 +1,76 @@
+{
+  "id": "shennong-bencao-jing",
+  "legacyIndex": null,
+  "title": "神農本草經",
+  "aliases": [],
+  "author": "佚名；清孫星衍、孫馮翼輯",
+  "dynasty": "古本約秦漢，清代輯本",
+  "byline": "古本約秦漢，清代輯本 · 佚名；清孫星衍、孫馮翼輯",
+  "coverAuthor": "古本約秦漢，清代輯本 · 佚名；清孫星衍、孫馮翼輯",
+  "section": "子",
+  "category": "医家类",
+  "genre": "子 · 医家类",
+  "layout": "classic",
+  "description": "清孫星衍、孫馮翼輯本，四序三卷，附《吳氏本草》與《諸藥制使》",
+  "excerpt": "《記》曰：醫不三世，不服其藥。鄭康成曰：慎物齊也。孔沖遠引舊說云：三世者，一曰《黃帝針灸》，二曰《神農本草》，三曰《素女脈訣》。康成《周禮注》亦",
+  "edition": "清孫星衍、孫馮翼輯本，四序三卷，附《吳氏本草》與《諸藥制使》",
+  "verifiedEdition": "清孫星衍、孫馮翼輯本，四序三卷，附《吳氏本草》與《諸藥制使》",
+  "workId": "work-shennong-bencao-jing",
+  "editionId": "edition-shennong-bencao-jing-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "佚名；清孫星衍、孫馮翼輯；中文維基文庫貢獻者錄校。",
+    "method": "按固定版各篇與藥條拆分，保留孫氏輯本附錄及引書。",
+    "sourceUrl": "https://zh.wikisource.org/w/index.php?action=raw&oldid=11135696"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "清孫星衍、孫馮翼輯本，四序三卷，附《吳氏本草》與《諸藥制使》",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=11135696"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "佚名；清孫星衍、孫馮翼輯；中文維基文庫貢獻者錄校。",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=11135696"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 380,
+  "characters": 55678,
+  "contentSha256": "32a7853c8be014b7afc8111e8fd3b1fab16a5620ca8a1e53d4cdc4802cd95bb5",
+  "exports": {
+    "contentSha256": "32a7853c8be014b7afc8111e8fd3b1fab16a5620ca8a1e53d4cdc4802cd95bb5",
+    "licence": "CC BY-SA 4.0",
+    "credit": "佚名；清孫星衍、孫馮翼輯；中文維基文庫貢獻者錄校。",
+    "method": "按固定版各篇與藥條拆分，保留孫氏輯本附錄及引書。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "1cde235bb126b2c387f6e024656121a15b4946d3be4db331d1f7f1ca81c11dc4",
+    "epubSha256": "5456bf5d9372960fb8fd6fb29ad0ba807b8b9c95be210ace6b54b89b2ec2d793"
+  },
+  "creditPage": "s/296.html",
+  "creditSha256": "09f3fa8a82d8401d9729274633318f4bf663d2c3a571f237bb6f6decd3c72361"
+}

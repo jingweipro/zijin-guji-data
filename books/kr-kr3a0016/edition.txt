@@ -1,7 +1,7 @@
 帝範
 唐 · 太宗
 漢籍リポジトリ KR3a0016 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -16,13 +16,13 @@ https://raw.githubusercontent.com/kanripo/KR3a0016/7b6bac5ed0d99cddf5b3975bb2b9e
 https://raw.githubusercontent.com/kanripo/KR3a0016/7b6bac5ed0d99cddf5b3975bb2b9e886bb802b04/KR3a0016_004.txt
 
 目录
-序
+提要、序
 卷一
 卷二
 卷三
 卷四
 
-序
+提要、序
 欽定四庫全書　子部一
 提要
 帝範四卷　儒家類
@@ -1609,7 +1609,7 @@ https://raw.githubusercontent.com/kanripo/KR3a0016/7b6bac5ed0d99cddf5b3975bb2b9e
 
 唐 · 太宗
 漢籍リポジトリ KR3a0016 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

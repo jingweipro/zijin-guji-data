@@ -1,7 +1,7 @@
 辨惑編
 元 · 謝應芳
 漢籍リポジトリ KR3a0073 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/kanripo/KR3a0073/4f90aeb81d67aff9db66b560dfa35
 https://raw.githubusercontent.com/kanripo/KR3a0073/4f90aeb81d67aff9db66b560dfa354233adc5e7f/KR3a0073_006.txt
 
 目录
-原序
+提要、原序
 卷一
 卷二
 卷三
@@ -26,7 +26,7 @@ https://raw.githubusercontent.com/kanripo/KR3a0073/4f90aeb81d67aff9db66b560dfa35
 附錄
 跋
 
-原序
+提要、原序
 欽定四庫全書　子部一
 辨惑編　儒家類
 提要
@@ -1674,7 +1674,7 @@ https://raw.githubusercontent.com/kanripo/KR3a0073/4f90aeb81d67aff9db66b560dfa35
 
 元 · 謝應芳
 漢籍リポジトリ KR3a0073 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

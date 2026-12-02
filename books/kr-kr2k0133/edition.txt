@@ -1,7 +1,7 @@
 遊城南記
 宋 · 張禮
 漢籍リポジトリ KR2k0133 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -12,9 +12,9 @@ https://raw.githubusercontent.com/kanripo/KR2k0133/7f2e6f9dfd6d4d506157af6b044b3
 https://raw.githubusercontent.com/kanripo/KR2k0133/7f2e6f9dfd6d4d506157af6b044b30f91d5a4d34/KR2k0133_000.txt
 
 目录
-逰城南記
+提要、序、跋、逰城南記
 
-逰城南記
+提要、序、跋、逰城南記
 欽定四庫全書　史部十一
 遊城南記　地理類九
 〔夹注〕遊記之屬
@@ -384,7 +384,7 @@ https://raw.githubusercontent.com/kanripo/KR2k0133/7f2e6f9dfd6d4d506157af6b044b3
 
 宋 · 張禮
 漢籍リポジトリ KR2k0133 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

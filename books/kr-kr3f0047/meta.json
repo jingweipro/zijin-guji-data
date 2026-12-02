@@ -17,7 +17,7 @@
   "verifiedEdition": "漢籍リポジトリ KR3f0047 · 文淵閣四庫全書",
   "workId": "work-kr3f0047",
   "editionId": "edition-kr-kr3f0047-01",
-  "contentVersion": "1.0.0",
+  "contentVersion": "1.0.1",
   "collationStatus": "B",
   "rights": {
     "status": "public-approved",
@@ -60,17 +60,17 @@
     }
   ],
   "chapterCount": 7,
-  "characters": 95798,
-  "contentSha256": "01be35bac0e77abcb810f291c86d105d2606225cb9a7f7959f2058f55442b6b6",
+  "characters": 95824,
+  "contentSha256": "a7982bdfc9746fd360e153cd6bcc4d28348a9b9720ba426a266004c558820766",
   "exports": {
-    "contentSha256": "01be35bac0e77abcb810f291c86d105d2606225cb9a7f7959f2058f55442b6b6",
+    "contentSha256": "a7982bdfc9746fd360e153cd6bcc4d28348a9b9720ba426a266004c558820766",
     "licence": "CC BY-SA 4.0",
     "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
     "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "txtSha256": "5ff854d9f9f358a1b1265db1523a635705e151ead7c03a01a8fc924ab388ab8d",
-    "epubSha256": "36173669209c971af18c8fadb543080bbfcfdb23f2cc351eb203b452f1659f18"
+    "txtSha256": "d70cb7187295afe722b84238ece551c0f522cf38ce9c4a8a160c2df03c4b952c",
+    "epubSha256": "fa1b4d8b8ead5e5b82b3c7138c150c4183a918bf7c79a1e8cf44aa8bc87bea74"
   },
-  "creditPage": "s/132.html",
-  "creditSha256": "a41305f0a8a1ae041704b0b93a56655808a95a040b81889fc7ea3b12163fed4f"
+  "creditPage": "s/320.html",
+  "creditSha256": "9e30a816160514c87194c68db40ecec079dcb1031b909667861aab4aef6abd24"
 }

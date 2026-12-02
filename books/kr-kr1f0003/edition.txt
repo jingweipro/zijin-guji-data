@@ -1,7 +1,7 @@
 古文孝經孔氏傳
 漢 · 孔安國
 漢籍リポジトリ KR1f0003 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -14,11 +14,11 @@ https://raw.githubusercontent.com/kanripo/KR1f0003/4106a4a15bb56c231efb31dca9cfe
 https://raw.githubusercontent.com/kanripo/KR1f0003/4106a4a15bb56c231efb31dca9cfe912a450a690/KR1f0003_002.txt
 
 目录
-原序[孔安國]
+提要、原序（太宰純）、原序（孔安國）
 古文孝經孔氏傳
 古文孝經
 
-原序[孔安國]
+提要、原序（太宰純）、原序（孔安國）
 欽定四庫全書　經部六
 古文孝經孔氏傳　孝經類
 提要
@@ -740,7 +740,7 @@ https://raw.githubusercontent.com/kanripo/KR1f0003/4106a4a15bb56c231efb31dca9cfe
 
 漢 · 孔安國
 漢籍リポジトリ KR1f0003 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

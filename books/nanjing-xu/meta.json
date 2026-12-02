@@ -1,0 +1,80 @@
+{
+  "id": "nanjing-xu",
+  "legacyIndex": null,
+  "title": "難經經釋",
+  "aliases": [
+    "难经",
+    "難經",
+    "难经经释"
+  ],
+  "author": "徐大椿",
+  "dynasty": "清",
+  "byline": "清 · 徐大椿",
+  "coverAuthor": "清 · 徐大椿",
+  "section": "子",
+  "category": "医家类",
+  "genre": "子 · 医家类",
+  "layout": "classic",
+  "description": "浙江大學圖書館掃描本；《徐氏醫書八種》，清光緖十八年重刊本（美國國會圖書館藏本）",
+  "excerpt": "《難經》，非經也。以《靈》、《素》之微言奧旨引端未發者，設為問答之語，俾暢厥義也。古人書篇名義，非可苟稱，難者辯論之謂，天下豈有以難名為經者，故",
+  "edition": "浙江大學圖書館掃描本；《徐氏醫書八種》，清光緖十八年重刊本（美國國會圖書館藏本）",
+  "verifiedEdition": "浙江大學圖書館掃描本；《徐氏醫書八種》，清光緖十八年重刊本（美國國會圖書館藏本）",
+  "workId": "work-nanjing",
+  "editionId": "edition-nanjing-xu-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC0-1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "中醫笈成校錄。",
+    "method": "子衿古籍按底本卷篇及段落整理；标记的小字分排为夹注。徐大椿经释按八十一难断篇，明确成对的括注排为小字；原件括号不合的段落保留原貌，待核影印本。",
+    "sourceUrl": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E9%9B%A3%E7%B6%93%E7%B6%93%E9%87%8B/index.html"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "浙江大學圖書館掃描本；《徐氏醫書八種》，清光緖十八年重刊本（美國國會圖書館藏本）",
+      "url": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E9%9B%A3%E7%B6%93%E7%B6%93%E9%87%8B/index.html"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "中醫笈成校錄。",
+      "url": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E9%9B%A3%E7%B6%93%E7%B6%93%E9%87%8B/index.html"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 82,
+  "characters": 28969,
+  "contentSha256": "1bbdb4f9fda52cfd98718b3edf76ef28ca708878cc6027abcca72b8560b8919c",
+  "exports": {
+    "contentSha256": "1bbdb4f9fda52cfd98718b3edf76ef28ca708878cc6027abcca72b8560b8919c",
+    "licence": "CC0-1.0",
+    "credit": "中醫笈成校錄。",
+    "method": "子衿古籍按底本卷篇及段落整理；标记的小字分排为夹注。徐大椿经释按八十一难断篇，明确成对的括注排为小字；原件括号不合的段落保留原貌，待核影印本。",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "txtSha256": "c8c73dc5546ace90da841e70fe67ef3ad550d64c974ebe8749430c96767f2847",
+    "epubSha256": "c55e03c366d95c4ef92de679ee9df1d3298b6534fd552bc38b4a16df95c4e2a2"
+  },
+  "creditPage": "s/291.html",
+  "creditSha256": "ce3e1b7ca7b9f70429715fd84fefc5edcc4fddfd640ced3e38c8dd72d36ce06c"
+}

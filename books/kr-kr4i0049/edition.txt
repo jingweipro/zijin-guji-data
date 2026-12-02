@@ -1,7 +1,7 @@
 作義要訣
 元 · 倪士毅
 漢籍リポジトリ KR4i0049 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -13,10 +13,10 @@ https://raw.githubusercontent.com/kanripo/KR4i0049/e0735d409d7900a294888f5197243
 https://raw.githubusercontent.com/kanripo/KR4i0049/e0735d409d7900a294888f5197243b18a00f6059/KR4i0049_001.txt
 
 目录
-自序
+提要、自序
 作義要訣
 
-自序
+提要、自序
 欽定四庫全書　集部九
 提要
 作義要訣一巻　詩文評類
@@ -100,7 +100,7 @@ https://raw.githubusercontent.com/kanripo/KR4i0049/e0735d409d7900a294888f5197243
 
 元 · 倪士毅
 漢籍リポジトリ KR4i0049 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

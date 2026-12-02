@@ -11,13 +11,13 @@
   "category": "天文算法类",
   "genre": "子 · 天文算法类",
   "layout": "classic",
-  "description": "漢籍リポジトリ KR3f0039 · 文淵閣四庫全書",
+  "description": "漢籍リポジトリ KR3f0039 · 文淵閣四庫全書。本版收录《张邱建算经》的题文、注文和补图说明。卷一所述四图、卷三所述三图未收，请对照影印本。",
   "excerpt": "欽定四庫全書　子部六",
   "edition": "漢籍リポジトリ KR3f0039 · 文淵閣四庫全書",
   "verifiedEdition": "漢籍リポジトリ KR3f0039 · 文淵閣四庫全書",
   "workId": "work-kr3f0039",
   "editionId": "edition-kr-kr3f0039-01",
-  "contentVersion": "1.0.0",
+  "contentVersion": "1.0.1",
   "collationStatus": "B",
   "rights": {
     "status": "public-approved",
@@ -56,21 +56,21 @@
     {
       "kind": "facsimile",
       "status": "not-applicable",
-      "detail": "读本中未附影印。"
+      "detail": "本版收录《张邱建算经》的题文、注文和补图说明。卷一所述四图、卷三所述三图未收，请对照影印本。"
     }
   ],
   "chapterCount": 4,
-  "characters": 22199,
-  "contentSha256": "9d5ffffd826a2cb921d67a3469b34ea1bf4b1f85f7f2e595719dc43e45b7271f",
+  "characters": 22201,
+  "contentSha256": "4feb0120884b5ff67d38fe880c021d94cebd147b1f297ea413f1c1efffd02ac0",
   "exports": {
-    "contentSha256": "9d5ffffd826a2cb921d67a3469b34ea1bf4b1f85f7f2e595719dc43e45b7271f",
+    "contentSha256": "4feb0120884b5ff67d38fe880c021d94cebd147b1f297ea413f1c1efffd02ac0",
     "licence": "CC BY-SA 4.0",
     "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
     "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "txtSha256": "b67a51a5799090fb3addf68fe095ba6d85a448b6730f5affb1ba2cb025932891",
-    "epubSha256": "a7f07962737b10c366296fd08de1ee6cc9c1d071d8f9b3d1e5b39975574525ff"
+    "txtSha256": "7a72acad5099a7f27ef7cc25f168806551c51dff3bc5fea238e57860e9054889",
+    "epubSha256": "4919f90f40a0bc322cbce9d6846c33815b7968a33b878cdf7c6f63bf5522c7cb"
   },
-  "creditPage": "s/129.html",
-  "creditSha256": "6d5bc15f8e44ce5b7f55e7c72e665a00dc45913d9dbd29a62b941bdfadc6772a"
+  "creditPage": "s/318.html",
+  "creditSha256": "024120dda2b19761831d89fe1e4e14e4bf90eedd6482831095e181240c43814c"
 }

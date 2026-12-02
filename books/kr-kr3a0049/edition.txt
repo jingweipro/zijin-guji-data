@@ -1,7 +1,7 @@
 知言
 宋 · 胡宏
 漢籍リポジトリ KR3a0049 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -20,7 +20,7 @@ https://raw.githubusercontent.com/kanripo/KR3a0049/9fd6e2a4a04b8000fcf354c9107ef
 https://raw.githubusercontent.com/kanripo/KR3a0049/9fd6e2a4a04b8000fcf354c9107ef89ba86c5e84/KR3a0049_008.txt
 
 目录
-原序
+提要、原序
 卷一
 卷二
 卷三
@@ -30,7 +30,7 @@ https://raw.githubusercontent.com/kanripo/KR3a0049/9fd6e2a4a04b8000fcf354c9107ef
 附録
 跋
 
-原序
+提要、原序
 欽定四庫全書　子部一
 提要
 知言六卷附録一卷　儒家類
@@ -121,7 +121,7 @@ https://raw.githubusercontent.com/kanripo/KR3a0049/9fd6e2a4a04b8000fcf354c9107ef
 
 宋 · 胡宏
 漢籍リポジトリ KR3a0049 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

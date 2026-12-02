@@ -1,7 +1,7 @@
 北溪字義
 宋 · 陳淳
 漢籍リポジトリ KR3a0065 · 文淵閣四庫全書（漢籍庫編校）
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -14,11 +14,11 @@ https://raw.githubusercontent.com/kanripo/KR3a0065/78bc5cfa4eeb028e5863a62d1a9b6
 https://raw.githubusercontent.com/kanripo/KR3a0065/78bc5cfa4eeb028e5863a62d1a9b6287dfffea8e/KR3a0065_002.txt
 
 目录
-卷首
-卷1
-卷2
+提要
+北溪字義卷上
+北溪字義卷下、嚴陵講義
 
-卷首
+提要
 欽定四庫全書　子部一
 北溪字義　儒家類
 提要
@@ -35,7 +35,7 @@ https://raw.githubusercontent.com/kanripo/KR3a0065/78bc5cfa4eeb028e5863a62d1a9b6
 〔夹注〕臣
 陸　費　墀
 
-卷1
+北溪字義卷上
 欽定四庫全書
 北溪字義卷上
 宋　陳淳　撰
@@ -176,7 +176,7 @@ https://raw.githubusercontent.com/kanripo/KR3a0065/78bc5cfa4eeb028e5863a62d1a9b6
 古人皆如此著力如堯之欽明舜之温恭湯之聖敬日躋文王之緝熈敬止都是如此
 北溪字義卷上
 
-卷2
+北溪字義卷下、嚴陵講義
 欽定四庫全書
 北溪字義卷下
 宋　陳淳　撰
@@ -324,7 +324,7 @@ https://raw.githubusercontent.com/kanripo/KR3a0065/78bc5cfa4eeb028e5863a62d1a9b6
 
 宋 · 陳淳
 漢籍リポジトリ KR3a0065 · 文淵閣四庫全書（漢籍庫編校）
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
