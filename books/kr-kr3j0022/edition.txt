@@ -1,7 +1,7 @@
 本語
 明 · 高拱
 漢籍リポジトリ KR3j0022 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/kanripo/KR3j0022/a7ec6cb30bc22bc837b1c928bfa27
 https://raw.githubusercontent.com/kanripo/KR3j0022/a7ec6cb30bc22bc837b1c928bfa2772fa115fd9c/KR3j0022_006.txt
 
 目录
-自序
+提要、自序
 卷一
 卷二
 卷三
@@ -26,7 +26,7 @@ https://raw.githubusercontent.com/kanripo/KR3j0022/a7ec6cb30bc22bc837b1c928bfa27
 卷五
 卷六
 
-自序
+提要、自序
 欽定四庫全書　子部十
 本語　雜家類一
 〔夹注〕雜學之屬
@@ -1645,7 +1645,7 @@ https://raw.githubusercontent.com/kanripo/KR3j0022/a7ec6cb30bc22bc837b1c928bfa27
 
 明 · 高拱
 漢籍リポジトリ KR3j0022 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

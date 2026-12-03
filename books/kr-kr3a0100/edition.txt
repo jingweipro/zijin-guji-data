@@ -1,7 +1,7 @@
 溫氏母訓
 明 · 溫璜
 漢籍リポジトリ KR3a0100 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -12,9 +12,9 @@ https://raw.githubusercontent.com/kanripo/KR3a0100/add8b78ebbebed5bdc81e0ce73c88
 https://raw.githubusercontent.com/kanripo/KR3a0100/add8b78ebbebed5bdc81e0ce73c88b95185587ff/KR3a0100_000.txt
 
 目录
-跋
+提要、温氏母訓、跋
 
-跋
+提要、温氏母訓、跋
 欽定四庫全書　子部一
 温氏母訓　儒家類
 提要
@@ -200,7 +200,7 @@ https://raw.githubusercontent.com/kanripo/KR3a0100/add8b78ebbebed5bdc81e0ce73c88
 
 明 · 溫璜
 漢籍リポジトリ KR3a0100 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

@@ -1,7 +1,7 @@
 祛疑說
 宋 · 儲泳
 漢籍リポジトリ KR3j0125 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。外字按漢籍リポジトリ字表的原字欄逐碼還原。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -13,9 +13,9 @@ https://raw.githubusercontent.com/kanripo/KR3j0125/a2fa23f81e4216b5b012b711422a2
 https://raw.githubusercontent.com/kanripo/KR-Gaiji/662fd61d3f564e26c62810329aff3b9bae9fff99/charlist.org.txt
 
 目录
-祛疑説
+提要、祛疑説
 
-祛疑説
+提要、祛疑説
 欽定四庫全書　子部十
 祛疑説　雜家類三
 〔夹注〕雜説之屬
@@ -158,7 +158,7 @@ https://raw.githubusercontent.com/kanripo/KR-Gaiji/662fd61d3f564e26c62810329aff3
 
 宋 · 儲泳
 漢籍リポジトリ KR3j0125 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。外字按漢籍リポジトリ字表的原字欄逐碼還原。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

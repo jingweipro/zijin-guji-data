@@ -1,7 +1,7 @@
 邇言
 宋 · 劉炎
 漢籍リポジトリ KR3a0055 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/kanripo/KR3a0055/6ce741a851e72308fedbcf2161cce
 https://raw.githubusercontent.com/kanripo/KR3a0055/6ce741a851e72308fedbcf2161ccefa2a3090a95/KR3a0055_013.txt
 
 目录
-自序
+提要、原序、自序
 卷一
 卷二
 卷三
@@ -40,7 +40,7 @@ https://raw.githubusercontent.com/kanripo/KR3a0055/6ce741a851e72308fedbcf2161cce
 卷十二
 後序
 
-自序
+提要、原序、自序
 欽定四庫全書　子部一
 邇言　儒家類
 提要
@@ -193,7 +193,7 @@ https://raw.githubusercontent.com/kanripo/KR3a0055/6ce741a851e72308fedbcf2161cce
 
 宋 · 劉炎
 漢籍リポジトリ KR3a0055 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

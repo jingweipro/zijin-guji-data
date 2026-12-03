@@ -1,7 +1,7 @@
 錢塘先賢傳贊
 宋 · 袁韶
 漢籍リポジトリ KR2g0026 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -13,10 +13,10 @@ https://raw.githubusercontent.com/kanripo/KR2g0026/cdf8d49eb37a00712ba3f856c6fd1
 https://raw.githubusercontent.com/kanripo/KR2g0026/cdf8d49eb37a00712ba3f856c6fd13a10b77a83d/KR2g0026_001.txt
 
 目录
-序
+提要、序
 錢塘先賢傳贊
 
-序
+提要、序
 欽定四庫全書　史部七
 錢塘先賢𫝊贊　𫝊記類三
 〔夹注〕總録之屬
@@ -192,7 +192,7 @@ https://raw.githubusercontent.com/kanripo/KR2g0026/cdf8d49eb37a00712ba3f856c6fd1
 
 宋 · 袁韶
 漢籍リポジトリ KR2g0026 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

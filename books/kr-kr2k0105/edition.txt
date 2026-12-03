@@ -1,7 +1,7 @@
 荊楚歲時記
 梁 · 宗懍
 漢籍リポジトリ KR2k0105 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -12,9 +12,9 @@ https://raw.githubusercontent.com/kanripo/KR2k0105/db594bbf71654611fd4a82f237599
 https://raw.githubusercontent.com/kanripo/KR2k0105/db594bbf71654611fd4a82f237599ee6a0247f6f/KR2k0105_000.txt
 
 目录
-荆楚嵗時記
+提要、荆楚嵗時記
 
-荆楚嵗時記
+提要、荆楚嵗時記
 欽定四庫全書　史部十一
 荆楚嵗時記　地理類八
 〔夹注〕雜記之屬
@@ -407,7 +407,7 @@ https://raw.githubusercontent.com/kanripo/KR2k0105/db594bbf71654611fd4a82f237599
 
 梁 · 宗懍
 漢籍リポジトリ KR2k0105 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

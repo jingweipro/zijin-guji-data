@@ -1,0 +1,78 @@
+{
+  "id": "neiwai-shang-bianhuo-lun",
+  "legacyIndex": null,
+  "title": "內外傷辨惑論",
+  "aliases": [
+    "内外伤辨惑论"
+  ],
+  "author": "李杲",
+  "dynasty": "金元",
+  "byline": "金元 · 李杲",
+  "coverAuthor": "金元 · 李杲",
+  "section": "子",
+  "category": "医家类",
+  "genre": "子 · 医家类",
+  "layout": "classic",
+  "description": "明萬曆癸未（十一年，1583年）金陵周氏仁壽堂刊本（國家圖書館掃描本）",
+  "excerpt": "僕幼自受《難》、《素》於易水張元素先生，講誦既久，稍有所得；中年以來，更事頗多，諸所診治，坦然不惑，曾撰《內外傷辨惑論》一篇，以證世人用藥之誤。",
+  "edition": "明萬曆癸未（十一年，1583年）金陵周氏仁壽堂刊本（國家圖書館掃描本）",
+  "verifiedEdition": "明萬曆癸未（十一年，1583年）金陵周氏仁壽堂刊本（國家圖書館掃描本）",
+  "workId": "work-kr3e0052",
+  "editionId": "edition-neiwai-shang-bianhuo-lun-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC0-1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "中醫笈成校錄。",
+    "method": "子衿古籍按底本卷篇及段落整理；标记的小字分排为夹注。",
+    "sourceUrl": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E5%85%A7%E5%A4%96%E5%82%B7%E8%BE%A8%E6%83%91%E8%AB%96/index.html"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "明萬曆癸未（十一年，1583年）金陵周氏仁壽堂刊本（國家圖書館掃描本）",
+      "url": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E5%85%A7%E5%A4%96%E5%82%B7%E8%BE%A8%E6%83%91%E8%AB%96/index.html"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "中醫笈成校錄。",
+      "url": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E5%85%A7%E5%A4%96%E5%82%B7%E8%BE%A8%E6%83%91%E8%AB%96/index.html"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 72,
+  "characters": 19069,
+  "contentSha256": "4989de87ef984f8c4fa316a1b2eba2c0883309cba0aa84d4d1d2dcb4879a27e4",
+  "exports": {
+    "contentSha256": "4989de87ef984f8c4fa316a1b2eba2c0883309cba0aa84d4d1d2dcb4879a27e4",
+    "licence": "CC0-1.0",
+    "credit": "中醫笈成校錄。",
+    "method": "子衿古籍按底本卷篇及段落整理；标记的小字分排为夹注。",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "txtSha256": "415f8f209359147df1058fc14ff017e72054a93a6f4253b5dbb56578c5025860",
+    "epubSha256": "37b132861d801b3ed5f1ae4f570e8cdc968ce5bc027015f3f4993b367546937a"
+  },
+  "creditPage": "s/292.html",
+  "creditSha256": "29a8db807833238e374b51312ef0b7cd29fb1a50b9bb621970f347c45ff63483"
+}

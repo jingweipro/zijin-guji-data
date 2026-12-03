@@ -1,7 +1,7 @@
 四六談麈
 宋 · 謝伋
 漢籍リポジトリ KR4i0027 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -13,10 +13,10 @@ https://raw.githubusercontent.com/kanripo/KR4i0027/0f27ee858556b740d7d7b119daf61
 https://raw.githubusercontent.com/kanripo/KR4i0027/0f27ee858556b740d7d7b119daf61367a04fc0ce/KR4i0027_001.txt
 
 目录
-原序
+提要、原序
 四六談麈
 
-原序
+提要、原序
 欽定四庫全書　集部九
 四六談麈　詩文評類
 提要
@@ -195,7 +195,7 @@ https://raw.githubusercontent.com/kanripo/KR4i0027/0f27ee858556b740d7d7b119daf61
 
 宋 · 謝伋
 漢籍リポジトリ KR4i0027 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

@@ -1,0 +1,78 @@
+{
+  "id": "wenre-lun",
+  "legacyIndex": null,
+  "title": "溫熱論",
+  "aliases": [
+    "温热论"
+  ],
+  "author": "葉桂口述，門人顧景文等錄",
+  "dynasty": "清",
+  "byline": "清 · 葉桂口述，門人顧景文等錄",
+  "coverAuthor": "清 · 葉桂口述，門人顧景文等錄",
+  "section": "子",
+  "category": "医家类",
+  "genre": "子 · 医家类",
+  "layout": "classic",
+  "description": "節錄自《溫熱經緯》〈葉香巖外感溫熱篇〉（北京大學圖書館掃描本）。亦參《周氏醫學叢書》〈溫熱論〉。",
+  "excerpt": "溫邪上受，首先犯肺，逆傳心包。肺主氣屬衛，心主血屬營，辨營衛氣血雖與傷寒同，若論治法則與傷寒大異也。",
+  "edition": "節錄自《溫熱經緯》〈葉香巖外感溫熱篇〉（北京大學圖書館掃描本）。亦參《周氏醫學叢書》〈溫熱論〉。",
+  "verifiedEdition": "節錄自《溫熱經緯》〈葉香巖外感溫熱篇〉（北京大學圖書館掃描本）。亦參《周氏醫學叢書》〈溫熱論〉。",
+  "workId": "work-wenre-lun",
+  "editionId": "edition-wenre-lun-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC0-1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "中醫笈成校錄。",
+    "method": "子衿古籍按底本卷篇及段落整理；标记的小字分排为夹注。",
+    "sourceUrl": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E6%BA%AB%E7%86%B1%E8%AB%96/index.html"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "節錄自《溫熱經緯》〈葉香巖外感溫熱篇〉（北京大學圖書館掃描本）。亦參《周氏醫學叢書》〈溫熱論〉。",
+      "url": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E6%BA%AB%E7%86%B1%E8%AB%96/index.html"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "中醫笈成校錄。",
+      "url": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E6%BA%AB%E7%86%B1%E8%AB%96/index.html"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 1,
+  "characters": 3726,
+  "contentSha256": "e08c62cc96a2fb51047b6264078fc58a6ce94df036b3c8c9f231dd37ce7d8372",
+  "exports": {
+    "contentSha256": "e08c62cc96a2fb51047b6264078fc58a6ce94df036b3c8c9f231dd37ce7d8372",
+    "licence": "CC0-1.0",
+    "credit": "中醫笈成校錄。",
+    "method": "子衿古籍按底本卷篇及段落整理；标记的小字分排为夹注。",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "txtSha256": "70f3ef49d16b43f14b3ca1532ddfb585eec39c267db10d69860f94bd214cc106",
+    "epubSha256": "91fb381022394e3a3fe8a64f6a9e034e28a970be349ea473a61263a09583077d"
+  },
+  "creditPage": "s/298.html",
+  "creditSha256": "1100736c10838df32b5e190c4db116349f6f42de7ebb03c34ffb67bf238868b5"
+}

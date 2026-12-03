@@ -1,0 +1,78 @@
+{
+  "id": "wenxin-diaolong",
+  "legacyIndex": null,
+  "title": "文心雕龍",
+  "aliases": [
+    "文心雕龙"
+  ],
+  "author": "劉勰",
+  "dynasty": "南朝梁",
+  "byline": "南朝梁 · 劉勰",
+  "coverAuthor": "南朝梁 · 劉勰",
+  "section": "集",
+  "category": "诗文评类",
+  "genre": "集 · 诗文评类",
+  "layout": "classic",
+  "description": "十卷五十篇，中文維基文庫分篇錄文",
+  "excerpt": "原道第一",
+  "edition": "十卷五十篇，中文維基文庫分篇錄文",
+  "verifiedEdition": "十卷五十篇，中文維基文庫分篇錄文",
+  "workId": "work-ref-024",
+  "editionId": "edition-wenxin-diaolong-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "劉勰；中文維基文庫貢獻者錄校。",
+    "method": "據逐頁固定修訂重排，保留標記古注，去除導覽及已辨認的現代網頁參考註。",
+    "sourceUrl": "https://zh.wikisource.org/w/index.php?action=raw&oldid=7912876"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "十卷五十篇，中文維基文庫分篇錄文",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=7912876"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "劉勰；中文維基文庫貢獻者錄校。",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=7912876"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 50,
+  "characters": 38719,
+  "contentSha256": "2c5a7e7025ff05c3f8dcbb70d664055bc7e6aab1c71db551297825217f0da630",
+  "exports": {
+    "contentSha256": "2c5a7e7025ff05c3f8dcbb70d664055bc7e6aab1c71db551297825217f0da630",
+    "licence": "CC BY-SA 4.0",
+    "credit": "劉勰；中文維基文庫貢獻者錄校。",
+    "method": "據逐頁固定修訂重排，保留標記古注，去除導覽及已辨認的現代網頁參考註。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "b5636edd72d4c0c6e088ccc6d255cc6c5bd138bfef60ec8cebb7871b135ca377",
+    "epubSha256": "c93e88c682b2807237bb66d2b1a8c8df679122d7bf2d23901f279514ed1c5e26"
+  },
+  "creditPage": "s/299.html",
+  "creditSha256": "33977741fb2b5245dbe391fe35dd40e03f7acbf0685ee5ff80132bcb021974fd"
+}

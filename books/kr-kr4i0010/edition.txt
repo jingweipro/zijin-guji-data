@@ -1,7 +1,7 @@
 臨漢隱居詩話
 宋 · 魏泰
 漢籍リポジトリ KR4i0010 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -12,9 +12,9 @@ https://raw.githubusercontent.com/kanripo/KR4i0010/47d382133f489b6018d2a76c63e7e
 https://raw.githubusercontent.com/kanripo/KR4i0010/47d382133f489b6018d2a76c63e7ef2f30dbef4e/KR4i0010_000.txt
 
 目录
-臨漢隠居詩話
+提要、臨漢隠居詩話
 
-臨漢隠居詩話
+提要、臨漢隠居詩話
 欽定四庫全書　集部九
 臨漢隱居詩話　詩文評類
 提要
@@ -183,7 +183,7 @@ https://raw.githubusercontent.com/kanripo/KR4i0010/47d382133f489b6018d2a76c63e7e
 
 宋 · 魏泰
 漢籍リポジトリ KR4i0010 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

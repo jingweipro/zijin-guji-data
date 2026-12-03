@@ -1,0 +1,76 @@
+{
+  "id": "zhubing-yuanhou-lun",
+  "legacyIndex": null,
+  "title": "諸病源候論",
+  "aliases": [],
+  "author": "巢元方等",
+  "dynasty": "隋",
+  "byline": "隋 · 巢元方等",
+  "coverAuthor": "隋 · 巢元方等",
+  "section": "子",
+  "category": "医家类",
+  "genre": "子 · 医家类",
+  "layout": "classic",
+  "description": "中文維基文庫據《周氏醫學叢書》錄文，序及五十卷；原頁標記未校訂",
+  "excerpt": "臣闻人之生也，陶六气之和，而过则为诊；医之作也，求百病之本，而善则能全。若乃分三部九候之殊，别五声五色之变，揆盈虚于表里，审躁静于性韵，达其消息",
+  "edition": "中文維基文庫據《周氏醫學叢書》錄文，序及五十卷；原頁標記未校訂",
+  "verifiedEdition": "中文維基文庫據《周氏醫學叢書》錄文，序及五十卷；原頁標記未校訂",
+  "workId": "work-zhubing-yuanhou-lun",
+  "editionId": "edition-zhubing-yuanhou-lun-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "巢元方等；中文維基文庫貢獻者錄校。",
+    "method": "據逐頁固定修訂重排，保留標記古注，去除導覽及已辨認的現代網頁參考註。",
+    "sourceUrl": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2490520"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "中文維基文庫據《周氏醫學叢書》錄文，序及五十卷；原頁標記未校訂",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2490520"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "巢元方等；中文維基文庫貢獻者錄校。",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2490520"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 51,
+  "characters": 177442,
+  "contentSha256": "d71d4892c942df798ff6790bbb66b6c9df44729c2a8a872b75a3158b99cdb34c",
+  "exports": {
+    "contentSha256": "d71d4892c942df798ff6790bbb66b6c9df44729c2a8a872b75a3158b99cdb34c",
+    "licence": "CC BY-SA 4.0",
+    "credit": "巢元方等；中文維基文庫貢獻者錄校。",
+    "method": "據逐頁固定修訂重排，保留標記古注，去除導覽及已辨認的現代網頁參考註。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "f1b7f887e8f67da038fdc0ff89a843fa295fd1f78e267b5aedfaf365fd68c57a",
+    "epubSha256": "3ee90be45e8355399a7317388ba498727b29db773da1a69d951209f11a92ec2f"
+  },
+  "creditPage": "s/300.html",
+  "creditSha256": "1c382dcc4632d8dcc5d78d1aca77e10d207f74533ddb0bd98b5b9f149a641125"
+}

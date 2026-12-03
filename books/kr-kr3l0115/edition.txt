@@ -1,7 +1,7 @@
 江淮異人錄
 宋 · 吳淑
 漢籍リポジトリ KR3l0115 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -14,11 +14,11 @@ https://raw.githubusercontent.com/kanripo/KR3l0115/7f048081ec45d75c749bb3f1fc09c
 https://raw.githubusercontent.com/kanripo/KR3l0115/7f048081ec45d75c749bb3f1fc09cbc701fc75e4/KR3l0115_002.txt
 
 目录
-目録
+提要、目録
 卷上
 卷下
 
-目録
+提要、目録
 欽定四庫全書　子部十二
 提要
 江淮異人錄二卷　小説家𩔖二
@@ -138,7 +138,7 @@ https://raw.githubusercontent.com/kanripo/KR3l0115/7f048081ec45d75c749bb3f1fc09c
 
 宋 · 吳淑
 漢籍リポジトリ KR3l0115 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

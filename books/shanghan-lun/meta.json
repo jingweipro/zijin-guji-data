@@ -1,0 +1,76 @@
+{
+  "id": "shanghan-lun",
+  "legacyIndex": null,
+  "title": "傷寒論",
+  "aliases": [],
+  "author": "張仲景，晉王叔和編次，宋林億等校",
+  "dynasty": "東漢",
+  "byline": "東漢 · 張仲景，晉王叔和編次，宋林億等校",
+  "coverAuthor": "東漢 · 張仲景，晉王叔和編次，宋林億等校",
+  "section": "子",
+  "category": "医家类",
+  "genre": "子 · 医家类",
+  "layout": "classic",
+  "description": "明趙開美校刻宋本文庫錄文，二序十卷二十二篇，原頁標記部分未校訂",
+  "excerpt": "晉　王叔和編次　宋　林億校正",
+  "edition": "明趙開美校刻宋本文庫錄文，二序十卷二十二篇，原頁標記部分未校訂",
+  "verifiedEdition": "明趙開美校刻宋本文庫錄文，二序十卷二十二篇，原頁標記部分未校訂",
+  "workId": "work-shanghan-lun",
+  "editionId": "edition-shanghan-lun-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "張仲景，晉王叔和編次，宋林億等校；中文維基文庫貢獻者錄校。",
+    "method": "據逐頁固定修訂重排，保留標記古注，去除導覽及已辨認的現代網頁參考註。",
+    "sourceUrl": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2607901"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "明趙開美校刻宋本文庫錄文，二序十卷二十二篇，原頁標記部分未校訂",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2607901"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "張仲景，晉王叔和編次，宋林億等校；中文維基文庫貢獻者錄校。",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2607901"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 12,
+  "characters": 33535,
+  "contentSha256": "6c8411fa2a82eb8d4a479d51e095518765cf9a9cf21a853ea4dff653a299439b",
+  "exports": {
+    "contentSha256": "6c8411fa2a82eb8d4a479d51e095518765cf9a9cf21a853ea4dff653a299439b",
+    "licence": "CC BY-SA 4.0",
+    "credit": "張仲景，晉王叔和編次，宋林億等校；中文維基文庫貢獻者錄校。",
+    "method": "據逐頁固定修訂重排，保留標記古注，去除導覽及已辨認的現代網頁參考註。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "5564c51a6e0c091955bc79b50b764a1ac33b5b69d7e5c528428129706b6a438e",
+    "epubSha256": "7c8764976a1cdd1f8f44c3e3c1fe52755936bf44c1844d6f518effd794170cfa"
+  },
+  "creditPage": "s/294.html",
+  "creditSha256": "0397ca9cbfdd10f758709ab8fe55d0ea4f472bf4d86170a1cd3d99718321a94b"
+}

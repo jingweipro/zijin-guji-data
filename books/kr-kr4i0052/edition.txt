@@ -1,7 +1,7 @@
 頤山詩話
 明 · 安磐
 漢籍リポジトリ KR4i0052 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -13,10 +13,10 @@ https://raw.githubusercontent.com/kanripo/KR4i0052/f16e9d47a02e5008c30f1157fb334
 https://raw.githubusercontent.com/kanripo/KR4i0052/f16e9d47a02e5008c30f1157fb3347dfc1396cf9/KR4i0052_001.txt
 
 目录
-原序
+提要、原序
 頤山詩話
 
-原序
+提要、原序
 欽定四庫全書　集部九
 頤山詩話　詩文評類
 提要
@@ -56,7 +56,7 @@ https://raw.githubusercontent.com/kanripo/KR4i0052/f16e9d47a02e5008c30f1157fb334
 
 明 · 安磐
 漢籍リポジトリ KR4i0052 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

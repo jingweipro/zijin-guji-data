@@ -1,7 +1,7 @@
 隨手雜錄
 宋 · 王鞏
 漢籍リポジトリ KR3l0044 · 文淵閣四庫全書（漢籍庫編校）
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -12,9 +12,9 @@ https://raw.githubusercontent.com/kanripo/KR3l0044/8883a67a83bf1089d5481c7f98ebd
 https://raw.githubusercontent.com/kanripo/KR3l0044/8883a67a83bf1089d5481c7f98ebd0798b010884/KR3l0044_000.txt
 
 目录
-卷首
+隨手雜録
 
-卷首
+隨手雜録
 欽定四庫全書
 隨手雜録
 宋　王鞏　撰
@@ -59,7 +59,7 @@ https://raw.githubusercontent.com/kanripo/KR3l0044/8883a67a83bf1089d5481c7f98ebd
 
 宋 · 王鞏
 漢籍リポジトリ KR3l0044 · 文淵閣四庫全書（漢籍庫編校）
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

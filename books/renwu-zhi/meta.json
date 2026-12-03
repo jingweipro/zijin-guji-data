@@ -1,0 +1,76 @@
+{
+  "id": "renwu-zhi",
+  "legacyIndex": null,
+  "title": "人物志",
+  "aliases": [],
+  "author": "劉劭",
+  "dynasty": "曹魏",
+  "byline": "曹魏 · 劉劭",
+  "coverAuthor": "曹魏 · 劉劭",
+  "section": "子",
+  "category": "杂家类",
+  "genre": "子 · 杂家类",
+  "layout": "classic",
+  "description": "劉劭自序及十二篇，照錄有標明的古注",
+  "excerpt": "夫聖賢之所美，莫美乎聰明；",
+  "edition": "劉劭自序及十二篇，照錄有標明的古注",
+  "verifiedEdition": "劉劭自序及十二篇，照錄有標明的古注",
+  "workId": "work-ref-028",
+  "editionId": "edition-renwu-zhi-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "劉劭；中文維基文庫貢獻者錄校。",
+    "method": "據逐頁固定修訂重排，保留標記古注，去除導覽及已辨認的現代網頁參考註。",
+    "sourceUrl": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2264057"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "劉劭自序及十二篇，照錄有標明的古注",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2264057"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "劉劭；中文維基文庫貢獻者錄校。",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=2264057"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 13,
+  "characters": 12647,
+  "contentSha256": "2319b947d7aa9311b7c1c352bcf9f6b33038bfb6044eaa603d294b0e9c0d036e",
+  "exports": {
+    "contentSha256": "2319b947d7aa9311b7c1c352bcf9f6b33038bfb6044eaa603d294b0e9c0d036e",
+    "licence": "CC BY-SA 4.0",
+    "credit": "劉劭；中文維基文庫貢獻者錄校。",
+    "method": "據逐頁固定修訂重排，保留標記古注，去除導覽及已辨認的現代網頁參考註。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "3a15b3db1286d3330747c7186132994d5fae5800dc66630ca6350e2c5a42adbd",
+    "epubSha256": "83b019253b3e84f4386023faadf7b14cc76596f76ea9fb8cc84529436af6c153"
+  },
+  "creditPage": "s/293.html",
+  "creditSha256": "7fda087c73913a4beda61e831ce5aba9b325046191cfaddf1e7cf5e931086121"
+}

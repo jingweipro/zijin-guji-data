@@ -1,7 +1,7 @@
 樂郊私語
 元 · 姚桐壽
 漢籍リポジトリ KR3l0083 · 文淵閣四庫全書（漢籍庫編校）
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -12,9 +12,9 @@ https://raw.githubusercontent.com/kanripo/KR3l0083/8b6b2ae620c285c587cde2859ed6d
 https://raw.githubusercontent.com/kanripo/KR3l0083/8b6b2ae620c285c587cde2859ed6dbddab25de49/KR3l0083_000.txt
 
 目录
-卷首
+樂郊私語
 
-卷首
+樂郊私語
 欽定四庫全書
 樂郊私語
 元　姚桐壽　撰
@@ -52,7 +52,7 @@ https://raw.githubusercontent.com/kanripo/KR3l0083/8b6b2ae620c285c587cde2859ed6d
 
 元 · 姚桐壽
 漢籍リポジトリ KR3l0083 · 文淵閣四庫全書（漢籍庫編校）
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

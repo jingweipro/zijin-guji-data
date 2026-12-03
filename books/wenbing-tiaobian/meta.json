@@ -1,0 +1,78 @@
+{
+  "id": "wenbing-tiaobian",
+  "legacyIndex": null,
+  "title": "溫病條辨",
+  "aliases": [
+    "温病条辨"
+  ],
+  "author": "吳瑭",
+  "dynasty": "清",
+  "byline": "清 · 吳瑭",
+  "coverAuthor": "清 · 吳瑭",
+  "section": "子",
+  "category": "医家类",
+  "genre": "子 · 医家类",
+  "layout": "classic",
+  "description": "粤東惠濟倉重刊本（香港中文大學圖書館掃描本、美國國會圖書館藏本）",
+  "excerpt": "夫立德立功立言，聖賢事也，",
+  "edition": "粤東惠濟倉重刊本（香港中文大學圖書館掃描本、美國國會圖書館藏本）",
+  "verifiedEdition": "粤東惠濟倉重刊本（香港中文大學圖書館掃描本、美國國會圖書館藏本）",
+  "workId": "work-wenbing-tiaobian",
+  "editionId": "edition-wenbing-tiaobian-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC0-1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "中醫笈成校錄。",
+    "method": "子衿古籍按底本卷篇及段落整理；标记的小字分排为夹注。",
+    "sourceUrl": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E6%BA%AB%E7%97%85%E6%A2%9D%E8%BE%A8/index.html"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "粤東惠濟倉重刊本（香港中文大學圖書館掃描本、美國國會圖書館藏本）",
+      "url": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E6%BA%AB%E7%97%85%E6%A2%9D%E8%BE%A8/index.html"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "中醫笈成校錄。",
+      "url": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E6%BA%AB%E7%97%85%E6%A2%9D%E8%BE%A8/index.html"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 87,
+  "characters": 96766,
+  "contentSha256": "d247a2a66112d6d0b6e35b940c43ecdaeb94f4d740c0a2788b7de922f6681f46",
+  "exports": {
+    "contentSha256": "d247a2a66112d6d0b6e35b940c43ecdaeb94f4d740c0a2788b7de922f6681f46",
+    "licence": "CC0-1.0",
+    "credit": "中醫笈成校錄。",
+    "method": "子衿古籍按底本卷篇及段落整理；标记的小字分排为夹注。",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "txtSha256": "4f9ec6ad5d11bd0e198771a19c11090fb059e16394d701571a15f623e92b38b0",
+    "epubSha256": "b2af67d614ef95f33ce8889595339395f1ef39a58a2063c069f775ffce0ba2c0"
+  },
+  "creditPage": "s/297.html",
+  "creditSha256": "06834faf5446f6fefc3c820c334f1c9d62bce8fceea24a1b4c6cbb0358122441"
+}

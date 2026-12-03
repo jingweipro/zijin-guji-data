@@ -17,7 +17,7 @@
   "verifiedEdition": "漢籍リポジトリ KR4c0025 · 四部叢刊",
   "workId": "work-kr4c0025",
   "editionId": "edition-kr-kr4c0025-01",
-  "contentVersion": "1.0.0",
+  "contentVersion": "1.0.1",
   "collationStatus": "B",
   "rights": {
     "status": "public-approved",
@@ -60,17 +60,17 @@
     }
   ],
   "chapterCount": 5,
-  "characters": 15807,
-  "contentSha256": "a15c48775d9fc41607525b66e33440f37a364b535b7329a9a8def122eeeea71e",
+  "characters": 15810,
+  "contentSha256": "0c031d41694ce25458aefddee15377fd4801c27cf3258f3ab10addbca5437109",
   "exports": {
-    "contentSha256": "a15c48775d9fc41607525b66e33440f37a364b535b7329a9a8def122eeeea71e",
+    "contentSha256": "0c031d41694ce25458aefddee15377fd4801c27cf3258f3ab10addbca5437109",
     "licence": "CC BY-SA 4.0",
     "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
     "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "txtSha256": "17596b021b383b3b4867fcc0b0a4593185e18091667b43a61251096c7b41e2c3",
-    "epubSha256": "c69d76c7b516099d4b65c6fa1db93ae5025582d006fe6d6ecd098da9d1232848"
+    "txtSha256": "5e47b06db33d5ab651613dbe003e9aae7c3c570a7e3eb086bd11cb1f8d6e992c",
+    "epubSha256": "6c8bc9ae773ed6d16dd389af00077a7672da0431db121da45c1448c7d35520ad"
   },
-  "creditPage": "s/76.html",
-  "creditSha256": "6d66ae303fdc8e90e334508aba7ca18305c75d6ea061d47f1672f71ab40c4c65"
+  "creditPage": "s/311.html",
+  "creditSha256": "692ab5d2764786d463581b230b46dc3fcfbcaed505ccfac7e8930f051bbbf2ee"
 }

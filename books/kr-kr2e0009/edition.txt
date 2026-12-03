@@ -1,7 +1,7 @@
 五代史闕文
 宋 · 王禹偁
 漢籍リポジトリ KR2e0009 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -13,10 +13,10 @@ https://raw.githubusercontent.com/kanripo/KR2e0009/e75224095aeb2dcd414dab177909e
 https://raw.githubusercontent.com/kanripo/KR2e0009/e75224095aeb2dcd414dab177909e1d24a4ac54f/KR2e0009_001.txt
 
 目录
-原序
+提要、序、原序
 五代史闕文
 
-原序
+提要、序、原序
 欽定四庫全書　史部五
 五代史闕文　雜史𩔖
 提要
@@ -138,7 +138,7 @@ https://raw.githubusercontent.com/kanripo/KR2e0009/e75224095aeb2dcd414dab177909e
 
 宋 · 王禹偁
 漢籍リポジトリ KR2e0009 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

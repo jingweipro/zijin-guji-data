@@ -1,7 +1,7 @@
 寶章待訪錄
 宋 · 米芾
 漢籍リポジトリ KR3h0023 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -12,9 +12,9 @@ https://raw.githubusercontent.com/kanripo/KR3h0023/5ad39082a131b05a3a69298c3172d
 https://raw.githubusercontent.com/kanripo/KR3h0023/5ad39082a131b05a3a69298c3172d0c14a0b3474/KR3h0023_000.txt
 
 目录
-寳章待訪録
+提要、寳章待訪録
 
-寳章待訪録
+提要、寳章待訪録
 欽定四庫全書　子部八
 提要
 寶章待訪録　藝術類一
@@ -275,7 +275,7 @@ https://raw.githubusercontent.com/kanripo/KR3h0023/5ad39082a131b05a3a69298c3172d
 
 宋 · 米芾
 漢籍リポジトリ KR3h0023 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

@@ -1,7 +1,7 @@
 嵗華紀麗譜
 元 · 費著
 漢籍リポジトリ KR2k0121 · 文淵閣四庫全書（漢籍庫編校）
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -12,9 +12,9 @@ https://raw.githubusercontent.com/kanripo/KR2k0121/d5f5e7cbcbc0c01436484804a0d0a
 https://raw.githubusercontent.com/kanripo/KR2k0121/d5f5e7cbcbc0c01436484804a0d0a3f5bc362d68/KR2k0121_000.txt
 
 目录
-卷首
+提要、嵗華紀麗譜、牋紙譜、蜀錦譜
 
-卷首
+提要、嵗華紀麗譜、牋紙譜、蜀錦譜
 欽定四庫全書　史部十一
 歲華紀麗譜　地理類八
 〔夹注〕雜記之屬
@@ -119,7 +119,7 @@ https://raw.githubusercontent.com/kanripo/KR2k0121/d5f5e7cbcbc0c01436484804a0d0a
 
 元 · 費著
 漢籍リポジトリ KR2k0121 · 文淵閣四庫全書（漢籍庫編校）
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

@@ -1,7 +1,7 @@
 竹坡詞
 宋 · 周紫芝
 漢籍リポジトリ KR4j0028 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -16,13 +16,13 @@ https://raw.githubusercontent.com/kanripo/KR4j0028/25c7623d944049081637ed0225be1
 https://raw.githubusercontent.com/kanripo/KR4j0028/25c7623d944049081637ed0225be19bae09b780f/KR4j0028_004.txt
 
 目录
-原序
+提要、原序
 卷一
 卷二
 卷三
 原跋
 
-原序
+提要、原序
 欽定四庫全書　集部十
 竹坡詞　詞曲類一
 〔夹注〕詞集之屬
@@ -419,7 +419,7 @@ https://raw.githubusercontent.com/kanripo/KR4j0028/25c7623d944049081637ed0225be1
 
 宋 · 周紫芝
 漢籍リポジトリ KR4j0028 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

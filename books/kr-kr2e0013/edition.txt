@@ -1,7 +1,7 @@
 燕翼詒謀錄
 宋 · 王栐
 漢籍リポジトリ KR2e0013 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -17,14 +17,14 @@ https://raw.githubusercontent.com/kanripo/KR2e0013/6551dfa3b6149c6ac2bede5d754ed
 https://raw.githubusercontent.com/kanripo/KR2e0013/6551dfa3b6149c6ac2bede5d754edda860025aa5/KR2e0013_005.txt
 
 目录
-序
+提要、序
 卷一
 卷二
 卷三
 卷四
 卷五
 
-序
+提要、序
 欽定四庫全書　史部五
 燕翼詒謀録　雜史類
 提要
@@ -113,7 +113,7 @@ https://raw.githubusercontent.com/kanripo/KR2e0013/6551dfa3b6149c6ac2bede5d754ed
 
 宋 · 王栐
 漢籍リポジトリ KR2e0013 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/

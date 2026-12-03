@@ -1,0 +1,78 @@
+{
+  "id": "hanshi-waizhuan",
+  "legacyIndex": null,
+  "title": "韓詩外傳",
+  "aliases": [
+    "韩诗外传"
+  ],
+  "author": "韓嬰",
+  "dynasty": "漢",
+  "byline": "漢 · 韓嬰",
+  "coverAuthor": "漢 · 韓嬰",
+  "section": "经",
+  "category": "诗类",
+  "genre": "经 · 诗类",
+  "layout": "classic",
+  "description": "十卷，中文維基文庫分卷錄文",
+  "excerpt": "曾子仕於莒，得粟三秉。方是之時，曾子重其祿而輕其身。親沒之後，齊迎以相，楚迎以令尹，晉迎以上卿。方是之時，曾子重其身而輕其祿。懷其寶而迷其國者，",
+  "edition": "十卷，中文維基文庫分卷錄文",
+  "verifiedEdition": "十卷，中文維基文庫分卷錄文",
+  "workId": "work-ref-102",
+  "editionId": "edition-hanshi-waizhuan-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "韓嬰；中文維基文庫貢獻者錄校。",
+    "method": "據逐頁固定修訂重排，保留標記古注，去除導覽及已辨認的現代網頁參考註。",
+    "sourceUrl": "https://zh.wikisource.org/w/index.php?action=raw&oldid=1740160"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "十卷，中文維基文庫分卷錄文",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=1740160"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "韓嬰；中文維基文庫貢獻者錄校。",
+      "url": "https://zh.wikisource.org/w/index.php?action=raw&oldid=1740160"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "chapterCount": 10,
+  "characters": 50705,
+  "contentSha256": "a240c1a424169260c6d8a9b5820e37e1e07de324f0daccd03a97a5e6dc2e93d9",
+  "exports": {
+    "contentSha256": "a240c1a424169260c6d8a9b5820e37e1e07de324f0daccd03a97a5e6dc2e93d9",
+    "licence": "CC BY-SA 4.0",
+    "credit": "韓嬰；中文維基文庫貢獻者錄校。",
+    "method": "據逐頁固定修訂重排，保留標記古注，去除導覽及已辨認的現代網頁參考註。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "txtSha256": "6f2a5bc3037cb395634ed6fba05583d6cc9ed9652124faca01cb273fea150400",
+    "epubSha256": "d64371c6fb225f225e7f26402e764d0d63c19078d633e1fe8cbbb6e2b76b101e"
+  },
+  "creditPage": "s/288.html",
+  "creditSha256": "6101f89082809665d5689fd5b360bb28ee263c28850a424f952e7c1ab89856d7"
+}

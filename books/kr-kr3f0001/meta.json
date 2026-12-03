@@ -11,13 +11,13 @@
   "category": "天文算法类",
   "genre": "子 · 天文算法类",
   "layout": "classic",
-  "description": "漢籍リポジトリ KR3f0001 · 四部叢刊",
+  "description": "漢籍リポジトリ KR3f0001 · 四部叢刊。本版收录《周髀算经》文字及图注，未收勾股方圆图、七衡图等原图。阅读图解时请对照影印本。",
   "excerpt": "周髀算經序　積學齋徐乃昌臧書周髀算經二卷古葢天之學也以勾股之法度天地之高厚推日月之運行而得其度數其書出於商周之間自周公受之於商高周人志之謂之周髀",
   "edition": "漢籍リポジトリ KR3f0001 · 四部叢刊",
   "verifiedEdition": "漢籍リポジトリ KR3f0001 · 四部叢刊",
   "workId": "work-kr3f0001",
   "editionId": "edition-kr-kr3f0001-01",
-  "contentVersion": "1.0.0",
+  "contentVersion": "1.0.1",
   "collationStatus": "B",
   "rights": {
     "status": "public-approved",
@@ -56,21 +56,21 @@
     {
       "kind": "facsimile",
       "status": "not-applicable",
-      "detail": "读本中未附影印。"
+      "detail": "本版收录《周髀算经》文字及图注，未收勾股方圆图、七衡图等原图。阅读图解时请对照影印本。"
     }
   ],
   "chapterCount": 3,
-  "characters": 35150,
-  "contentSha256": "0097b57e9ae0dc4b7aae4c18fece812a9d6cb745fb2ee1332e6b7e36560ec5e1",
+  "characters": 35171,
+  "contentSha256": "671843ffc98e79db89eb2818799881f7502f46387b72803ddfb012d72039c568",
   "exports": {
-    "contentSha256": "0097b57e9ae0dc4b7aae4c18fece812a9d6cb745fb2ee1332e6b7e36560ec5e1",
+    "contentSha256": "671843ffc98e79db89eb2818799881f7502f46387b72803ddfb012d72039c568",
     "licence": "CC BY-SA 4.0",
     "credit": "漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。",
     "method": "依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。外字按漢籍リポジトリ字表的原字欄逐碼還原。",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "txtSha256": "1435b6048cf713807c0b6f45b169ec00032be8b56f0720cddf27d64df8a78077",
-    "epubSha256": "ce61190152fa6488e121d2790492cd6a6c964418f25d832d836641def5dc9ffa"
+    "txtSha256": "bfb95e09ff542ab5307edb053b17665f9f5449a8495b93131ea635b81e4f549d",
+    "epubSha256": "b63457462ffd322f371ac0c2764ab4fa5b012ee61696b2d863542028c435e24b"
   },
-  "creditPage": "s/65.html",
-  "creditSha256": "3bca40f6acb51c59ced8bb0ac219d0ecbb500ea5f4c097a05305c0b989a812b5"
+  "creditPage": "s/305.html",
+  "creditSha256": "08ef3b2bf97788331eb0a33aa1081ddc5475b6043bf32f37a0c5023b747a928c"
 }

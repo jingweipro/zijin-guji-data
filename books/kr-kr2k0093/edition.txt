@@ -1,7 +1,7 @@
 洛陽名園記
 宋 · 李格非
 漢籍リポジトリ KR2k0093 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
@@ -13,10 +13,10 @@ https://raw.githubusercontent.com/kanripo/KR2k0093/458c4c49d098ec5e4ebd672019bfe
 https://raw.githubusercontent.com/kanripo/KR2k0093/458c4c49d098ec5e4ebd672019bfe696f59a9cd9/KR2k0093_001.txt
 
 目录
-原序
+提要、原序
 洛陽名園記
 
-原序
+提要、原序
 欽定四庫全書　史部十一
 洛陽名園記　地理類七
 〔夹注〕古蹟之屬
@@ -77,7 +77,7 @@ https://raw.githubusercontent.com/kanripo/KR2k0093/458c4c49d098ec5e4ebd672019bfe
 
 宋 · 李格非
 漢籍リポジトリ KR2k0093 · 文淵閣四庫全書
-内容版本 1.0.0
+内容版本 1.0.1
 漢籍リポジトリ（Kanripo）校錄。原件、版本與修訂見逐卷來源。
 依固定修訂原卷序重排，去版面標記；以原件圓括號標識夾注，合併原版分行。
 CC BY-SA 4.0　https://creativecommons.org/licenses/by-sa/4.0/
